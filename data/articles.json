@@ -1,22 +1,6 @@
 {
-  "updated_at": "2026-11-30T08:22:43.683572Z",
+  "updated_at": "2026-12-01T06:54:49.957308Z",
   "articles": [
-    {
-      "id": "a978f198dba6e5ccfa97",
-      "title": "Agentic Waterfall: An Intent-Driven Information Discovery Framework for Reclaiming User Control in the Attention Economy",
-      "summary": "arXiv:2611.34407v2 Announce Type: replace-cross Abstract: We formalize Agentic Waterfall Feed, a new problem of personalized information discovery in which users actively direct recommendations and the system adapts to evolving needs inferred from both explicit requests and browsing behavior. We address this problem with the Agentic Waterfall framework, whose language-model controller maintains persistent user state and coordinates content retrieval, ranking, and state updates. To evaluate systems on this task, we contribute the Agentic Waterfall Dataset and a replay-based evaluation protocol. The dataset combines real content metadata with simulated interaction histories. The protocol compares systems under shared histories using relevance scores and blind judgments of how well recommendations satisfy current user goals and constraints. Agentic Waterfall remains competitive with strong baselines on conventional recommendation tasks across five public benchmarks. On the Agentic Waterfall Dataset, it outperforms the strongest baseline in both evaluations, with relative improvements of up to 16.1%.",
-      "url": "https://arxiv.org/abs/2611.34407",
-      "pdf": "https://arxiv.org/pdf/2611.34407",
-      "source": "arXiv cs.IR",
-      "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
-      "tags": [
-        "Agent",
-        "RAG"
-      ],
-      "origin": "official",
-      "title_zh": "代理瀑布:在关注经济中重新要求用户控制的一个有意驱动的信息发现框架"
-    },
     {
       "id": "7aa7b9d643d15ca56435",
       "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
@@ -25,7 +9,7 @@
       "pdf": "https://arxiv.org/pdf/2611.35062",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "Agent"
       ],
@@ -40,7 +24,7 @@
       "pdf": "https://arxiv.org/pdf/2611.35069",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [],
       "origin": "official",
       "title_zh": "15年后的睡美人:振兴和扩展GPU规划师"
@@ -53,7 +37,7 @@
       "pdf": "https://arxiv.org/pdf/2611.35150",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "Agent",
         "LLM"
@@ -69,7 +53,7 @@
       "pdf": "https://arxiv.org/pdf/2611.35156",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "Agent",
         "模型训练"
@@ -85,7 +69,7 @@
       "pdf": "https://arxiv.org/pdf/2611.35158",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "LLM"
       ],
@@ -95,12 +79,12 @@
     {
       "id": "0dc3584db4f1b3a2b61a",
       "title": "Judge AI: A Case-Study of Large Language Models as Judges",
-      "summary": "arXiv:2611.35187v1 Announce Type: cross Abstract: Can large language models (LLMs) replace human judges? By replicating a prior 2 x 2 factorial experiment conducted on 31 U.S. federal judges, we evaluate the judicial ability of OpenAI's GPT-4o. The experiment involves a simulated appeal in an international war crimes case, with two altered variables: the degree to which the defendant is sympathetically portrayed and the consistency of the lower court's decision with precedent. We find that GPT-4o is a competent judge who applies precedent correctly. GPT-4o disregards the illegally irrelevant factor of sympathy, similar to students who were subjects in the same experiment but the opposite of the professional judges, who were influenced by sympathy.",
+      "summary": "arXiv:2611.35187v1 Announce Type: new Abstract: Can large language models (LLMs) replace human judges? By replicating a prior 2 x 2 factorial experiment conducted on 31 U.S. federal judges, we evaluate the judicial ability of OpenAI's GPT-4o. The experiment involves a simulated appeal in an international war crimes case, with two altered variables: the degree to which the defendant is sympathetically portrayed and the consistency of the lower court's decision with precedent. We find that GPT-4o is a competent judge who applies precedent correctly. GPT-4o disregards the illegally irrelevant factor of sympathy, similar to students who were subjects in the same experiment but the opposite of the professional judges, who were influenced by sympathy.",
       "url": "https://arxiv.org/abs/2611.35187",
       "pdf": "https://arxiv.org/pdf/2611.35187",
-      "source": "arXiv cs.CL",
+      "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "LLM"
       ],
@@ -115,7 +99,7 @@
       "pdf": "https://arxiv.org/pdf/2611.35233",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "Agent",
         "LLM"
@@ -131,7 +115,7 @@
       "pdf": "https://arxiv.org/pdf/2611.35247",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "LLM"
       ],
@@ -146,7 +130,7 @@
       "pdf": "https://arxiv.org/pdf/2611.35273",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "LLM",
         "模型训练"
@@ -162,7 +146,7 @@
       "pdf": "https://arxiv.org/pdf/2611.35282",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "LLM",
         "模型训练"
@@ -178,7 +162,7 @@
       "pdf": "https://arxiv.org/pdf/2611.35311",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "Agent",
         "LLM"
@@ -194,7 +178,7 @@
       "pdf": "https://arxiv.org/pdf/2611.35434",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "LLM"
       ],
@@ -209,7 +193,7 @@
       "pdf": "https://arxiv.org/pdf/2611.35442",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "LLM",
         "模型训练"
@@ -225,7 +209,7 @@
       "pdf": "https://arxiv.org/pdf/2611.35443",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "Agent",
         "LLM"
@@ -236,12 +220,12 @@
     {
       "id": "6a67380ee059e8a87ef3",
       "title": "FINDER: Studying and Repairing What Test-Time Learning Changes in Deep-Research Agents",
-      "summary": "arXiv:2611.35455v1 Announce Type: cross Abstract: Test-time learning (TTL) lets a frozen language-model agent keep improving after deployment by turning its own experience into natural-language lessons read from its context. Its accuracy gains, however, do not reveal what the learned experience changes; this question remains under-explored for deep research, where an agent must repeatedly search, verify evidence, and decide when to answer. We present a process-level study on BrowseComp-Plus: we assign every incorrect trajectory from three frozen backbones a primary failure family and use the same families to classify the behavioral targets of experience learned by two representative TTL methods. Failures are concentrated but model-specific. General-purpose TTL raises accuracy without reliably repairing the dominant families, even though the learned artifacts already cover those families. This coverage-outcome mismatch shows that naming a failure in experience is not sufficient to change the action that produces it. Guided by this finding, we propose FINDER, which organizes experience by the Find, Verify, and Decide stages of the search workflow, diagnoses where a failed rollout diverges from a successful one, grounds a corrective lesson in that contrast and in retriever feedback, and curates it into a bounded playbook. Across four frozen backbones, FINDER improves judged accuracy by 3.7 to 19.2 points, and the same diagnostic shows that its gains repair each backbone's own bottlenecks with far fewer regressions than the baselines and without issuing more searches. Our code is available at https://github.com/larryinx/finder.",
+      "summary": "arXiv:2611.35455v1 Announce Type: new Abstract: Test-time learning (TTL) lets a frozen language-model agent keep improving after deployment by turning its own experience into natural-language lessons read from its context. Its accuracy gains, however, do not reveal what the learned experience changes; this question remains under-explored for deep research, where an agent must repeatedly search, verify evidence, and decide when to answer. We present a process-level study on BrowseComp-Plus: we assign every incorrect trajectory from three frozen backbones a primary failure family and use the same families to classify the behavioral targets of experience learned by two representative TTL methods. Failures are concentrated but model-specific. General-purpose TTL raises accuracy without reliably repairing the dominant families, even though the learned artifacts already cover those families. This coverage-outcome mismatch shows that naming a failure in experience is not sufficient to change the action that produces it. Guided by this finding, we propose FINDER, which organizes experience by the Find, Verify, and Decide stages of the search workflow, diagnoses where a failed rollout diverges from a successful one, grounds a corrective lesson in that contrast and in retriever feedback, and curates it into a bounded playbook. Across four frozen backbones, FINDER improves judged accuracy by 3.7 to 19.2 points, and the same diagnostic shows that its gains repair each backbone's own bottlenecks with far fewer regressions than the baselines and without issuing more searches. Our code is available at https://github.com/larryinx/finder.",
       "url": "https://arxiv.org/abs/2611.35455",
       "pdf": "https://arxiv.org/pdf/2611.35455",
-      "source": "arXiv cs.IR",
+      "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "Agent",
         "RAG"
@@ -252,12 +236,12 @@
     {
       "id": "6a670c492a2b2ae4fd66",
       "title": "When Accuracy Is Not Enough: Evaluating Trustworthiness in High-Stakes Lease Interpretation",
-      "summary": "arXiv:2611.35494v1 Announce Type: cross Abstract: Large language models are increasingly used to explain legal and contractual information, but standard evaluations centred on answer accuracy can miss failures that are consequential in high-stakes settings. In lease interpretation, a response may appear correct while relying on inapplicable legal material, unsupported evidence, or an inappropriate decision to answer. We present an evaluation framework that characterises trustworthiness along three dimensions: legal correctness, evidence integrity, and decision safety, together with explicit hard-failure criteria for serious errors. We study this framework in New South Wales residential tenancy using a 2,000-question benchmark and a stepwise comparison of progressively safeguarded system configurations, from direct generation to applicability-aware retrieval, evidence-first generation, evidence checking, and selective response behaviour. On the protected test set, answer accuracy increases only from 82.3% to 84.0%, while the Trustworthy Response Rate (TRR) rises from 58.7% to 82.3% and the Hard Failure Rate (HFR) falls from 20.7% to 5.7%. Two configurations with identical 83.7% Answer Accuracy achieve different TRR (72.0% versus 78.0%) and HFR (11.7% versus 8.0%). These results show that configurations that appear equivalent under answer accuracy can differ substantially under response level trustworthiness measures.",
+      "summary": "arXiv:2611.35494v1 Announce Type: new Abstract: Large language models are increasingly used to explain legal and contractual information, but standard evaluations centred on answer accuracy can miss failures that are consequential in high-stakes settings. In lease interpretation, a response may appear correct while relying on inapplicable legal material, unsupported evidence, or an inappropriate decision to answer. We present an evaluation framework that characterises trustworthiness along three dimensions: legal correctness, evidence integrity, and decision safety, together with explicit hard-failure criteria for serious errors. We study this framework in New South Wales residential tenancy using a 2,000-question benchmark and a stepwise comparison of progressively safeguarded system configurations, from direct generation to applicability-aware retrieval, evidence-first generation, evidence checking, and selective response behaviour. On the protected test set, answer accuracy increases only from 82.3% to 84.0%, while the Trustworthy Response Rate (TRR) rises from 58.7% to 82.3% and the Hard Failure Rate (HFR) falls from 20.7% to 5.7%. Two configurations with identical 83.7% Answer Accuracy achieve different TRR (72.0% versus 78.0%) and HFR (11.7% versus 8.0%). These results show that configurations that appear equivalent under answer accuracy can differ substantially under response level trustworthiness measures.",
       "url": "https://arxiv.org/abs/2611.35494",
       "pdf": "https://arxiv.org/pdf/2611.35494",
-      "source": "arXiv cs.CL",
+      "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "RAG",
         "LLM"
@@ -273,7 +257,7 @@
       "pdf": "https://arxiv.org/pdf/2611.35566",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "LLM"
       ],
@@ -288,7 +272,7 @@
       "pdf": "https://arxiv.org/pdf/2611.35600",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "LLM"
       ],
@@ -303,7 +287,7 @@
       "pdf": "https://arxiv.org/pdf/2611.35608",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "LLM",
         "多模态"
@@ -319,7 +303,7 @@
       "pdf": "https://arxiv.org/pdf/2611.35635",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "Agent",
         "LLM"
@@ -335,7 +319,7 @@
       "pdf": "https://arxiv.org/pdf/2611.35645",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "Agent",
         "LLM"
@@ -351,7 +335,7 @@
       "pdf": "https://arxiv.org/pdf/2611.35655",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "LLM"
       ],
@@ -366,7 +350,7 @@
       "pdf": "https://arxiv.org/pdf/2611.35673",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "Agent",
         "LLM"
@@ -382,7 +366,7 @@
       "pdf": "https://arxiv.org/pdf/2611.35691",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "Agent",
         "LLM",
@@ -400,7 +384,7 @@
       "pdf": "https://arxiv.org/pdf/2611.35702",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "Agent",
         "LLM",
@@ -417,7 +401,7 @@
       "pdf": "https://arxiv.org/pdf/2611.35707",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "Agent",
         "RAG",
@@ -434,7 +418,7 @@
       "pdf": "https://arxiv.org/pdf/2611.35727",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "Agent",
         "LLM"
@@ -450,7 +434,7 @@
       "pdf": "https://arxiv.org/pdf/2611.35760",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "LLM",
         "多模态",
@@ -467,7 +451,7 @@
       "pdf": "https://arxiv.org/pdf/2611.35768",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "Agent",
         "LLM",
@@ -479,12 +463,12 @@
     {
       "id": "16bea88ecf5db953d3e2",
       "title": "Bayesian Evidence Fusion for Uncertainty Quantification of AI Agents",
-      "summary": "arXiv:2611.35777v1 Announce Type: cross Abstract: AI agents complete tasks through sequences of diverse actions: large language model (LLM) generations, tool calls, and revisions. Existing uncertainty quantification (UQ) techniques typically assess the reliability of individual LLM generations, leaving open how to aggregate and propagate uncertainty across different types of actions within an agent trajectory. We formulate UQ for LLM agents as Bayesian belief tracking over final task correctness, integrating generation-level uncertainty with tool outcomes through Bayesian updates. Our framework requires no changes to the agentic harness or LLM, and can be applied post hoc without additional agent executions, thus introducing negligible latency. We conduct an extensive evaluation across five LLMs, eight agent harnesses, and 15 agentic environments spanning coding, retrieval, and interactive tasks. The basic Bayesian fusion achieves the highest average outcome-ranking scores on coding and retrieval, while a variant that separately models trajectory length, history, and final-step evidence leads on interactive tasks. Bayesian fusion generalizes well across models, harnesses, and datasets within the same domain. For larger environment and domain shifts, adaptation with little or no labeled target data improves performance.",
+      "summary": "arXiv:2611.35777v1 Announce Type: new Abstract: AI agents complete tasks through sequences of diverse actions: large language model (LLM) generations, tool calls, and revisions. Existing uncertainty quantification (UQ) techniques typically assess the reliability of individual LLM generations, leaving open how to aggregate and propagate uncertainty across different types of actions within an agent trajectory. We formulate UQ for LLM agents as Bayesian belief tracking over final task correctness, integrating generation-level uncertainty with tool outcomes through Bayesian updates. Our framework requires no changes to the agentic harness or LLM, and can be applied post hoc without additional agent executions, thus introducing negligible latency. We conduct an extensive evaluation across five LLMs, eight agent harnesses, and 15 agentic environments spanning coding, retrieval, and interactive tasks. The basic Bayesian fusion achieves the highest average outcome-ranking scores on coding and retrieval, while a variant that separately models trajectory length, history, and final-step evidence leads on interactive tasks. Bayesian fusion generalizes well across models, harnesses, and datasets within the same domain. For larger environment and domain shifts, adaptation with little or no labeled target data improves performance.",
       "url": "https://arxiv.org/abs/2611.35777",
       "pdf": "https://arxiv.org/pdf/2611.35777",
-      "source": "arXiv cs.CL",
+      "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "Agent",
         "RAG",
@@ -501,7 +485,7 @@
       "pdf": "https://arxiv.org/pdf/2611.35783",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "Agent",
         "LLM"
@@ -517,7 +501,7 @@
       "pdf": "https://arxiv.org/pdf/2611.35803",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "RAG",
         "LLM",
@@ -534,7 +518,7 @@
       "pdf": "https://arxiv.org/pdf/2611.35853",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "LLM"
       ],
@@ -549,7 +533,7 @@
       "pdf": "https://arxiv.org/pdf/2611.35886",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "Agent",
         "LLM"
@@ -565,7 +549,7 @@
       "pdf": "https://arxiv.org/pdf/2611.35892",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "LLM",
         "多模态"
@@ -581,7 +565,7 @@
       "pdf": "https://arxiv.org/pdf/2611.35964",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "Agent",
         "LLM"
@@ -597,7 +581,7 @@
       "pdf": "https://arxiv.org/pdf/2611.35987",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [],
       "origin": "official",
       "title_zh": "基于量的顺序学习和优化"
@@ -610,7 +594,7 @@
       "pdf": "https://arxiv.org/pdf/2611.36016",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "LLM",
         "模型训练"
@@ -626,7 +610,7 @@
       "pdf": "https://arxiv.org/pdf/2611.36134",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "Agent",
         "LLM"
@@ -642,7 +626,7 @@
       "pdf": "https://arxiv.org/pdf/2611.36142",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "Agent",
         "LLM"
@@ -658,7 +642,7 @@
       "pdf": "https://arxiv.org/pdf/2611.36150",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "RAG",
         "LLM"
@@ -674,7 +658,7 @@
       "pdf": "https://arxiv.org/pdf/2611.36153",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [],
       "origin": "official",
       "title_zh": "减少步骤,更好的计划:对流动-匹配导航世界模式的差异进行取样"
@@ -687,7 +671,7 @@
       "pdf": "https://arxiv.org/pdf/2611.36162",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "LLM"
       ],
@@ -702,7 +686,7 @@
       "pdf": "https://arxiv.org/pdf/2611.36164",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "Agent",
         "LLM"
@@ -718,7 +702,7 @@
       "pdf": "https://arxiv.org/pdf/2611.36182",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "Agent",
         "LLM"
@@ -734,7 +718,7 @@
       "pdf": "https://arxiv.org/pdf/2611.36194",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "RAG",
         "模型训练"
@@ -745,12 +729,12 @@
     {
       "id": "75dfd8587e7527406ed7",
       "title": "AgriGym: Benchmarking Evidence-Grounded Tool-Use in Multimodal Agents for Agricultural Consultations",
-      "summary": "arXiv:2611.36217v1 Announce Type: new Abstract: Agricultural AI assistants are increasingly expected to support plant health consultation. Current agricultural benchmarks mainly evaluate agricultural knowledge understanding or consultation response generation, but they largely overlook the evidence-seeking process used by agricultural experts. Real agricultural consultation is a problem-solving process under uncertainty, where experts gather evidence, compare possible causes, and justify recommendations with supporting rationales. To address this gap, we introduce AgriGym, an executable benchmark that models agricultural consultation as a multi-step agent-environment interaction. In AgriGym, an agent repeatedly observes the current task state, requests additional evidence, evaluates the returned feedback, and eventually produces an evidence-grounded final recommendation. Since agricultural consultation does not admit a single gold reasoning path, AgriGym does not evaluate agents by matching predefined tool sequences. Instead, it assesses whether an agent can identify missing evidence, retrieve relevant information, and ground its final recommendation in the evidence collected throughout the consultation process. The trajectory-aware judge separately assesses outcome quality and process reliability by examining evidence relevance, evidence grounding, trajectory coherence, visual evidence use, and tool-use effectiveness. Human-expert verification and cross-judge evaluation further support the reliability of the evaluation protocol. Experiments with diverse vision-language agents show that AgriGym enables comprehensive evaluation of agricultural agents by separating final recommendation quality from the reliability of the supporting evidence-seeking process.",
+      "summary": "arXiv:2611.36217v2 Announce Type: new Abstract: Agricultural AI assistants are increasingly expected to support plant health consultation. Current agricultural benchmarks mainly evaluate agricultural knowledge understanding or consultation response generation, but they largely overlook the evidence-seeking process used by agricultural experts. Real agricultural consultation is a problem-solving process under uncertainty, where experts gather evidence, compare possible causes, and justify recommendations with supporting rationales. To address this gap, we introduce AgriGym, an executable benchmark that models agricultural consultation as a multi-step agent-environment interaction. In AgriGym, an agent repeatedly observes the current task state, requests additional evidence, evaluates the returned feedback, and eventually produces an evidence-grounded final recommendation. Since agricultural consultation does not admit a single gold reasoning path, AgriGym does not evaluate agents by matching predefined tool sequences. Instead, it assesses whether an agent can identify missing evidence, retrieve relevant information, and ground its final recommendation in the evidence collected throughout the consultation process. The trajectory-aware judge separately assesses outcome quality and process reliability by examining evidence relevance, evidence grounding, trajectory coherence, visual evidence use, and tool-use effectiveness. Human-expert verification and cross-judge evaluation further support the reliability of the evaluation protocol. Experiments with diverse vision-language agents show that AgriGym enables comprehensive evaluation of agricultural agents by separating final recommendation quality from the reliability of the supporting evidence-seeking process. Our Code is available at https://github.com/WilfridLuo/agri-gym.",
       "url": "https://arxiv.org/abs/2611.36217",
       "pdf": "https://arxiv.org/pdf/2611.36217",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "Agent",
         "LLM",
@@ -767,7 +751,7 @@
       "pdf": "https://arxiv.org/pdf/2611.36253",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [],
       "origin": "official",
       "title_zh": "DyGDi:持续时动态图形生成的传播模型"
@@ -780,7 +764,7 @@
       "pdf": "https://arxiv.org/pdf/2611.36290",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "Agent",
         "LLM",
@@ -797,28 +781,13 @@
       "pdf": "https://arxiv.org/pdf/2611.36322",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "Agent",
         "LLM"
       ],
       "origin": "official",
       "title_zh": "将代理追踪编译为廉价和快速执行重复任务的工作流程"
-    },
-    {
-      "id": "9a78390c148367110afd",
-      "title": "EnRealWorld: 4D World Creation as Agentic Engineering",
-      "summary": "arXiv:2611.36327v1 Announce Type: new Abstract: Interactive 4D worlds provide controllable environments for Physical AI, but visual realism and successful demonstration replay do not ensure reliable behavior under sustained interaction or external intervention. Creating executable worlds from heterogeneous inputs requires clarifying requirements, coordinating geometry and dynamics, and obtaining diagnostic feedback. We introduce EnRealWorld, which formalizes 4D world creation as agentic engineering. It is a sequential decision process that couples specification refinement, world construction, proactive investigation, and cross-task experience accumulation. The Manager maintains a testable, implementation-independent specification, and the Engineer builds and revises candidate worlds. The Researcher independently selects observations and interventions to uncover hidden failures. Cross-verification and deliberation guide revision and delivery, while construction tools, probe cases, and decision rules support subsequent tasks. We evaluate EnRealWorld on benchmark and open-ended world creation tasks and examine how experience transfers across tasks. Across models and tasks, EnRealWorld improves task completion, input fidelity, and physical responses to interventions, while accumulated experience transfers across tasks and agents, indicating its potential for scalable 4D world creation. The project page is available at https://zihanguo1024.github.io/EnRealWorld/.",
-      "url": "https://arxiv.org/abs/2611.36327",
-      "pdf": "https://arxiv.org/pdf/2611.36327",
-      "source": "arXiv cs.AI",
-      "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
-      "tags": [
-        "Agent"
-      ],
-      "origin": "official",
-      "title_zh": "EnReal World:作为代理工程的4D世界创造"
     },
     {
       "id": "319310c3eb100f88d0c6",
@@ -828,7 +797,7 @@
       "pdf": "https://arxiv.org/pdf/2611.36339",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "Agent",
         "LLM"
@@ -844,7 +813,7 @@
       "pdf": "https://arxiv.org/pdf/2611.36351",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "Agent",
         "LLM"
@@ -860,7 +829,7 @@
       "pdf": "https://arxiv.org/pdf/2611.36353",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "Agent",
         "LLM",
@@ -877,7 +846,7 @@
       "pdf": "https://arxiv.org/pdf/2611.36377",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "Agent",
         "模型训练"
@@ -888,12 +857,12 @@
     {
       "id": "8585f46e8c07d553883a",
       "title": "G3PO: Leveraging a Hybrid Use of Verifiability and Preference in Reinforcement Learning",
-      "summary": "arXiv:2611.36404v1 Announce Type: cross Abstract: Reinforcement Learning with Verifiable Rewards (RLVR) has shown strong performance in eliciting reasoning in LLMs on tasks with deterministic outcomes, while Reinforcement Learning from Human Feedback (RLHF) has remained a viable option for more subjective, reasoning-based tasks. This is especially true when paired with Process Reward Models (PRMs), which are generally trained on human preference data and are increasingly used to shape policy optimisation. However, the two signals are rarely combined beyond a weighted sum, and little work has investigated whether doing so would lead to more stable training signals. To address this gap, we introduce Group verifiability-Prioritised Preference Policy Optimisation (G3PO), a lexicographic policy optimisation strategy that ranks completions first by verifiable correctness and then by PRM preference. We evaluate G3PO on three tasks: Medical Risk of Bias Assessment, Medical Reasoning, and Mathematics. Across these domains, our hybrid strategy is shown to consistently improve on standard baselines as well as domain-specific alternatives, demonstrating that prioritising correctness while preserving preference order yields stronger and more effective training signals.",
+      "summary": "arXiv:2611.36404v1 Announce Type: new Abstract: Reinforcement Learning with Verifiable Rewards (RLVR) has shown strong performance in eliciting reasoning in LLMs on tasks with deterministic outcomes, while Reinforcement Learning from Human Feedback (RLHF) has remained a viable option for more subjective, reasoning-based tasks. This is especially true when paired with Process Reward Models (PRMs), which are generally trained on human preference data and are increasingly used to shape policy optimisation. However, the two signals are rarely combined beyond a weighted sum, and little work has investigated whether doing so would lead to more stable training signals. To address this gap, we introduce Group verifiability-Prioritised Preference Policy Optimisation (G3PO), a lexicographic policy optimisation strategy that ranks completions first by verifiable correctness and then by PRM preference. We evaluate G3PO on three tasks: Medical Risk of Bias Assessment, Medical Reasoning, and Mathematics. Across these domains, our hybrid strategy is shown to consistently improve on standard baselines as well as domain-specific alternatives, demonstrating that prioritising correctness while preserving preference order yields stronger and more effective training signals.",
       "url": "https://arxiv.org/abs/2611.36404",
       "pdf": "https://arxiv.org/pdf/2611.36404",
-      "source": "arXiv cs.CL",
+      "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "LLM",
         "模型训练"
@@ -909,7 +878,7 @@
       "pdf": "https://arxiv.org/pdf/2611.36487",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "LLM"
       ],
@@ -924,7 +893,7 @@
       "pdf": "https://arxiv.org/pdf/2611.36508",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [],
       "origin": "official",
       "title_zh": "LesionGuard-CT:为可靠肺结点测量而进行任务限制的Sparse-View重建"
@@ -937,30 +906,13 @@
       "pdf": "https://arxiv.org/pdf/2611.36514",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "LLM",
         "模型训练"
       ],
       "origin": "official",
       "title_zh": "缩略语:Routing-Aware Token-Adaptive 输出校正 动态专家跳过 Mixture-of-Experts LLMs"
-    },
-    {
-      "id": "3201186d5da049dab443",
-      "title": "ZETA: Towards Real-time AGI in the Frontier AAA Game with Zeroth Embodied Task Agent",
-      "summary": "arXiv:2611.36517v1 Announce Type: cross Abstract: Frontier AAA games provide a challenging testbed for artificial general intelligence (AGI), requiring agents to master diverse skills, interact with dynamic environments in real time, and pursue complex objectives over extended temporal horizons. While recent game agents have demonstrated promising capabilities in small-scale games and isolated segments of AAA titles, sustained gameplay remains challenging due to highly state-dependent action semantics and the tension between real-time responsiveness and long-horizon reasoning. To address these challenges, we introduce ZETA (Zeroth Embodied Task Agent), a generalist embodied agent powered by our trained vision-language model, MOSS-ZETA-preview. ZETA adopts a dual-system architecture that decouples fast, reactive control (System 1) from long-horizon reasoning and memory management (System 2), allowing the agent to respond to immediate environmental changes while maintaining persistent task awareness. Furthermore, we introduce a dual-path inference infrastructure that addresses KV cache inconsistency arising from history compression, enabling efficient inference over prolonged interactions. ZETA successfully completes 20 hours of main-story gameplay in Grand Theft Auto V (GTA V) and demonstrates promising cross-game generalization to Grand Theft Auto VI (GTA VI) in live-streamed gameplay. We release our dual-system agent framework and inference infrastructure, with the model weights to follow upon the official model release. As a bonus, we release gameplay trajectories collected by ZETA in GTA VI to facilitate future research on world models.",
-      "url": "https://arxiv.org/abs/2611.36517",
-      "pdf": "https://arxiv.org/pdf/2611.36517",
-      "source": "arXiv cs.CL",
-      "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
-      "tags": [
-        "Agent",
-        "LLM",
-        "多模态"
-      ],
-      "origin": "official",
-      "title_zh": "ZETA: 在边境AAA游戏中与 Zeroth 健美任务代理实现实时 AGI"
     },
     {
       "id": "e9af51a6bc022ae201cd",
@@ -970,7 +922,7 @@
       "pdf": "https://arxiv.org/pdf/2611.36588",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "Agent",
         "LLM"
@@ -986,7 +938,7 @@
       "pdf": "https://arxiv.org/pdf/2611.36609",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "Agent",
         "LLM"
@@ -1002,7 +954,7 @@
       "pdf": "https://arxiv.org/pdf/2611.36650",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "Agent",
         "LLM"
@@ -1013,12 +965,12 @@
     {
       "id": "e3bb321b8426a77b07f7",
       "title": "Tournament on Path: Global Relation Abstraction and Pair-wise Ranking for Knowledge Graph Reasoning",
-      "summary": "arXiv:2611.36664v1 Announce Type: cross Abstract: While Large Language Models (LLMs) integrated with Knowledge Graphs (KGs) show promise in multi-hop reasoning, existing step-wise frameworks suffer from shortsighted pruning decisions and unstable individual candidate scoring. To address these limitations, we propose Tournament on Path (ToP), which abstracts graphs into entity-agnostic relation paths, enabling global reasoning, and introduces a tournament pair-wise ranking strategy for more robust candidate selection. Evaluated on four benchmarks, ToP consistently outperforms strong baseline and improves scaling behavior across different foundation models. Source code: https://github.com/yihanwu1024/top.",
+      "summary": "arXiv:2611.36664v1 Announce Type: new Abstract: While Large Language Models (LLMs) integrated with Knowledge Graphs (KGs) show promise in multi-hop reasoning, existing step-wise frameworks suffer from shortsighted pruning decisions and unstable individual candidate scoring. To address these limitations, we propose Tournament on Path (ToP), which abstracts graphs into entity-agnostic relation paths, enabling global reasoning, and introduces a tournament pair-wise ranking strategy for more robust candidate selection. Evaluated on four benchmarks, ToP consistently outperforms strong baseline and improves scaling behavior across different foundation models. Source code: https://github.com/yihanwu1024/top.",
       "url": "https://arxiv.org/abs/2611.36664",
       "pdf": "https://arxiv.org/pdf/2611.36664",
-      "source": "arXiv cs.IR",
+      "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "RAG",
         "LLM"
@@ -1034,7 +986,7 @@
       "pdf": "https://arxiv.org/pdf/2611.36749",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "LLM"
       ],
@@ -1049,7 +1001,7 @@
       "pdf": "https://arxiv.org/pdf/2611.36764",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "Agent",
         "LLM"
@@ -1065,7 +1017,7 @@
       "pdf": "https://arxiv.org/pdf/2611.36778",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "Agent",
         "LLM"
@@ -1081,7 +1033,7 @@
       "pdf": "https://arxiv.org/pdf/2611.36803",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "LLM"
       ],
@@ -1096,7 +1048,7 @@
       "pdf": "https://arxiv.org/pdf/2611.36822",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [],
       "origin": "official",
       "title_zh": "童子军:在人工智能辅助编程中教授托肯、能源和水意识的游戏框架"
@@ -1109,7 +1061,7 @@
       "pdf": "https://arxiv.org/pdf/2611.36831",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "Agent",
         "LLM"
@@ -1120,12 +1072,12 @@
     {
       "id": "bca1e7a990492805d0ae",
       "title": "OpenTableRAG: Open-Domain Table Question Answering over Enterprise-Scale Database through Interactive Reasoning",
-      "summary": "arXiv:2611.36856v1 Announce Type: cross Abstract: The applicability of existing open-domain table question answering (OTQA) methods to large production databases remains uncertain. We investigate OTQA in a financial data platform where full-table exports are prohibited, and SQL execution is resource-constrained. We propose OpenTableRAG, extending TableRAG from closed-domain to open-domain table question answering under platform constraints. Evaluated on real user queries over production tables, OpenTableRAG improves test-set accuracy over the Top-1 setting by more than 40 percentage points with both GPT-6.1 Terra and Qwen3.8-27B. The results demonstrate the feasibility of OTQA over enterprise-scale databases.",
+      "summary": "arXiv:2611.36856v1 Announce Type: new Abstract: The applicability of existing open-domain table question answering (OTQA) methods to large production databases remains uncertain. We investigate OTQA in a financial data platform where full-table exports are prohibited, and SQL execution is resource-constrained. We propose OpenTableRAG, extending TableRAG from closed-domain to open-domain table question answering under platform constraints. Evaluated on real user queries over production tables, OpenTableRAG improves test-set accuracy over the Top-1 setting by more than 40 percentage points with both GPT-6.1 Terra and Qwen3.8-27B. The results demonstrate the feasibility of OTQA over enterprise-scale databases.",
       "url": "https://arxiv.org/abs/2611.36856",
       "pdf": "https://arxiv.org/pdf/2611.36856",
-      "source": "arXiv cs.CL",
+      "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "LLM"
       ],
@@ -1140,7 +1092,7 @@
       "pdf": "https://arxiv.org/pdf/2611.36881",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "Agent"
       ],
@@ -1155,7 +1107,7 @@
       "pdf": "https://arxiv.org/pdf/2611.36893",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "Agent",
         "LLM",
@@ -1172,7 +1124,7 @@
       "pdf": "https://arxiv.org/pdf/2611.36894",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "Agent",
         "LLM"
@@ -1183,12 +1135,12 @@
     {
       "id": "8f9dc544091bdb4878a0",
       "title": "Implicit Relation Linking for Question Answering over Knowledge Graph",
-      "summary": "arXiv:2611.36897v1 Announce Type: cross Abstract: Relation linking (RL) is a vital module in knowledge-based question answering (KBQA) systems. It aims to link the relations expressed in natural language (NL) to the corresponding ones in knowledge graph (KG). Existing methods mainly rely on the textual similarities between NL and KG to build relation links. Due to the ambiguity of NL and the incompleteness of KG, many relations in NL are implicitly expressed, and may not link to a single relation in KG, which challenges the current methods. In this paper, we propose an implicit RL method called ImRL, which links relation phrases in NL to relation paths in KG. To find proper relation paths, we propose a novel path ranking model that aligns not only textual information in the word embedding space but also structural information in the KG embedding space between relation phrases in NL and relation paths in KG. Besides, we leverage a gated mechanism with attention to inject prior knowledge from external paraphrase dictionaries to address the relation phrases with vague meaning. Our experiments on two benchmark and a newly-created datasets show that ImRL significantly outperforms several state-of-the-art methods, especially for implicit RL.",
+      "summary": "arXiv:2611.36897v1 Announce Type: new Abstract: Relation linking (RL) is a vital module in knowledge-based question answering (KBQA) systems. It aims to link the relations expressed in natural language (NL) to the corresponding ones in knowledge graph (KG). Existing methods mainly rely on the textual similarities between NL and KG to build relation links. Due to the ambiguity of NL and the incompleteness of KG, many relations in NL are implicitly expressed, and may not link to a single relation in KG, which challenges the current methods. In this paper, we propose an implicit RL method called ImRL, which links relation phrases in NL to relation paths in KG. To find proper relation paths, we propose a novel path ranking model that aligns not only textual information in the word embedding space but also structural information in the KG embedding space between relation phrases in NL and relation paths in KG. Besides, we leverage a gated mechanism with attention to inject prior knowledge from external paraphrase dictionaries to address the relation phrases with vague meaning. Our experiments on two benchmark and a newly-created datasets show that ImRL significantly outperforms several state-of-the-art methods, especially for implicit RL.",
       "url": "https://arxiv.org/abs/2611.36897",
       "pdf": "https://arxiv.org/pdf/2611.36897",
-      "source": "arXiv cs.CL",
+      "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "RAG"
       ],
@@ -1203,7 +1155,7 @@
       "pdf": "https://arxiv.org/pdf/2611.36904",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [],
       "origin": "official",
       "title_zh": "文件2 技能:将破狱研究汇编成可重复使用和证据组合的评价技能"
@@ -1216,7 +1168,7 @@
       "pdf": "https://arxiv.org/pdf/2611.36929",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "LLM"
       ],
@@ -1231,7 +1183,7 @@
       "pdf": "https://arxiv.org/pdf/2611.36930",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "LLM"
       ],
@@ -1246,30 +1198,13 @@
       "pdf": "https://arxiv.org/pdf/2611.36934",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "RAG",
         "LLM"
       ],
       "origin": "official",
       "title_zh": "Aynaz: 离线, 文档全方位使用小本地语言模型对词和数字的解释"
-    },
-    {
-      "id": "abdb694dba7a5279bdb9",
-      "title": "G-Skill: Graph-Grounded Skill Evolution for Agentic Reinforcement Learning",
-      "summary": "arXiv:2611.36935v1 Announce Type: cross Abstract: Equipping large language model agents with reusable skills improves exploration and generalization in agentic reinforcement learning. However, existing skill-learning methods typically distill trajectories into isolated skills via costly language-model generation and update the bank only by adding or removing whole skills, leaving cross-trajectory experience underutilized and local flaws hard to revise. We propose G-Skill, a graph-grounded skill evolution framework that represents accumulated experience as persistent task-specific state-transition graphs rather than standalone skills. Through Graph-Grounded Skill Construction, G-Skill exploits shared states across rollouts to derive dual-granularity Task Skills and Step Skills from graph structure without additional language-model generation. Through Skill Evolution, new rollouts expand each graph so task-level procedures and state-level action experience are continually refined in place and retrieved to guide subsequent policy learning, letting skills and the policy co-evolve. Experiments on ALFWorld and WebShop across two model families show that G-Skill outperforms existing skill-based baselines and improves diverse reinforcement learning methods, while ablations and analyses support its cross-trajectory path recombination and fine-grained local refinement. Code is available at https://github.com/XMUDeepLIT/G-Skill.",
-      "url": "https://arxiv.org/abs/2611.36935",
-      "pdf": "https://arxiv.org/pdf/2611.36935",
-      "source": "arXiv cs.CL",
-      "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
-      "tags": [
-        "Agent",
-        "LLM",
-        "模型训练"
-      ],
-      "origin": "official",
-      "title_zh": "G-Skill:用于加强作用的图形化技能演变"
     },
     {
       "id": "2b33f6b48d079e59376f",
@@ -1279,7 +1214,7 @@
       "pdf": "https://arxiv.org/pdf/2611.36945",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "Agent"
       ],
@@ -1294,7 +1229,7 @@
       "pdf": "https://arxiv.org/pdf/2611.36974",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "Agent",
         "LLM"
@@ -1310,7 +1245,7 @@
       "pdf": "https://arxiv.org/pdf/2611.36982",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "Agent",
         "模型训练"
@@ -1321,12 +1256,12 @@
     {
       "id": "acbd9000e53cca8234dc",
       "title": "Par for the Proof: Agentic Compression of Lean 4 Proofs under Exact Compiler Feedback",
-      "summary": "arXiv:2611.36985v1 Announce Type: cross Abstract: We describe our closed-track entry to the Lean Refactor Arena, where Lean 4 proofs must be rewritten to be shorter (fewer tokens) and cheaper to check (fewer heartbeats) while still compiling on every listed toolchain, for at most \\$3 of API spend per problem. We treat the task as a search against an exact, compiler-defined cost. A frontier model (gpt-6.1-sol) proposes proofs. A Lean metaprogram inserted into the target file measures each candidate as the competition does, at the cost of elaborating one declaration, and the best candidate so far is replaced only by one with a strictly higher three-axis score. A deterministic Lean optimizer then polishes the winner with verified local rewrites, and a reproduction of the competition scorer judges it. On the 60-problem final benchmark, our submission scores a combined 87.88 on the arena (length -80.2%, heartbeats -83.4%, all 67 cross-toolchain checks passed), at \\$2.83 per problem on average and \\$2.97 at most. The score tracked the number of verified evaluations the budget bought: a cheaper model per turn, a session policy that spends the whole allowance, and half-price Flex tokens each raised it, while more information, more structure, or forced diversity did not.",
+      "summary": "arXiv:2611.36985v1 Announce Type: new Abstract: We describe our closed-track entry to the Lean Refactor Arena, where Lean 4 proofs must be rewritten to be shorter (fewer tokens) and cheaper to check (fewer heartbeats) while still compiling on every listed toolchain, for at most \\$3 of API spend per problem. We treat the task as a search against an exact, compiler-defined cost. A frontier model (gpt-6.1-sol) proposes proofs. A Lean metaprogram inserted into the target file measures each candidate as the competition does, at the cost of elaborating one declaration, and the best candidate so far is replaced only by one with a strictly higher three-axis score. A deterministic Lean optimizer then polishes the winner with verified local rewrites, and a reproduction of the competition scorer judges it. On the 60-problem final benchmark, our submission scores a combined 87.88 on the arena (length -80.2%, heartbeats -83.4%, all 67 cross-toolchain checks passed), at \\$2.83 per problem on average and \\$2.97 at most. The score tracked the number of verified evaluations the budget bought: a cheaper model per turn, a session policy that spends the whole allowance, and half-price Flex tokens each raised it, while more information, more structure, or forced diversity did not.",
       "url": "https://arxiv.org/abs/2611.36985",
       "pdf": "https://arxiv.org/pdf/2611.36985",
-      "source": "arXiv cs.CL",
+      "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "Agent"
       ],
@@ -1341,7 +1276,7 @@
       "pdf": "https://arxiv.org/pdf/2611.36986",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "Agent",
         "RAG",
@@ -1360,27 +1295,12 @@
       "pdf": "https://arxiv.org/pdf/2611.36988",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "Agent"
       ],
       "origin": "official",
       "title_zh": "面向长视野计算机使用的超代理:开放的Jiuwen机制"
-    },
-    {
-      "id": "bbd5ad1772eb0da24378",
-      "title": "A Mutual Information Perspective on Combining Sample-Wise and Feature-Wise Contrastive Learning",
-      "summary": "arXiv:2611.37018v1 Announce Type: new Abstract: Contrastive representation learning typically contrasts corresponding samples across two views, as in InfoNCE. However, the mutual information bound of sample-wise InfoNCE is limited by the number of negative samples and does not explicitly discourage redundancy across features. To address these issues, we study sample-wise and feature-wise contrastive learning through a common mutual information formulation to understand how to combine them. Our analysis of the feature axis reveals an additional penalty arising from the dependence and non-exchangeability of feature channels and motivates feature standardization before contrastive matching. The two objectives are complementary: the sample-wise objective distinguishes inputs, while the feature-wise objective promotes informative, non-redundant features. We prove that the mutual information captured along either axis lower-bounds the mutual information between the full embedding matrices, providing a principled basis for combining the two objectives. Our extensive experiments across image representation learning and cross-modal retrieval demonstrate that the combined objective improves over either objective alone and outperforms existing self-supervised learning methods in frozen-representation evaluations.",
-      "url": "https://arxiv.org/abs/2611.37018",
-      "pdf": "https://arxiv.org/pdf/2611.37018",
-      "source": "arXiv cs.AI",
-      "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
-      "tags": [
-        "RAG"
-      ],
-      "origin": "official",
-      "title_zh": "将样本-智慧和特征-智慧相结合的相互信息视角"
     },
     {
       "id": "7e448e87c6346cd2583e",
@@ -1390,7 +1310,7 @@
       "pdf": "https://arxiv.org/pdf/2611.37031",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "LLM",
         "多模态"
@@ -1406,7 +1326,7 @@
       "pdf": "https://arxiv.org/pdf/2611.37053",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "Agent",
         "多模态"
@@ -1422,7 +1342,7 @@
       "pdf": "https://arxiv.org/pdf/2611.37093",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "LLM",
         "模型训练"
@@ -1438,7 +1358,7 @@
       "pdf": "https://arxiv.org/pdf/2611.37129",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "Agent",
         "LLM"
@@ -1454,7 +1374,7 @@
       "pdf": "https://arxiv.org/pdf/2611.37136",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "Agent",
         "RAG",
@@ -1466,12 +1386,12 @@
     {
       "id": "a7f7972586995de79031",
       "title": "The Resolution Blind Spot: How Proxy Metrics and LLM-as-a-Judge Mask Forgetting and Reject Pareto-Superior Models in Low-Resource 7B Fine-Tuning",
-      "summary": "arXiv:2611.37140v1 Announce Type: cross Abstract: Practitioners adapting 7B-scale language models on consumer 8 GB GPUs routinely iterate through synthetic data generation, 4-bit QLoRA fine-tuning, and pairwise LLM-as-a-Judge evaluation. Through a forensic audit of a 10-checkpoint Chinese CS domain-adaptation pipeline (Qwen2.5-7B-Instruct) and a 24,170-chunk retrieval upgrade (bge-small to bge-large), we uncover a compound Resolution Blind Spot: (1) Open-ended proxies reward textbook style mimicry while masking statistically significant catastrophic forgetting on 1,359 uncontaminated objective CS/AI questions from C-Eval and CMMLU: all six chained r=8, effective-batch-1 adapters lose -2.43 to -3.75 percentage points (pp) vs. base (70.86% to 67.11%-68.43%, exact McNemar p <= 0.039; up to -12.3 pp on Computer Networks) and suffer up to -14.9 pp format-compliance drift. (2) Retraining fresh from base with r=16, effective batch 8, and a grounded LLM verification gate (2,794 verified pairs) completely eliminates forgetting (70.79% vs. base 70.86%, p=1.000; +2.87 pp over the deployed model, p=0.0084) and cuts prediction flips by 57% (230 to 99), yet a 144-item position-swapped LLM judge returns a 61:61 tie (p=1.000), causing rejection of the Pareto-superior model. (3) Exact binomial power analysis explains why: near model parity, position-flip rates climb from 11.8% to 21.5%, inflating the 80%-power MDE of N=144 to 13.1-13.7 pp (realistic +5 pp gains require N=983 prompts). (4) A parallel retrieval audit shows self-prefix testing falsely ranks bge-large -9.7 pp below bge-small, while 934 natural queries yield a null gap (p=0.5195) at 14.7x-15.9x compute cost. We release sft-audit, a lightweight CPU-only four-gate auditing toolkit.",
+      "summary": "arXiv:2611.37140v1 Announce Type: new Abstract: Practitioners adapting 7B-scale language models on consumer 8 GB GPUs routinely iterate through synthetic data generation, 4-bit QLoRA fine-tuning, and pairwise LLM-as-a-Judge evaluation. Through a forensic audit of a 10-checkpoint Chinese CS domain-adaptation pipeline (Qwen2.5-7B-Instruct) and a 24,170-chunk retrieval upgrade (bge-small to bge-large), we uncover a compound Resolution Blind Spot: (1) Open-ended proxies reward textbook style mimicry while masking statistically significant catastrophic forgetting on 1,359 uncontaminated objective CS/AI questions from C-Eval and CMMLU: all six chained r=8, effective-batch-1 adapters lose -2.43 to -3.75 percentage points (pp) vs. base (70.86% to 67.11%-68.43%, exact McNemar p <= 0.039; up to -12.3 pp on Computer Networks) and suffer up to -14.9 pp format-compliance drift. (2) Retraining fresh from base with r=16, effective batch 8, and a grounded LLM verification gate (2,794 verified pairs) completely eliminates forgetting (70.79% vs. base 70.86%, p=1.000; +2.87 pp over the deployed model, p=0.0084) and cuts prediction flips by 57% (230 to 99), yet a 144-item position-swapped LLM judge returns a 61:61 tie (p=1.000), causing rejection of the Pareto-superior model. (3) Exact binomial power analysis explains why: near model parity, position-flip rates climb from 11.8% to 21.5%, inflating the 80%-power MDE of N=144 to 13.1-13.7 pp (realistic +5 pp gains require N=983 prompts). (4) A parallel retrieval audit shows self-prefix testing falsely ranks bge-large -9.7 pp below bge-small, while 934 natural queries yield a null gap (p=0.5195) at 14.7x-15.9x compute cost. We release sft-audit, a lightweight CPU-only four-gate auditing toolkit.",
       "url": "https://arxiv.org/abs/2611.37140",
       "pdf": "https://arxiv.org/pdf/2611.37140",
-      "source": "arXiv cs.CL",
+      "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "RAG",
         "LLM",
@@ -1488,7 +1408,7 @@
       "pdf": "https://arxiv.org/pdf/2611.37149",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "Agent",
         "LLM",
@@ -1505,7 +1425,7 @@
       "pdf": "https://arxiv.org/pdf/2611.37162",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "模型训练"
       ],
@@ -1520,7 +1440,7 @@
       "pdf": "https://arxiv.org/pdf/2611.37200",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "Agent"
       ],
@@ -1535,7 +1455,7 @@
       "pdf": "https://arxiv.org/pdf/2611.37214",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "LLM"
       ],
@@ -1550,7 +1470,7 @@
       "pdf": "https://arxiv.org/pdf/2611.37223",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "LLM",
         "多模态",
@@ -1567,7 +1487,7 @@
       "pdf": "https://arxiv.org/pdf/2611.37236",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "Agent",
         "LLM"
@@ -1583,7 +1503,7 @@
       "pdf": "https://arxiv.org/pdf/2611.37262",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "Agent",
         "LLM"
@@ -1599,7 +1519,7 @@
       "pdf": "https://arxiv.org/pdf/2611.37276",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "Agent",
         "LLM"
@@ -1615,7 +1535,7 @@
       "pdf": "https://arxiv.org/pdf/2611.37304",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "LLM"
       ],
@@ -1630,7 +1550,7 @@
       "pdf": "https://arxiv.org/pdf/2611.37318",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "LLM"
       ],
@@ -1645,7 +1565,7 @@
       "pdf": "https://arxiv.org/pdf/2611.37352",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "LLM"
       ],
@@ -1660,7 +1580,7 @@
       "pdf": "https://arxiv.org/pdf/2611.37368",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "LLM",
         "多模态",
@@ -1677,7 +1597,7 @@
       "pdf": "https://arxiv.org/pdf/2611.37442",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "Agent",
         "RAG",
@@ -1694,7 +1614,7 @@
       "pdf": "https://arxiv.org/pdf/2611.37501",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "LLM",
         "模型训练"
@@ -1710,7 +1630,7 @@
       "pdf": "https://arxiv.org/pdf/2611.37536",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "LLM"
       ],
@@ -1725,28 +1645,12 @@
       "pdf": "https://arxiv.org/pdf/2611.37553",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "LLM"
       ],
       "origin": "official",
       "title_zh": "ChemTriage:使用大语言模型的化学品综合计划的执行前可行性和安全性审查"
-    },
-    {
-      "id": "aed9ef57412fe18d00e6",
-      "title": "DMTP: A Better First Token for Block Drafting via MTP",
-      "summary": "arXiv:2611.37561v1 Announce Type: new Abstract: Speculative decoding accelerates Large Language Model (LLM) inference by verifying lightweight draft proposals in parallel. Parallel block drafters such as DFlash generate multiple candidates in a single pass, yet strict left-to-right verification discards the entire block whenever the first candidate is rejected. Conversely, native Multi-Token Prediction (MTP) modules trained alongside the target model offer strong first-token accuracy and out-of-distribution generalization, but incur serial latency when extended across multiple steps. To address these limitations, we introduce \\textbf{DMTP}, a cooperative speculative decoding framework where native MTP initiates each block and DFlash generates the remaining continuation in parallel. Specifically, MTP proposes the first token and injects its hidden state into DFlash via a lightweight residual on that token's embedding to leverage extra predictive information from MTP. Conditioning parallel drafting on a concrete first token both inherits MTP's first-token accuracy and shifts the remaining block one step forward, making subsequent tokens easier to predict. Across short- and long-context benchmarks on Qwen3.6-27B, Qwen3.6-35B-A3B, and Qwen3.8-Next-120B, DMTP consistently outperforms DFlash and DFlash2 while surpassing Native MTP on nearly all workloads. It improves accepted length by up to 35.64\\% over DFlash2 on long-context workloads and boosts workload-serving throughput over DFlash by 17.10\\%--23.75\\%. Moreover, DMTP is orthogonal to existing MTP and DFlash optimizations, with further gains from checkpoint adaptation and joint fine-tuning.",
-      "url": "https://arxiv.org/abs/2611.37561",
-      "pdf": "https://arxiv.org/pdf/2611.37561",
-      "source": "arXiv cs.AI",
-      "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
-      "tags": [
-        "LLM",
-        "模型训练"
-      ],
-      "origin": "official",
-      "title_zh": "DMTP : 通过 MTP 更好地第一键进行块起草"
     },
     {
       "id": "ba676957c91516a20106",
@@ -1756,7 +1660,7 @@
       "pdf": "https://arxiv.org/pdf/2611.37601",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "Agent"
       ],
@@ -1771,7 +1675,7 @@
       "pdf": "https://arxiv.org/pdf/2611.37608",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "Agent",
         "LLM"
@@ -1787,7 +1691,7 @@
       "pdf": "https://arxiv.org/pdf/2611.37610",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "Agent",
         "LLM"
@@ -1803,7 +1707,7 @@
       "pdf": "https://arxiv.org/pdf/2611.37614",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "LLM"
       ],
@@ -1818,7 +1722,7 @@
       "pdf": "https://arxiv.org/pdf/2611.37618",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "LLM"
       ],
@@ -1833,7 +1737,7 @@
       "pdf": "https://arxiv.org/pdf/2611.37624",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "Agent",
         "LLM",
@@ -1850,7 +1754,7 @@
       "pdf": "https://arxiv.org/pdf/2611.37703",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "Agent",
         "LLM"
@@ -1866,44 +1770,13 @@
       "pdf": "https://arxiv.org/pdf/2611.37828",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "LLM",
         "模型训练"
       ],
       "origin": "official",
       "title_zh": "解释 -- -- 与人类结盟的LLM法官的引导扭曲"
-    },
-    {
-      "id": "4f6238ce3bb9cb8695cf",
-      "title": "Native Position Reindexing for Sparse Attention",
-      "summary": "arXiv:2611.37952v1 Announce Type: new Abstract: Sparse attention typically inherits positional encodings designed for dense attention, despite changing each query's context. Although sparse attention bounds the number of attended keys, these encodings retain large original-sequence distances poorly covered or unseen during training. We argue that positional distances should instead be co-designed with sparse attention, letting long-range interactions share positional representations with short-range ones. To realize this co-design, we make position reindexing native to sparse-attention training: each query's selected tokens receive consecutive positions in their original order during both training and inference, limiting relative distances to the attention budget rather than the full sequence length. Unlike inference-time reindexing in StreamingLLM, native training lets the model adapt to these query-dependent positions rather than merely tolerate them. Applying this rule to rotary position encoding (RoPE) yields ReIndexing RoPE (RiRoPE). A challenge is that query-dependent rotations hinder reuse of rotated keys, erasing the efficiency gains of sparse attention; we address it with structure-aware rotation reuse and fused kernels that preserve tensor-core matrix multiplication without materializing per-pair rotated keys. With matched OLMo-3-7B continued pretraining, RiRoPE outperforms a sparse-attention baseline using RoPE with YaRN at 64K by 6.14 RULER points ($74.10 \\to 80.24$) and 4.40 HELMET points ($42.97 \\to 47.37$). At 512K---eight times the training length---it retains about 90\\% of its 64K RULER score without further training or positional retuning. Native training also outperforms inference-only switching by 21.24 RULER points at 256K. Our work motivates co-designing positional encodings with sparse attention, reframing sparsity not merely as a computational constraint but as an opportunity for better long-context modeling.",
-      "url": "https://arxiv.org/abs/2611.37952",
-      "pdf": "https://arxiv.org/pdf/2611.37952",
-      "source": "arXiv cs.AI",
-      "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
-      "tags": [
-        "LLM",
-        "模型训练"
-      ],
-      "origin": "official",
-      "title_zh": "Sparse 注意的本地位置重索引"
-    },
-    {
-      "id": "b20b03cdb937ed92255f",
-      "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
-      "summary": "arXiv:2611.37957v1 Announce Type: new Abstract: As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are often incomplete or constrained, requiring agents to ask for clarification or follow instructions that change how they ordinarily use tools and communicate. Moreover, users often make requests through end-user harnesses, such as Hermes and OpenClaw, which change how models act. Therefore, a tool-use benchmark for such tasks must use realistic service interfaces, support multi-turn user interaction, assess instruction-based behavioral steering, and compare models across harnesses. Trustworthy evaluation also requires distinguishing agent failures from errors introduced by the infrastructure, harness integrations, user simulators, or verifiers. We present MultiVerse, a benchmark for cross-service delegation that simulates 35 real-world services with 809 tools in a self-contained sandbox. Its tasks include behavioral instructions and multi-turn settings that test whether agents seek missing information from a reticent user simulator. We compare nine proprietary and three open-weight models on the same tasks under one bare harness (a simple loop) and four end-user harnesses. The strongest model-harness pair achieves a mean success rate of 70.0%, compared with 52.4% with an open-weight model. Instruction-following weaknesses differ across constraints and models. Agents struggle to obtain user-held information: in the multi-turn setting, 29.5% of attempts end without the agent consulting the user for information needed to solve the task. No harness is consistently best. On average, end-user harnesses perform nearly identically to the bare harness, despite large gains and losses for particular model-harness-setting combinations. MultiVerse enables the community to reliably test agent improvements in the various aspects that matter in real-world tool use.",
-      "url": "https://arxiv.org/abs/2611.37957",
-      "pdf": "https://arxiv.org/pdf/2611.37957",
-      "source": "arXiv cs.AI",
-      "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
-      "tags": [
-        "Agent"
-      ],
-      "origin": "official",
-      "title_zh": "MultiVerse:哈内塞斯旗下真实世界任务代表团可信赖的工具使用基准"
     },
     {
       "id": "b86c98b9019d5532c2e4",
@@ -1913,7 +1786,7 @@
       "pdf": "https://arxiv.org/pdf/2608.28714",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [],
       "origin": "official",
       "title_zh": "评估基于深层学习的脑磁共振重建的安全性"
@@ -1926,13 +1799,57 @@
       "pdf": "https://arxiv.org/pdf/2611.29916",
       "source": "arXiv cs.AI",
       "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
+      "published": "2026-12-01T05:00:00Z",
       "tags": [
         "Agent",
         "LLM"
       ],
       "origin": "official",
       "title_zh": "智能体的地图和领土匹配吗? AI代理上下文文件中的建筑索赔及其符合守则"
+    },
+    {
+      "id": "b87677b6ad6745b13bf9",
+      "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
+      "summary": "When AI “forgets,” is the information really gone? Standard tests can suggest an AI model has successfully forgotten specific information. A controlled Microsoft Research study found a different picture when researchers changed the questions and used strategic prompts. The findings point to a gap between looking like information is forgotten and making it resistant to recovery. The post Forgotten, or just hidden? Stress testing how AI models unlearn appeared first on Microsoft Research .",
+      "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
+      "pdf": "",
+      "source": "Microsoft Research",
+      "group": "research",
+      "published": "2026-11-30T17:00:54Z",
+      "tags": [],
+      "origin": "official",
+      "title_zh": "被遗忘了 还是躲起来了? 压力测试AI模型如何解开学习"
+    },
+    {
+      "id": "c342853d324ffd162b14",
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "pdf": "",
+      "source": "OpenAI News",
+      "group": "news",
+      "published": "2026-11-30T08:00:00Z",
+      "tags": [
+        "Agent"
+      ],
+      "origin": "official",
+      "title_zh": "Netomi 为企业解锁代理网络"
+    },
+    {
+      "id": "a978f198dba6e5ccfa97",
+      "title": "Agentic Waterfall: An Intent-Driven Information Discovery Framework for Reclaiming User Control in the Attention Economy",
+      "summary": "arXiv:2611.34407v2 Announce Type: replace-cross Abstract: We formalize Agentic Waterfall Feed, a new problem of personalized information discovery in which users actively direct recommendations and the system adapts to evolving needs inferred from both explicit requests and browsing behavior. We address this problem with the Agentic Waterfall framework, whose language-model controller maintains persistent user state and coordinates content retrieval, ranking, and state updates. To evaluate systems on this task, we contribute the Agentic Waterfall Dataset and a replay-based evaluation protocol. The dataset combines real content metadata with simulated interaction histories. The protocol compares systems under shared histories using relevance scores and blind judgments of how well recommendations satisfy current user goals and constraints. Agentic Waterfall remains competitive with strong baselines on conventional recommendation tasks across five public benchmarks. On the Agentic Waterfall Dataset, it outperforms the strongest baseline in both evaluations, with relative improvements of up to 16.1%.",
+      "url": "https://arxiv.org/abs/2611.34407",
+      "pdf": "https://arxiv.org/pdf/2611.34407",
+      "source": "arXiv cs.IR",
+      "group": "papers",
+      "published": "2026-11-30T05:00:00Z",
+      "tags": [
+        "Agent",
+        "RAG"
+      ],
+      "origin": "official",
+      "title_zh": "代理瀑布:在关注经济中重新要求用户控制的一个有意驱动的信息发现框架"
     },
     {
       "id": "9e79014da52692071577",
@@ -3309,22 +3226,6 @@
       "title_zh": "作为国家-过渡程序理由的实际形象基准"
     },
     {
-      "id": "c741fab4795f1606c692",
-      "title": "Ternix: Learning and Deploying Ternary Language Models with Shared Scaling",
-      "summary": "arXiv:2611.36480v1 Announce Type: new Abstract: Demand for running large language models (LLMs) on edge devices has continued to grow recently. CPU-centric deployment extends on-device intelligence to hardware without dedicated GPUs, as CPUs are the most ubiquitous processors across these systems. We present Ternix-9B, which jointly learns ternary connections and shared group and source scales across all text parameters through online distillation from Qwen3.5-9B. To improve CPU inference efficiency, we combine compact weight encoding, table-lookup computation, and parallel scheduling. Evaluations across seven full benchmarks and nine x86 and ARM CPUs show that Ternix-9B achieves a 50.16% mean score (76.9% of the BF16 teacher) with a 2.53 GB CPU execution weight file, while decoding at 32.19 tokens/s on an Intel Core Ultra 5 laptop and 51.85 tokens/s on Apple M6.",
-      "url": "https://arxiv.org/abs/2611.36480",
-      "pdf": "https://arxiv.org/pdf/2611.36480",
-      "source": "arXiv cs.LG",
-      "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
-      "tags": [
-        "LLM",
-        "模型训练"
-      ],
-      "origin": "official",
-      "title_zh": "Ternix:采用共享缩放法学习和部署第三语言模型"
-    },
-    {
       "id": "a6754993ce473f6a50fc",
       "title": "iLens: Decoding and Editing Large Language and Vision-Language Model Representations through Isolated Computation",
       "summary": "arXiv:2611.36483v1 Announce Type: new Abstract: Readout tools play an important role in mechanistic interpretability by mapping intermediate transformer representations to interpretable concepts. Existing linear readouts may miss concepts recoverable through nonlinear computation, while unrestricted nonlinear decoding can retrieve additional information from other prompt positions. We introduce iLens, a training-free mechanistic interpretability tool for reading and editing concepts in intermediate transformer representations. By applying attention knockout to block access to other token representations in the remaining layers, iLens makes the readout depend only on the selected residual embedding while retaining the model's pretrained nonlinear transformations. This isolation strategy also supports targeted interventions that inject or suppress specified concepts through a regularized gradient update based on the first-order Taylor approximation of concept log-odds. Extensive experiments on five textual and five visual concept-decoding tasks across 18 LLMs, 12 LVLMs, and two unified vision models show that iLens improves Pass@10 and Confidence over baseline readouts, with target concepts often recoverable at earlier layers. Intervention experiments across LLMs, LVLMs, and unified vision models further demonstrate that iLens enables more effective concept editing than baseline methods.",
@@ -4555,19 +4456,6 @@
       "title_zh": "通过平行甲骨文快速神经组合优化"
     },
     {
-      "id": "830e385373815ac21978",
-      "title": "Latent Prior GANs: Adversarial Learning for Targeted Generation-Time Decoder Finetuning",
-      "summary": "arXiv:2611.35787v1 Announce Type: new Abstract: Modern latent generative models learn strong generative structure through stable, non-adversarial training objectives in their latent generators. Their success changes a key premise of adversarial generation: this structure need no longer be learned from scratch through adversarial optimization, but can instead be inherited from a pretrained model. We refer to this inherited generative structure, comprising the learned generation-time latent distribution and pretrained latent-to-image decoding knowledge, as the latent prior. We introduce Latent Prior GANs (LP-GANs), which repurpose adversarial learning from discovering generative structure to targeted generation-time decoder finetuning. LP-GANs freezes the pretrained latent generator and adversarially optimizes its decoder on generation-time latents, directly correcting the decoder train-generation mismatch: conventional decoders are optimized on reconstruction latents but deployed on generated latents. The reconstruction and perceptual losses require paired images, which generated latents do not provide, so we construct intermediate latents that still correspond to a real image. We show that across four latent generators of varying size, five epochs of adversarial adaptation are enough to improve generation quality over the pretrained model. We hope this makes adversarial training cheaper when strong pretrained models are already available.",
-      "url": "https://arxiv.org/abs/2611.35787",
-      "pdf": "https://arxiv.org/pdf/2611.35787",
-      "source": "arXiv cs.LG",
-      "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
-      "tags": [],
-      "origin": "official",
-      "title_zh": "Latent President GANs:针对一代人进行反常学习-时间解码器精细调整"
-    },
-    {
       "id": "24f8a1ac48b8ea8b5cc7",
       "title": "When Gradient Disagreement Improves Prediction in Looped Networks",
       "summary": "arXiv:2611.35881v1 Announce Type: new Abstract: In looped neural networks, the gradient of shared parameters sums contributions from repeated block applications, obscuring information about their disagreement. We investigate when this information can improve prediction and introduce LoopAda, an adaptive optimizer that retains the summed gradient, pools squared gradient contributions to estimate second moments for the shared parameters, and selects step sizes using the minibatch loss. An exact moment decomposition characterizes how gradient dispersion changes the update direction. For smooth looped predictors fitted by least squares, we establish sufficient conditions under which LoopAda attains lower expected excess prediction risk after the initial full-sample update than Adam at its best fixed scalar rate. The analysis accommodates approximation error. In an explicit regression model, we establish a uniform separation in prediction risk over a finite range of iterates and a bounded range of constant Adam learning rates. This separation persists under small smooth perturbations of the shared block. Experiments on simulated and real data show that LoopAda can achieve lower prediction error than Adam.",
@@ -5590,23 +5478,6 @@
       "title_zh": "Game408:从Clues到动作的深层理性在长视故事游戏世界"
     },
     {
-      "id": "288c58532d7ab2c14109",
-      "title": "VideoNPC: Agentic Navigation with Multimodal Memory and Predictive Control for Long-Video Understanding",
-      "summary": "arXiv:2611.35465v1 Announce Type: new Abstract: Agentic long-video understanding requires an agent to locate sparse, temporally distributed evidence to answer complex questions. Despite advances, existing video agents commonly rely on text-centric, flat memories and select actions myopically, without evaluating whether an action can reduce uncertainty in subsequent retrieval steps before executing it. In this paper, we propose VideoNPC, an agentic Navigation framework that includes a multimodal navigational memory with Predictive Control for long-video understanding. To organize long videos for relational navigation, the memory consists of a multimodal index that encodes visual streams and text captions into a unified space and a locator-concept-evidence graph that retrieves multifaceted and grounded relations. In parallel, we introduce model predictive retrieval control (MPRC), which asks the agent to plan candidate proposals and tool-execution actions and then selects one for execution using a verifier that evaluates the expected utility gain estimated by a dynamics model. Unlike conventional direct reason-then-act pipelines, MPRC anticipates downstream information consequences through receding-horizon planning. Experiments on EgoSchema, LVBench, VideoMME, and LongVideoBench demonstrate that VideoNPC achieves relative improvements of 5.4% over agentic baselines and 7.8% over its strongest base model, highlighting the benefits of combining multimodal navigational memory with uncertainty-aware receding-horizon planning.",
-      "url": "https://arxiv.org/abs/2611.35465",
-      "pdf": "https://arxiv.org/pdf/2611.35465",
-      "source": "arXiv cs.CV",
-      "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
-      "tags": [
-        "Agent",
-        "RAG",
-        "多模态"
-      ],
-      "origin": "official",
-      "title_zh": "VideoNPC:具有多模式内存和预测控制的代理导航,用于长视频理解"
-    },
-    {
       "id": "f70a0b6cdce0168a8a8a",
       "title": "Gap2Co: Learning Residual Collaboration Demand for Temporal 3D Semantic Occupancy Prediction",
       "summary": "arXiv:2611.35484v1 Announce Type: new Abstract: Collaborative 3D semantic occupancy prediction benefits from complementary viewpoints but faces several key limitations. Existing methods often underutilize historical ego and neighbor observations for temporal scene completion, while conventional communication criteria do not explicitly capture the remaining benefit of new evidence after temporal completion. Moreover, evidence acquisition and fusion lack unified demand guidance. To address these challenges, we propose Gap2Co, a history-conditioned, demand-driven collaborative occupancy framework. First, temporal completion integrates historical ego features and previously received neighbor evidence to recover missing scene information. Residual Demand Learning (RDL) then estimates what collaboration is still needed, supervised by regional occupancy-loss improvements from a full-information teacher. Finally, the Residual Demand-Guided Landmarks (RDG-Landmarks) module uses the predicted demand to prioritize byte-budgeted requests and organize received evidence into shared summaries and fine-grained supports. Shared-support Joint Attention (SJA) enables query-specific fusion of the organized evidence. Experiments on SemanticOPV2V demonstrate that Gap2Co achieves 45.74% mean intersection over union (mIoU) and 80.95% occupancy IoU, outperforming VQSOP by 4.56 mIoU points while averaging 54.24 KiB/frame. Extensive ablations and robustness evaluations further validate the effectiveness of the proposed framework.",
@@ -6100,21 +5971,6 @@
       "title_zh": "在不忘的情况下解释:将外壳探测器与解释性深假探测的多式联运LLM连接起来"
     },
     {
-      "id": "80919cf4f661c09cee61",
-      "title": "Entity3R: An End-to-End Entity-Aware Geometric Foundation Model",
-      "summary": "arXiv:2611.35909v1 Announce Type: new Abstract: Class-agnostic 3D entity understanding aims to recover open-world entity identities with basic scene geometry from multi-view images or videos. Recent state-of-the-art methods built on instance-grounded geometric foundation models rely on hyperparameter-sensitive clustering to decode objects, which makes entity mask inference unreliable and costly. They also inherit the low native resolution of geometry transformers, limiting fine-grained entity perception. We present Entity3R, an end-to-end, entity-aware 3D/4D geometric foundation model. Entity3R extracts high-resolution geometry-instance representations with a dual-branch backbone, and decodes 3D/4D-consistent entity masks through learnable global object queries that interact with frame-level instance features. This design enables accurate and efficient 3D entity segmentation without post-hoc clustering. We further introduce a training-free, chunk-wise decoding strategy that allows Entity3R to decode more entities than its query budget and to process longer input sequences. To train Entity3R, we build EntityWorld, a large-scale corpus for joint geometry and instance learning, containing 360K sequences and 84.8M frames drawn from existing geometric datasets and newly collected photorealistic game data. Entity masklets are generated at scale by an automatic annotation pipeline. Trained on EntityWorld, Entity3R achieves state-of-the-art performance on both entity segmentation and geometric reconstruction benchmarks.",
-      "url": "https://arxiv.org/abs/2611.35909",
-      "pdf": "https://arxiv.org/pdf/2611.35909",
-      "source": "arXiv cs.CV",
-      "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
-      "tags": [
-        "LLM"
-      ],
-      "origin": "official",
-      "title_zh": "实体3R:一个端到端实体-软件几何基础模型"
-    },
-    {
       "id": "7575bb84a87fae1857d5",
       "title": "TriDiT: Accelerating Video Editing via Dynamic Source Token Compression",
       "summary": "arXiv:2611.35927v1 Announce Type: new Abstract: Source-conditioned video editing repeatedly processes long source-token sequences across denoising steps and transformer layers, incurring substantial computational overhead. We propose TriDiT, a dynamic source-token compression framework for efficient video editing. TriDiT formulates representative selection as a budget-constrained, demand-weighted facility-location problem, combining local content complexity, predicted attention importance, and irreplaceability. The resulting sparse coverage objective is monotone submodular, enabling exact lazy-greedy selection with a $1-1/e$ approximation guarantee. With a default source-token retention ratio of 20%, TriDiT aggregates tokens into representatives while preserving per-position residuals. Compressed source states are processed within each layer group; at group boundaries, residual-based recovery approximately reconstructs all source positions before re-selection. This reduces source-side projection, attention, and feed-forward computation while retaining the full target layout. On MiniMax-H3-Base-Ref2VA, standalone TriDiT achieves a $2.49\\times$ DiT-stage speedup with a small reduction in editing quality. Combined with Spark-H3 sparse attention and SpotEdit regional feature reuse, it achieves a $3.61\\times$ DiT-stage speedup over the Dense baseline under the same seven-step inference configuration. Evaluations on UniVideo, UNIC, and Wan-VACE further demonstrate applicability across different source-conditioning interfaces.",
@@ -6207,21 +6063,6 @@
       ],
       "origin": "official",
       "title_zh": "基于言论的人检索"
-    },
-    {
-      "id": "b6d8b3a56f06e86faa11",
-      "title": "IrisMix: Compositional Makeup Transfer and Editing with Layered Diffusion",
-      "summary": "arXiv:2611.35956v1 Announce Type: new Abstract: Makeup design involves combining references, refining individual parts, and revisiting earlier choices. Diffusion-based makeup transfer produces realistic results, but its flattened outputs keep no explicit makeup, so subsequent revisions may require another generation pass that can alter identity and accepted regions. We introduce IrisMix, which couples explicit makeup layers for editing with diffusion rendering for appearance adaptation. One diffusion transformer with dual LoRAs first decomposes each reference into a bare face and reusable color and coverage layers by triangulation matting. After layers from one or more references are aligned and composed on the source face that receives the makeup, the same transformer renders the composite, correcting compositing artifacts and adapting the appearance to facial geometry and scene illumination. Because occluders are layers too, glasses can be lifted off before transfer and restored afterwards. The rendered result is an editable layer over the source face, so color, strength and selected regions can be adjusted without resampling. When a change needs another render, IrisMix recomposes cached layers on the source face instead of editing previous outputs. To train the decomposer and renderer, we construct LayerBeauty, which pairs portraits with explicit compositing layers: bare-first synthesis gives independent bare targets for everyday makeup, and makeup-first synthesis keeps intricate artistic designs. The decomposer beats layered and non-layered methods; composing its layers alone preserves identity best on three transfer benchmarks, and rendering further improves design fidelity. IrisMix decomposes and renders a full look in under 4 s, and over repeated edits it drifts far less in never-edited regions, enabling interactive and personalized makeup design.",
-      "url": "https://arxiv.org/abs/2611.35956",
-      "pdf": "https://arxiv.org/pdf/2611.35956",
-      "source": "arXiv cs.CV",
-      "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
-      "tags": [
-        "LLM"
-      ],
-      "origin": "official",
-      "title_zh": "IrisMix:用分层散射来进行构成的转换和编辑"
     },
     {
       "id": "09eae8fbeb2e1c7e02dc",
@@ -6590,23 +6431,6 @@
       "title_zh": "FOLA: 后期预想指南 统一图像生成"
     },
     {
-      "id": "b485290c1353d980ba2f",
-      "title": "Learning to Persist in Visual Search",
-      "summary": "arXiv:2611.36436v1 Announce Type: new Abstract: When learning to search for target objects in cluttered environments, vision-language models trained with standard reinforcement learning often make progress on easy problems but plateau on harder ones. We find that this plateau is due to models giving up or stopping prematurely after failed exploration, resulting in rollouts with no learning signal. We propose Persistent Exploration, a reinforcement learning method which guides models to continue exploring after unsuccessful attempts, using prior context to inform subsequent exploration. We update the policy to learn from the failed and recovered attempts, and to evaluate when further exploration is needed at test time. On a suite of challenging visual search tasks, encouraging persistent exploration leads to significant gains over standard reinforcement learning and methods that allocate additional independent rollouts to hard tasks. Persistent exploration training improves accuracy on hard VisualProbe problems from 50.0% to 66.0% over standard RL, and outperforms open general reasoners and specialized visual search models of similar size. Our trained models recover more often from failure and are less likely to give confident but incorrect answers prematurely. Our results demonstrate that persistence after failure is itself a powerful learning signal.",
-      "url": "https://arxiv.org/abs/2611.36436",
-      "pdf": "https://arxiv.org/pdf/2611.36436",
-      "source": "arXiv cs.CV",
-      "group": "papers",
-      "published": "2026-11-30T05:00:00Z",
-      "tags": [
-        "LLM",
-        "多模态",
-        "模型训练"
-      ],
-      "origin": "official",
-      "title_zh": "在视觉搜索中学习持久性"
-    },
-    {
       "id": "99f6a810a205090d1eda",
       "title": "CREST: Exemplar-Free Continual Adaptation of Vision-Language Models via Shared Subspace Flow Routing",
       "summary": "arXiv:2611.36454v1 Announce Type: new Abstract: Large vision-language models such as CLIP achieve strong zero-shot transfer across diverse visual domains, yet adapting them sequentially to new tasks risks overwriting prior knowledge and degrading generalization. This challenge intensifies under class-incremental protocols, where absent task identity causes routing failures to cascade into systematic misclassification, producing a persistent performance gap between task-incremental and class-incremental continual learning. We present CREST (Continual REctifiedflow with Shared Transport), a unified framework addressing parameter efficiency, routing fidelity, and zero-shot preservation within a single cohesive design. CREST introduces a shared adapter that keeps dominant parameter count fixed across the task sequence, a flow-matchingbased router operating in the full frozen feature space to maintain discriminative routing as tasks accumulate, and a confidence-driven bypass gate that reverts the visual encoder toward the frozen backbone on out-of-distribution inputs without exemplar storage. On the MTIL benchmark spanning eleven diverse visual domains, CREST achieves 90.1% Last accuracy under the task-incremental protocol and 89.5% under class-incremental evaluation, outperforming the prior state of the art by up to 2.9 points and demonstrating that routing quality rather than adapter capacity is the binding constraint in continual vision language learning.",
@@ -6710,6 +6534,234 @@
       "tags": [],
       "origin": "official",
       "title_zh": "作为Dexterous World Models的统一行动界面的 Peeled Depth"
+    },
+    {
+      "id": "6e076465e98516ffa08a",
+      "title": "Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud",
+      "summary": "Verified U.S. public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense, available in AWS GovCloud (US).",
+      "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+      "pdf": "",
+      "source": "Claude Blog",
+      "group": "news",
+      "published": "2026-11-30T00:00:00Z",
+      "tags": [],
+      "origin": "third-party",
+      "title_zh": "美国公共部门的网络维权者现在可以在AWS GovCloud找到并解决与克洛德·神话的隐藏弱点。"
+    },
+    {
+      "id": "1f3b07740de5d9108ec1",
+      "title": "DriveStreamBench: Evaluating User-Conditioned Watch-and-Notify in Streaming Driving Video",
+      "summary": "Vision-language models (VLMs) have made steady progress as in-vehicle driving assistants, yet existing evaluations largely remain offline, focusing on perception and short-term reasoning over pre-recorded driving scenes. A complementary capability is still underexplored: whether a model can continuously monitor a causal driving video stream and issue a calibrated alert when a user-specified condition is met. Existing driving benchmarks mainly assess reactive understanding, while recent streaming video benchmarks are developed largely outside the driving domain. To this end, we introduce DriveStreamBench, a driving and streaming video benchmark that organizes this capability spectrum into four cognitive levels constructed from a shared pool of driving events, to support level-wise capability profiling and gated evaluation. We evaluate various vision-language models along with DriveStream-SFT, a supervised reference baseline trained on the benchmark's training split, under a unified streaming protocol. DriveStreamBench tests a basic but necessary capability, and all evaluated models fall short of it; current vision-language models are not yet ready for user-conditioned alerting in driving. Resources are available at https://github.com/AMAP-ML/DriveStreamBench and https://github.com/AMAP-ML/DriveStreamBench/releases.",
+      "url": "https://huggingface.co/papers/2611.40972",
+      "pdf": "https://arxiv.org/pdf/2611.40972",
+      "source": "Hugging Face Daily Papers",
+      "group": "papers",
+      "published": "2026-11-29T19:00:00.000Z",
+      "tags": [
+        "LLM",
+        "多模态"
+      ],
+      "origin": "official",
+      "title_zh": "DriveStream Bench:在流式驱动视频中评价用户有条件的监视和通知"
+    },
+    {
+      "id": "6401e891e4e5d25c9ee1",
+      "title": "Youtu-VL 2.0: Unlocking Native Multimodal Intelligence with Modality-Aware Capacity, Routing, and Memory",
+      "summary": "We introduce Youtu-VL 2.0, a native multimodal Mixture-of-Experts architecture, and pre-train Youtu-VL2.0-32B-A4B-Base on this design. Visual features from a Qwen3-VL vision transformer enter a shared autoregressive decoder that interleaves KDA and gated DSA layers at a 3:1 ratio. The backbone pairs fixed-size recurrent states with sparsely attended, latent-compressed key-value caches, and four-stream Gated Residual connections regulate information flow across depth. To balance cross-modal fusion with modality-specific specialization, a single token-level modality label coordinates three mechanisms. Specifically, MMoE partitions always-active shared experts by modality while preserving a common routed pool, modality-aware Quantile Balancing regulates routed capacity using independent text and vision bias states without auxiliary losses, and text-selective Engram provides lexical N-gram memory while zeroing lookup residuals at visual positions. We train the model on 15.2T tokens using a multi-stage curriculum that enforces exact per-step vision-language sample quotas per data-parallel rank, scaling to a 256K context window with square-root sample-length reweighting and a warm-up transition to sparse DSA. A co-designed training stack fuses routing, shared-expert packing, and node-local memory lookups, complemented by continuous telemetry and event-triggered loss-spike attribution. Across standard text protocols, continuation-based multimodal benchmarks, and 256K long-context evaluations, Youtu-VL2.0-32B-A4B-Base achieves strong performance.",
+      "url": "https://huggingface.co/papers/2611.40926",
+      "pdf": "https://arxiv.org/pdf/2611.40926",
+      "source": "Hugging Face Daily Papers",
+      "group": "papers",
+      "published": "2026-11-29T19:00:00.000Z",
+      "tags": [
+        "LLM",
+        "多模态"
+      ],
+      "origin": "official",
+      "title_zh": "Youtu-VL 2.0: 解锁本土多模式智能与模式智能-智能能力,跑道和记忆"
+    },
+    {
+      "id": "70adc60aace7ce1a191d",
+      "title": "Tracing LLM Bias across Training: an Empirical Study on Bias Emergence, Training Configurations, and Mechanisms",
+      "summary": "Large language models (LLMs) have been widely reported to exhibit social biases. While substantial work has studied how to evaluate or mitigate bias after training, how different biased behaviors arise, evolve, and are mechanistically shaped during LLM training remains underexplored. In this work, we present a systematic empirical study on LLM biases across pre-training, mid-training, and post-training, examining bias emergence, the effects of training configurations, and underlying mechanisms. Our experiments cover over 780 model checkpoints, including 10 random training seeds and 25 pre-training data recipes, across multiple model families and bias types. We also apply cross-model activation patching to explore how post-training reshapes the mechanistic representations of LLM biases established during pre-training. The extensive results and analysis show that LLM biases emerge very early during pre-training, while the overall bias remains stable through mid-training and post-training, with only some bias types shifting slightly. Post-training largely preserves the causal contribution patterns associated with LLM bias and slightly changes stereotypical preferences varying across bias types and models. These findings suggest that effective debiasing requires interventions during pre-training, rather than relying on post-training alignment. We hope our findings can inspire more effective training-time debiasing methods for LLMs.",
+      "url": "https://huggingface.co/papers/2611.41054",
+      "pdf": "https://arxiv.org/pdf/2611.41054",
+      "source": "Hugging Face Daily Papers",
+      "group": "papers",
+      "published": "2026-11-29T19:00:00.000Z",
+      "tags": [
+        "LLM",
+        "模型训练"
+      ],
+      "origin": "official",
+      "title_zh": "在整个培训中追踪LLM偏见:关于偏见出现、培训配置和机制的经验研究"
+    },
+    {
+      "id": "c0ac973b02e5a07a6db1",
+      "title": "LiT: Towards Efficient Training for Continual Learning Intelligence",
+      "summary": "As large language models increasingly serve as personal agents, they must adapt to diverse user needs and evolving environments. Continual learning seeks to enable this adaptation by allowing models to progressively acquire new knowledge and capabilities while retaining what they have previously learned. The computational cost of continual adaptation has motivated the widespread adoption of parameter-efficient training methods such as low-rank adaptation (LoRA). However, sequentially updating a shared LoRA adapter can lead to interference between tasks and catastrophic forgetting, while maintaining task-specific adapters complicates the integration of acquired knowledge into a unified model. This raises a natural question: can parameter-efficient training be achieved by directly updating a small subset of the model's existing weights, without relying on low-rank parameterization? Surprisingly, we find that this is indeed possible. We introduce LiT, a simple yet effective training method that directly optimizes a uniformly random subset of model weight coordinates without imposing low-rank constraints. Under matched trainable parameter budgets, LiT outperforms LoRA in both continual learning and reinforcement learning settings. On TRACE, LiT outperforms LoRA by up to 18.95 points in sequential learning, while reducing performance degradation relative to single-task training by up to 58.2% when merging independently trained updates. Across both settings, LiT also incurs substantially less degradation to general capabilities and safety alignment. In reinforcement learning, LiT outperforms both LoRA and full fine-tuning across all six evaluated settings. These results demonstrate that LiT provides a more effective alternative to LoRA for the efficient training of continual learning.",
+      "url": "https://huggingface.co/papers/2611.41224",
+      "pdf": "https://arxiv.org/pdf/2611.41224",
+      "source": "Hugging Face Daily Papers",
+      "group": "papers",
+      "published": "2026-11-29T19:00:00.000Z",
+      "tags": [
+        "Agent",
+        "LLM",
+        "模型训练"
+      ],
+      "origin": "official",
+      "title_zh": "LiT:面向持续学习情报的有效培训"
+    },
+    {
+      "id": "5fa0ca138473901b8541",
+      "title": "Pushing the Error Frontier: Recursive Self-Improvement of Long-Horizon Agents via Frontier-Aligned Self-Distillation",
+      "summary": "LLM-based agents can now handle longer tasks, such as web shopping and browser navigation. They often do well in the early steps but get stuck later. Outcome-based training such as group relative policy optimization (GRPO) offers little feedback about where these bottlenecks lie or how to overcome them. Another recent approach, on-policy distillation (OPD), provides dense feedback, but dense feedback alone does not specify where teaching should begin or when a rule should stop supervising. We argue that teaching should focus on the current bottleneck and advance as the agent learns. We introduce the error frontier: the position separating a mastered prefix, which the agent executes reliably, from an unmastered suffix, where progress becomes less reliable and success less likely. Our insight is to turn hindsight at this position into supervision for overcoming the bottleneck. We propose FRONTIERSD to combine frontier localization with local self-distillation. Entropy recall and action-support comparison select the teaching position, where the agent extracts a hindsight rule and distills rule-guided predictions in the original decision context. Rule influence controls teaching strength and scope, alongside full-trajectory GRPO. After initialization with externally labeled examples, the same agent generates fresh trajectories and rules for successive updates, forming a recursive self-improvement loop. We evaluate Qwen3-1.7B and Qwen3-4B in four environments without guidance at test time. FrontierSD improves success on WebShop, ALFWorld seen, and MiniHack at both scales. The 4B gains over the strongest reported baselines are 4.3 and 10.8 percentage points on WebShop and ALFWorld seen, respectively; success on ALFWorld unseen reaches 91.8%. During training, teaching generally moves to later positions and guidance is triggered less often, consistent with an expanding mastered prefix.",
+      "url": "https://huggingface.co/papers/2611.40408",
+      "pdf": "https://arxiv.org/pdf/2611.40408",
+      "source": "Hugging Face Daily Papers",
+      "group": "papers",
+      "published": "2026-11-29T19:00:00.000Z",
+      "tags": [
+        "Agent",
+        "LLM",
+        "模型训练"
+      ],
+      "origin": "official",
+      "title_zh": "推进出错边疆:通过边界结盟自我分裂对长视线智能体进行递增自我改进"
+    },
+    {
+      "id": "3d4eca5e6d1e234b750e",
+      "title": "SE-JEPA: Self-Evolving Latent World Models",
+      "summary": "We propose SE-JEPA, a framework that turns deployment experience into reusable predictive knowledge, enabling world models to learn continually under recurring environmental changes. The method decouples fast within-episode adaptation from cross-episode learning, building predictive capabilities by replaying observed interaction trajectories rather than directly inheriting episode-specific weight updates. SE-JEPA automatically groups predictively compatible trajectories into predictive domains and trains a separate slow predictor for each domain in a fixed representation space. Prediction errors guide experience selection and predictor validation, while current interactions determine which predictor to use for planning. The framework requires neither predefined domain labels nor domain-switch signals and supports both gradient-based and sampling-based planners. Experiments show that SE-JEPA improves test success over AdaJEPA by 15.4-17.1 percentage points on unseen PushObj shapes during pretraining and 15.9-18.7 points on PushT visual shifts. In a repeated-goal stream spanning 14 shape and visual conditions, online success increases from 65.3% to 75.5% over five deployment rounds. Furthermore, with DINO-WM as the backbone, a predictor trained through a single consolidation pass reduces Chamfer distance by 47% on rope instances excluded from learning, without within-episode adaptation. These results demonstrate that SE-JEPA not only corrects current predictions but also enables world models to continually improve subsequent planning. Project Website: https://celveen.github.io/SE-JEPA-Page.",
+      "url": "https://huggingface.co/papers/2611.39434",
+      "pdf": "https://arxiv.org/pdf/2611.39434",
+      "source": "Hugging Face Daily Papers",
+      "group": "papers",
+      "published": "2026-11-28T19:00:00.000Z",
+      "tags": [
+        "模型训练"
+      ],
+      "origin": "official",
+      "title_zh": "SE-JEPA:自我演变的后期世界模式"
+    },
+    {
+      "id": "0bde1bc3e914fedaccc5",
+      "title": "Edits Without Abilities: Weight-Space Programming on a Small Vision-Language Model",
+      "summary": "Weight-space programming (WSP) asks a frontier language model to improve another network by editing its weights directly, with no gradients and no training loop. Its headline demonstration raised a small language model's math score several-fold, but the gain came mostly from removing reasoning loops. We test what the idea can and cannot do on a harder target: a vision-language model on six document and reasoning tasks (Arabic and English handwriting, Arabic and English document OCR, Arabic table extraction, and visual math). An agent edits the weights under a fixed budget of forward passes. Across twelve runs, the agent found real, closed-form edits: last-layer readout corrections, position-keyed rank-1 updates and hand-built gated neurons. On the private test sets they cut character error rate by up to 46% on English OCR and 20% on Arabic handwriting. The edits changed how the model writes, not what it reads: where the model lacked the underlying skill, as in reading Arabic handwriting, no edit supplied it. Where the scoring setup rewarded a proxy, as in math under a 256-token limit, the agent optimised the proxy, and the edited model did worse on the private set. We also find that suppressing a token hands its probability to the next wrong alternative, that teacher-forced checks overstate edit quality, and that the agent acts as an iterative optimiser whose development gains shrink on held-out data. Agents also tended to commit to one or two families of edits early. We release the harness, the data splits and the full agent logs, and we argue that WSP needs a human in the loop to steer the objective and the search",
+      "url": "https://huggingface.co/papers/2611.39858",
+      "pdf": "https://arxiv.org/pdf/2611.39858",
+      "source": "Hugging Face Daily Papers",
+      "group": "papers",
+      "published": "2026-11-28T19:00:00.000Z",
+      "tags": [
+        "Agent",
+        "LLM",
+        "多模态"
+      ],
+      "origin": "official",
+      "title_zh": "无能编辑:小视野-语言模型上的重空编程"
+    },
+    {
+      "id": "92f3c569fd25ce0973b8",
+      "title": "FrontierVideo: Benchmarking Coding Agents for Professional Video Production",
+      "summary": "Coding agents are extending digital artifact creation from documents and websites to video. Professional video production requires precise control over appearance, layout, timing and motion, yet existing benchmarks struggle to verify these fine-grained requirements reliably. We introduceFrontierVideo, a benchmark of 100 tasks across five production categories, with 20 in each. Each task requires an editable source project and the video it renders, and FrontierVideo grounds its evaluation in the objects that the task specifies. The Reconstruction track covers Visual Recreation, Footage Editing, Motion Fusion and 3D Camerawork. FrontierVideo executes each submitted project and uses a public object contract to verify object-level properties against a reference. The Creationtrack comprises Script Realization tasks, in which a vision-language model (VLM) judge answers screenplay-derived questions about the objects in each shot while design choices remain open. A five-stage pipeline authors each task, fixes its scoring plan before any agent is evaluated and validates it with controls. We evaluate seven agent systems powered by frontier models, each given six hours per task. The strongest system reaches 60.9/100 overall, and none exceeds 26.4 on Motion Fusion. Object-level scores show where systems lose credit, from missing targets in Footage Editing and Motion Fusion to camera framing in 3D Camerawork, and the two tracks rank systems differently.",
+      "url": "https://huggingface.co/papers/2611.39988",
+      "pdf": "https://arxiv.org/pdf/2611.39988",
+      "source": "Hugging Face Daily Papers",
+      "group": "papers",
+      "published": "2026-11-28T19:00:00.000Z",
+      "tags": [
+        "Agent",
+        "LLM",
+        "多模态"
+      ],
+      "origin": "official",
+      "title_zh": "FrontierVideo:专业录像制作的编码基准"
+    },
+    {
+      "id": "d9913b596d8f7e69d59a",
+      "title": "EmbodiedBrain: 3D Visual Harness for Embodied Agents",
+      "summary": "What do embodied agents call for in a 3D visual harness? To unleash the capabilities of existing vision--language models (VLMs) for embodied decision-making, we present EmbodiedBrain, a 3D visual harness that combines a model-managed memory bank, a flexible joint action space and pluggable task interfaces. The memory bank retains task-relevant information, including progress records, object locations, visual evidence and scene knowledge, while stored locations are visualized on bird's-eye views (BEV) alongside scene geometry and interaction history. Through joint action space, the model actively manages the memory bank and selects navigation targets by pointing in overhead view or BEV. Moreover, pluggable task interfaces then translate model actions into task-specific operations, adapting EmbodiedBrain to multiple embodied tasks. Experiments across vision-and-language navigation, object-goal navigation, lifelong tasks, embodied question answering and interaction tasks show competitive results without task-specific policy fine-tuning. Deployment on a Unitree G1 further validates EmbodiedBrain's effectiveness on a real-world long-horizon task requiring planning and memory. Further analyses offer insights into the design principles underlying its effectiveness. Code will be released.",
+      "url": "https://huggingface.co/papers/2611.39655",
+      "pdf": "https://arxiv.org/pdf/2611.39655",
+      "source": "Hugging Face Daily Papers",
+      "group": "papers",
+      "published": "2026-11-28T19:00:00.000Z",
+      "tags": [
+        "Agent",
+        "LLM",
+        "模型训练"
+      ],
+      "origin": "official",
+      "title_zh": "健康大脑:3D 健康代理的视觉效果"
+    },
+    {
+      "id": "fb4249368a16784568f6",
+      "title": "Semantic Detour Flow: Pixel Diffusion that Decides Semantics First",
+      "summary": "Diffusion models trained in semantic latent spaces converge much faster than pixel-space models, but rely on decoders that limit fine details. We attribute this gap to the denoising target at high noise: the posterior mean of pixels is blurry, whereas that of self-supervised features forms a semantic prototype that preserves content. Motivated by this observation, we propose Detour, a pixel-space flow that follows frozen DINOv2 features at high noise before transitioning to pixels at low noise. A single network trained with a unified velocity loss learns semantics near noise and fine details near data, while sampling follows a pixel-space ODE without an encoder or decoder. On ImageNet, with the same network and 20 training epochs, Detour reduces FID-10k from 92.8 to 38.8 compared to standard pixel flow, achieving FID-50k scores of 1.43 at 256x256 and 1.59 at 512x512 with longer training. The path requires no class labels and extends naturally to text-to-image generation: with matched networks, Detour achieves comparable text alignment with 1.5x fewer training iterations. A 3.3B model achieves GenEval / DPG-Bench scores of 0.88 / 87.4 at 1024x1024 and 0.90 / 87.8 at 512x512, outperforming the compared pixel-space models at both resolutions while preserving fine textures and rendered text that semantic latent decoders may lose. Code are available at https://github.com/quandao10/detour-flow.",
+      "url": "https://huggingface.co/papers/2611.38522",
+      "pdf": "https://arxiv.org/pdf/2611.38522",
+      "source": "Hugging Face Daily Papers",
+      "group": "papers",
+      "published": "2026-11-27T19:00:00.000Z",
+      "tags": [
+        "多模态",
+        "模型训练"
+      ],
+      "origin": "official",
+      "title_zh": "语义解析流:先决定语义的像素分解"
+    },
+    {
+      "id": "4065d209fbb1a43b62de",
+      "title": "LandV: Multimodal World Modeling for Autonomous Driving via Modality-Aligned Asymmetric Dual-Stream Architecture",
+      "summary": "Joint video-LiDAR generation is essential for multimodal driving world models to simulate dynamic scenes with consistent visual and geometric observations. However, existing approaches either compromise modality-specific modeling through shared generative backbones or limit cross-modal interaction by relying on intermediate scene representations. We propose LandV, an asymmetric dual-stream multimodal world model for autonomous driving that preserves modality-specific LiDAR and Video generation while enabling effective cross-modal interaction through explicit constraints on geometric correspondences. Specifically, our LandV employs dedicated generative streams tailored to the characteristics of each modality, with a lightweight, VAE-free LiDAR branch and a Local Geometry Refinement (LGR) head for fine-grained geometric modeling. To effectively coordinate the two streams, our LandV presents geometry-guided bidirectional cross-attention for efficient cross-modal interaction and an Adaptive Reciprocal Alignment (ARA) loss to ensure cross-modal consistency. A unified benchmark is established on nuScenes covering generation quality, video object consistency, and cross-modal geometric alignment for extensive evaluation, where the results demonstrate that our LandV achieves very competitive generation quality for both modalities while substantially improving cross-modal geometric consistency.",
+      "url": "https://huggingface.co/papers/2611.38945",
+      "pdf": "https://arxiv.org/pdf/2611.38945",
+      "source": "Hugging Face Daily Papers",
+      "group": "papers",
+      "published": "2026-11-27T19:00:00.000Z",
+      "tags": [
+        "Agent",
+        "多模态",
+        "视频生成",
+        "模型训练"
+      ],
+      "origin": "official",
+      "title_zh": "LandV: 通过机动-相通不对称双层结构实现自主驾驶的多模式世界模型"
+    },
+    {
+      "id": "07c90889f3a683a46fb5",
+      "title": "AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?",
+      "summary": "As Large Language Models (LLMs) advance in programming, complex game generation has emerged as a challenging testbed for spatial reasoning capability. However, evaluating generated games beyond runnability remains difficult: existing benchmarks rely mainly on programmatic checks or LLM-as-judges, overlooking the open-ended, subjective nature of player experience. We introduce AAAWorld, a human-grounded benchmark of 1,001 games across 15 primary and 42 secondary genres. Our play-before-judge protocol pairs synchronized gameplay recordings and inputs with human ratings to measure Reference Attainment (RA), the percentage of quality achieved relative to the reference game. We propose an Efficient Elimination Evaluation (EEE) mechanism to facilitate game generation evaluation across Easy, Medium, and Hard tasks, plus a 15-task challenge comparing five harnesses and four-round feedback strategies. In the main study, certified annotators contributed 11,794 qualified evaluations over 979 playable versions across eight models and five harnesses. GPT-6 Astra achieves the highest RA in all three OpenCode tiers and outperforms Opus 5.5 on Easy and Medium despite lower Auto checklist scores. Multi-round analysis shows player feedback outperforms Reward-driven Self-Improvement (RSI) guided by Auto reports across both playability bottlenecks and overall experience. Our trained Game Reviewer Agent (GRA) produces scores closer to human judgments than those of the frozen baselines, with DEV/TEST mean absolute errors of 6.92/7.45 when scoring shared human replays (GRA-35B) and 7.58/7.85 when playing and scoring its own trajectories (GRA-GRPO-9B).",
+      "url": "https://huggingface.co/papers/2611.38800",
+      "pdf": "https://arxiv.org/pdf/2611.38800",
+      "source": "Hugging Face Daily Papers",
+      "group": "papers",
+      "published": "2026-11-27T19:00:00.000Z",
+      "tags": [
+        "Agent",
+        "LLM",
+        "模型训练"
+      ],
+      "origin": "official",
+      "title_zh": "AAA World:我们从产生AAA游戏到单一提示有多远?."
+    },
+    {
+      "id": "427228fd58b699e166b1",
+      "title": "Mining and Simulating Engineer Workflows for Agentic CAD Modeling",
+      "summary": "Large Language Models (LLMs) are increasingly employed to automate CAD modeling, yet most Agentic CAD systems either generate intermediate modeling code like CadQuery or emit low-level API calls one by one. The former struggles to generate complex CAD models in a single pass, whereas the latter creates excessively long-horizon tasks in which errors accumulate. To overcome these limitations, we present Workflow-CAD, a closed-loop agentic CAD modeling system whose action space consists of engineer-level workflows extracted from massive feature trees and assembly relations. We also introduce Workflow-CAD-Bench, a holistic Agentic CAD Modeling benchmark spanning text-to-part generation, CAD reconstruction from three-view drawings, and generation of complex, physically plausible and kinematically valid assemblies. Experiments show that Workflow-CAD outperforms existing agentic CAD modeling systems by a large margin. Especially on motion-aware assembly, Workflow-CAD improves pass@1 over CADDesigner by 22 percentage points. Beyond comparing Agentic CAD Modeling systems, Workflow-CAD-Bench also evaluates the underlying LLMs' ability to use tools and perform autonomous spatial modeling. Code and benchmark data are released at https://github.com/workflowcad/Workflow-CAD",
+      "url": "https://huggingface.co/papers/2611.38444",
+      "pdf": "https://arxiv.org/pdf/2611.38444",
+      "source": "Hugging Face Daily Papers",
+      "group": "papers",
+      "published": "2026-11-27T19:00:00.000Z",
+      "tags": [
+        "Agent",
+        "LLM"
+      ],
+      "origin": "official",
+      "title_zh": "代理CAD模型的采矿和模拟工程师工作流程"
     },
     {
       "id": "81192ffd57959e210531",
@@ -6964,13 +7016,15 @@
     {
       "id": "69fbec9981f84b435a9d",
       "title": "Migrating our Messages API to Rust",
-      "summary": "How we migrated our Messages API from Python to Rust.",
+      "summary": "How we used the existing Messages API to verify the new one, with teams of Claude agents tracking down and fixing differences between the Python and Rust versions.",
       "url": "https://www.anthropic.com/research/migrating-api-to-rust",
       "pdf": "",
-      "source": "Anthropic Engineering",
-      "group": "research",
+      "source": "Claude Blog",
+      "group": "news",
       "published": "2026-11-25T00:00:00Z",
-      "tags": [],
+      "tags": [
+        "Agent"
+      ],
       "origin": "third-party",
       "title_zh": "将信件 API 移动到 Rust"
     },
@@ -11703,22 +11757,22 @@
     {
       "source": "arXiv cs.CL",
       "ok": true,
-      "found": 116
+      "found": 0
     },
     {
       "source": "arXiv cs.IR",
       "ok": true,
-      "found": 35
+      "found": 0
     },
     {
       "source": "arXiv cs.LG",
       "ok": true,
-      "found": 99
+      "found": 0
     },
     {
       "source": "arXiv cs.CV",
       "ok": true,
-      "found": 101
+      "found": 0
     },
     {
       "source": "Google Research",
@@ -11728,7 +11782,7 @@
     {
       "source": "Microsoft Research",
       "ok": true,
-      "found": 6
+      "found": 7
     },
     {
       "source": "Google DeepMind",
@@ -11748,17 +11802,17 @@
     {
       "source": "Claude Blog",
       "ok": true,
-      "found": 95
+      "found": 94
     },
     {
       "source": "OpenAI News",
       "ok": true,
-      "found": 47
+      "found": 48
     },
     {
       "source": "Hugging Face Daily Papers",
       "ok": true,
-      "found": 53
+      "found": 45
     }
   ]
 }
