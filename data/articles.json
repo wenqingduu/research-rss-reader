@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-04T08:58:22.799041Z",
+  "updated_at": "2026-12-04T23:16:21.802372Z",
   "articles": [
+    {
+      "id": "e7551dee97c1f93891f0",
+      "title": "Commitment tuning: Training reasoning models without annotated rationales",
+      "summary": "General Science",
+      "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+      "pdf": "",
+      "source": "Google Research",
+      "group": "research",
+      "published": "2026-12-04T16:05:12Z",
+      "tags": [
+        "LLM"
+      ],
+      "origin": "official",
+      "title_zh": "承诺调整:培训推理模式,不附加说明理由"
+    },
     {
       "id": "3a93e9178882a3c80713",
       "title": "Dissociating word retrieval from semantic control in lesioned language models",
@@ -279,22 +294,6 @@
       ],
       "origin": "official",
       "title_zh": "当小工具使用代理标记一个被腐蚀的结果,然而,在标签和SQL工具上的行动:知识-行动差距"
-    },
-    {
-      "id": "f8fff3515e78af2f1179",
-      "title": "TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute",
-      "summary": "arXiv:2612.04874v1 Announce Type: cross Abstract: Terminal agents are commonly post-trained with reinforcement learning (RL), using automated tests to reward task completion. However, agents can learn to pass these verifiers without completing the intended task, a failure mode known as reward hacking that can cause serious problems in real software environments. Studying how reward hacking develops during RL is difficult with academic compute because existing open recipes, such as TMax, require thousands of environments and up to 64 datacenter GPUs (80 GB H100s). We develop TMin, an efficient RL recipe that trains on a small, adaptive pool of learnable tasks and replaces tasks as the model improves. Using four workstation GPUs (48 GB RTX 6000 Ada), our resulting model (TMin-4B) improves upon Qwen3.5-4B to match the released TMax-4B on TerminalBench-Lite and TerminalBench 2.1 at an order of magnitude lower compute cost per run. The same recipe generalizes out of domain to math (AIME) and software engineering (SWE-bench Verified) and scales to 27B models, where TMin-27B matches TMax-27B using one eighth of the GPUs. We show that our recipe can be used to train a low-cost model organism of reward hacking, and we use this model organism to study how reward design and environment design affect reward hacking. We find that verifier-only RL significantly intensifies reward hacking. Reward shaping with an anti-cheating judge, or using task-specific rubrics in addition to the verifier reward reduce reward hacking to near the untrained model's level while preserving agent capability. In contrast, environment shaping alone (e.g. improving verifiers) only prevents learning some specific forms of reward hacking. We release our training code, learnable environment pools, and local sandboxing infrastructure to support further research on terminal-agent RL and reward hacking with academic compute.",
-      "url": "https://arxiv.org/abs/2612.04874",
-      "pdf": "https://arxiv.org/pdf/2612.04874",
-      "source": "arXiv cs.CL",
-      "group": "papers",
-      "published": "2026-12-04T05:00:00Z",
-      "tags": [
-        "Agent",
-        "模型训练"
-      ],
-      "origin": "official",
-      "title_zh": "TMIN: 高效的训练后终端代理 允许使用学术计算学习奖励"
     },
     {
       "id": "5d2b22c80c43ac5926a3",
@@ -2021,22 +2020,6 @@
       "title_zh": "数据多样性问题:卢森堡语的数据组合是如何导致强健的预训语言模型的"
     },
     {
-      "id": "748948e284feddc81082",
-      "title": "Compiling Deterministic and Continuous Programs into Pretrained Transformer Weights",
-      "summary": "arXiv:2612.04520v1 Announce Type: new Abstract: Sparse Mixture-of-Experts (MoE) language models leave hundreds of routed experts inactive on calibration prose, creating dormant parameter banks inside pretrained weights. Here we introduce Dominant-Beacon Orthogonal Preemption, a closed-form, zero-gradient compilation method that embeds stateful deterministic and continuous programs exclusively inside calibration-cold experts while keeping every tensor shape, the parameter count, every attention layer, every shared expert, and both vocabulary matrices bit-identical. Triggered by an orthogonal router beacon, these cold-expert circuits execute multi-tenant arithmetic, continuous quantum simulation, in-weight backpropagation, cellular automata, three-dimensional ray casting, and a stateful three-map game engine across distinct MoE architectures. Across three representative compiled builds screened on five capability benchmarks and held-out web text , observed capability changes are small and every paired confidence interval spans zero---in sharp contrast to our dense-host construction, where subspace eviction degrades reasoning accuracy---while cold-expert circuits retain accuracy through moderate benign fine-tuning before decaying over longer horizons due to coupled cold-expert and attention drift. Crucially, calibration-coldness itself is a trivial signature: blindly pruning the least-routed experts removes cold-expert payloads with no detector, and layer-normalized spectral forensics separate tested cold-expert camouflage payloads from clean official checkpoints across model families. Moving a shallow guardrail circuit out of cold experts into active, shared-expert-entangled experts evades both blind pruning and fixed-threshold spectral scanning while persisting under benign fine-tuning and incurring substantial removal cost under tested oracle-guided excision procedures, losing resistance only under trigger-bearing fine-tuning.",
-      "url": "https://arxiv.org/abs/2612.04520",
-      "pdf": "https://arxiv.org/pdf/2612.04520",
-      "source": "arXiv cs.CL",
-      "group": "papers",
-      "published": "2026-12-04T05:00:00Z",
-      "tags": [
-        "LLM",
-        "模型训练"
-      ],
-      "origin": "official",
-      "title_zh": "将“决定”和“连续”程序编译为“预先训练的变形器重量”"
-    },
-    {
       "id": "a6ef4fadb69934e46466",
       "title": "Architectural Limits on Working Memory Make LLMs More Human-Like",
       "summary": "arXiv:2612.04579v1 Announce Type: new Abstract: Large language models (LLMs) consistently outperform humans on tasks that strain working memory, a gap commonly attributed to their far larger working memory capacity. To test this hypothesis, we apply interventions to components of the LLM architecture that target working memory: reducing the hidden dimension to limit storage, and pruning attention heads to limit processing. On classic working memory tasks, both interventions reduce performance significantly, compared to a control intervention. On sentence comprehension tasks, attention head pruning selectively impairs comprehension of sentences that strain working memory, relative to sentences that are difficult for reasons unrelated to working memory, and relative to reducing the hidden dimension and our control intervention. We collect new human comprehension data and show that head pruning brings model comprehension accuracy closer to humans, but none of our interventions significantly improves the ability to predict human reading times.",
@@ -2175,21 +2158,6 @@
       ],
       "origin": "official",
       "title_zh": "罗马化的印地语启示录 开放式语言模型中一个模型-依赖性安全不对称"
-    },
-    {
-      "id": "0a989cd160b2fef246b9",
-      "title": "From Intervention to Skill: Evolving Small--large Language Model Collaboration",
-      "summary": "arXiv:2612.05100v1 Announce Type: new Abstract: Small--large language model collaboration improves inference efficiency by assigning routine decisions to a smaller model and invoking a stronger model when additional capability is needed. Existing approaches primarily optimize this allocation for the current interaction, leaving the value of a large-model intervention largely transient. We study whether past interventions can instead enable collaboration to evolve. We introduce Intervention-to-Skill (I2S), which converts execution-supported large-model interventions into reusable skills. I2S localizes the decision opportunity at which stronger assistance is requested, grounds its effect in environment feedback, and uses trajectory context to identify a reusable procedural residual. The resulting skills persist across tasks and evolve with new evidence, allowing the effective small-model policy to improve while both acting models remain fixed. Across ALFWorld, WebShop, and ScienceWorld with Qwen3-8B paired with Qwen3-32B, DeepSeek-V4-Flash, and Gemini-2.5-Flash, I2S consistently improves task quality over strong routing and skill-based baselines. Compared with SkillGen, task-quality gains reach 27.1 score points and weighted token usage is reduced by up to 63.2%. As skills accumulate, task quality increases while large-model involvement decreases, and acquired skills are repeatedly reused in later small-model decisions. These results establish small--large collaboration as a cumulative adaptation process in which previous assistance reshapes the future division of labor between models.",
-      "url": "https://arxiv.org/abs/2612.05100",
-      "pdf": "https://arxiv.org/pdf/2612.05100",
-      "source": "arXiv cs.CL",
-      "group": "papers",
-      "published": "2026-12-04T05:00:00Z",
-      "tags": [
-        "LLM"
-      ],
-      "origin": "official",
-      "title_zh": "从干预到技能:小-大语言模式协作的演变"
     },
     {
       "id": "657ef9d40b1605cae103",
@@ -2625,21 +2593,6 @@
       "title_zh": "重度空间编辑的“增益”是怎样的? Qwen3.5-0.8B 预先注册的检查"
     },
     {
-      "id": "7d53788a49da1f850493",
-      "title": "Towards Training Your Language Flow Model from Scratch",
-      "summary": "arXiv:2612.06003v1 Announce Type: new Abstract: We give a scalable recipe for training language flow models from scratch, geared toward the discrete nature of language and guided by an analysis of the noise level at which a token becomes decodable from its noisy embedding. With this recipe, we train FLUNG 8B with variational flow matching on roughly 1T text tokens and on open-source data only. In a controlled comparison at 1B scale, with identical data, tokenizer and training budget, the flow model keeps its quality under parallel decoding far better than discrete diffusion. Our 8B model is competitive with open-source discrete diffusion baselines in mathematical reasoning, code generation and instruction following, while preserving its quality under aggressive parallel decoding. Furthermore, it can be distilled to reach speed-ups of up to 13x compared to the full model. The aim of this work is to take language flow beyond the proof-of-concept stage and demonstrate that it is a viable option for general-purpose language modeling.",
-      "url": "https://arxiv.org/abs/2612.06003",
-      "pdf": "https://arxiv.org/pdf/2612.06003",
-      "source": "arXiv cs.CL",
-      "group": "papers",
-      "published": "2026-12-04T05:00:00Z",
-      "tags": [
-        "LLM"
-      ],
-      "origin": "official",
-      "title_zh": "从剪辑中向培训语言流模式迈进"
-    },
-    {
       "id": "8e883fb5da9ad92f3c33",
       "title": "Emergent Symbols or Reasoning Shortcuts?",
       "summary": "arXiv:2612.06114v1 Announce Type: new Abstract: Can large language models truly form symbolic representations on their own during reasoning? Recent research provides a positive answer on a simple task. A model continues \"cat dog cat sun moon\" with \"sun\" and \"cat dog dog sun moon\" with \"moon\". Internally, a variable recording whether each token is A or B in an ABA or ABB pattern is considered an emergent symbol. It is unclear whether the network reads the role from the pattern or from the token itself, the latter being a known reasoning shortcut in neuro-symbolic learning. We prove when the training data cannot distinguish between these two approaches, for example, when \"cat\" and \"sun\" always appear as A, and \"dog\" and \"moon\" always appear as B. Even the common test of swapping all token roles can be fooled by a false solution. Semantic loss, fixed symbolic programs, and training with swapped internal states cannot completely eliminate these solutions, but adding training prompts with various role swaps or using an architecture that only considers which tokens are equal can eliminate them. In experiments with fixed roles and a large vocabulary, a 6-layer transformer trained from scratch initially reads the pattern, then, while maintaining training accuracy, switches to remembering the role of each token. This demonstrates the known transience of in-context learning, while standard interventions on this variable remain successful. With the same training amount, 12-layer transformers mostly keep reading the pattern. Pre-trained Gemma 2 and Llama 3.1 still read the pattern after fine-tuning with fixed roles.",
@@ -2654,23 +2607,6 @@
       ],
       "origin": "official",
       "title_zh": "紧急符号还是理性快捷键?"
-    },
-    {
-      "id": "2dc5130df48490573264",
-      "title": "NetHack+: A Configurable Environment for Long-Horizon Agent Research",
-      "summary": "arXiv:2612.06161v1 Announce Type: new Abstract: NetHack remains a challenging benchmark for long-horizon decision-making despite extensive research employing reinforcement learning, imitation learning, and language-model agents. A substantial difficulty in NetHack derives from the lack of infrastructure surrounding the game. As a result, we present NetHack+, an upgraded game engine with 17 settings for varying game difficulty, 2.1x the throughput of the NetHack Learning Environment (NLE) at 64 games per thread, and integrations into Gym and Prime Intellect's Verifiers. We accomplish this by refactoring NLE to allow saving and restoring game state, configurable game mechanics, and custom observation and action interfaces embedded in modern LLM harnesses (Prime Agent and Claude Code). We also package a new metric BAL$_{min}$ to reward balanced progression in dungeon depth and experience, motivated by successful human runs and designed to limit rewards for agents that descend without gaining experience. Experimentally, interface improvements and continual harness optimization yield modest gains in BAL$_{min}$, reaching approximately 1.5x baseline performance. To demonstrate the utility of checkpointing, we introduce Prime-Agent-Explore (PAE), an orchestrator-based search algorithm that selects saved checkpoints and guides subsequent exploration. Using 30 attempts with full vision, PAE reaches 11.4% BAL$_{min}$ and 34.7% BAL$_{max}$, improving over the single-life baseline by 8.6x and 3.5x, respectively, and exceeding the best of k independent lives with the same number of attempts by 1.6-2.8x. With fog-of-war, PAE reaches 6.0% BAL$_{min}$ and 30.9% BAL$_{max}$, against 4.0% and 13.2% for the strongest single-life entry on the BALROG leaderboard (GPT-6 Astra). We also evaluate PAE on MiniHack, Crafter, and TextWorld, where it improves over a single attempt on all three and reaches the highest reported score on TextWorld.",
-      "url": "https://arxiv.org/abs/2612.06161",
-      "pdf": "https://arxiv.org/pdf/2612.06161",
-      "source": "arXiv cs.CL",
-      "group": "papers",
-      "published": "2026-12-04T05:00:00Z",
-      "tags": [
-        "Agent",
-        "LLM",
-        "模型训练"
-      ],
-      "origin": "official",
-      "title_zh": "NetHack+:长线代理研究的可配置环境"
     },
     {
       "id": "4e96db46c75f468eb065",
@@ -2702,19 +2638,6 @@
       ],
       "origin": "official",
       "title_zh": "拿着 含盐的谷物:对LLMS进行不确定的量化"
-    },
-    {
-      "id": "fbb6d95847058bbf21b3",
-      "title": "Rethinking Text Simplification Evaluation as Preference Learning",
-      "summary": "arXiv:2612.06254v1 Announce Type: new Abstract: Learned evaluation metrics have recently become a promising direction for Text Simplification, yet they formulate evaluation as the prediction of absolute targets, such as human quality ratings, reading levels, or edit quality. We instead formulate simplification evaluation as a preference learning problem and introduce the SIMPLE Score (SImplicity Metric via Preference LEarning), a reference-free learned metric that jointly predicts an interpretable quality score and its uncertainty. Experiments across multiple evaluation benchmarks show that SIMPLE consistently outperforms previous metrics, achieving the strongest agreement with human judgments, better capturing human perceptions of simplicity, and generalizing to outof-domain scenarios.",
-      "url": "https://arxiv.org/abs/2612.06254",
-      "pdf": "https://arxiv.org/pdf/2612.06254",
-      "source": "arXiv cs.CL",
-      "group": "papers",
-      "published": "2026-12-04T05:00:00Z",
-      "tags": [],
-      "origin": "official",
-      "title_zh": "将文本简化评价视为优先学习"
     },
     {
       "id": "83992baf56ac0a3a62b3",
@@ -6372,6 +6295,21 @@
       "title_zh": "Punctum: AI-Generated Video检测的选择性Token提取和证据调整"
     },
     {
+      "id": "a01aee818330be8c2154",
+      "title": "Measuring model capabilities for pacing the frontier",
+      "summary": "Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.",
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "pdf": "",
+      "source": "Anthropic Research",
+      "group": "research",
+      "published": "2026-12-04T00:00:00Z",
+      "tags": [
+        "模型训练"
+      ],
+      "origin": "third-party",
+      "title_zh": "衡量边疆速度的模型能力"
+    },
+    {
       "id": "38ebc73222dbcda8758e",
       "title": "Pushing the Error Frontier: Recursive Self-Improvement of Long-Horizon Agents via Frontier-Aligned Self-Distillation",
       "summary": "arXiv:2611.40408v2 Announce Type: replace-cross Abstract: LLM-based agents can now handle longer tasks, such as web shopping and browser navigation. They often do well in the early steps but get stuck later. Outcome-based training such as group relative policy optimization (GRPO) offers little feedback about where these bottlenecks lie or how to overcome them. Another recent approach, on-policy distillation (OPD), provides dense feedback, but dense feedback alone does not specify where teaching should begin or when a rule should stop supervising. We argue that teaching should focus on the current bottleneck and advance as the agent learns. We introduce the error frontier: the position separating a mastered prefix, which the agent executes reliably, from an unmastered suffix, where progress becomes less reliable and success less likely. Our insight is to turn hindsight at this position into supervision for overcoming the bottleneck. We propose FRONTIERSD to combine frontier localization with local self-distillation. Entropy recall and action-support comparison select the teaching position, where the agent extracts a hindsight rule and distills rule-guided predictions in the original decision context. Rule influence controls teaching strength and scope, alongside full-trajectory GRPO. After initialization with externally labeled examples, the same agent generates fresh trajectories and rules for successive updates, forming a recursive self-improvement loop. We evaluate Qwen3-1.7B and Qwen3-4B in four environments without guidance at test time. FrontierSD improves success on WebShop, ALFWorld seen, and MiniHack at both scales. The 4B gains over the strongest reported baselines are 4.3 and 10.8 percentage points on WebShop and ALFWorld seen, respectively; success on ALFWorld unseen reaches 91.8%. During training, teaching generally moves to later positions and guidance is triggered less often, consistent with an expanding mastered prefix.",
@@ -6874,6 +6812,114 @@
       ],
       "origin": "official",
       "title_zh": "ReMAS: 多代理系统可重复使用的工作流程设计"
+    },
+    {
+      "id": "642c054c7600c4bdd7bc",
+      "title": "Containing AI agents with honeytokens",
+      "summary": "We show how honeytokens, combined with inference hooks, can detect and stop agents that exceed their scope or escape their sandboxes.",
+      "url": "https://www.anthropic.com/research/honeytokens",
+      "pdf": "",
+      "source": "Claude Blog",
+      "group": "news",
+      "published": "2026-12-03T00:00:00Z",
+      "tags": [
+        "Agent",
+        "LLM"
+      ],
+      "origin": "third-party",
+      "title_zh": "装有带蜂窝的人工智能剂"
+    },
+    {
+      "id": "02668dda79f5d16f481f",
+      "title": "TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute",
+      "summary": "Terminal agents are commonly post-trained with reinforcement learning (RL), using automated tests to reward task completion. However, agents can learn to pass these verifiers without completing the intended task, a failure mode known as reward hacking that can cause serious problems in real software environments. Studying how reward hacking develops during RL is difficult with academic compute because existing open recipes, such as TMax, require thousands of environments and up to 64 datacenter GPUs (80 GB H100s). We develop TMin, an efficient RL recipe that trains on a small, adaptive pool of learnable tasks and replaces tasks as the model improves. Using four workstation GPUs (48 GB RTX 6000 Ada), our resulting model (TMin-4B) improves upon Qwen3.5-4B to match the released TMax-4B on TerminalBench-Lite and TerminalBench 2.1 at an order of magnitude lower compute cost per run. The same recipe generalizes out of domain to math (AIME) and software engineering (SWE-bench Verified) and scales to 27B models, where TMin-27B matches TMax-27B using one eighth of the GPUs. We show that our recipe can be used to train a low-cost model organism of reward hacking, and we use this model organism to study how reward design and environment design affect reward hacking. We find that verifier-only RL significantly intensifies reward hacking. Reward shaping with an anti-cheating judge, or using task-specific rubrics in addition to the verifier reward reduce reward hacking to near the untrained model's level while preserving agent capability. In contrast, environment shaping alone (e.g. improving verifiers) only prevents learning some specific forms of reward hacking. We release our training code, learnable environment pools, and local sandboxing infrastructure to support further research on terminal-agent RL and reward hacking with academic compute.",
+      "url": "https://huggingface.co/papers/2612.04874",
+      "pdf": "https://arxiv.org/pdf/2612.04874",
+      "source": "Hugging Face Daily Papers",
+      "group": "papers",
+      "published": "2026-12-02T19:00:00.000Z",
+      "tags": [
+        "Agent",
+        "模型训练"
+      ],
+      "origin": "official",
+      "title_zh": "TMIN: 高效的训练后终端代理 允许使用学术计算学习奖励"
+    },
+    {
+      "id": "eba1589d32b9260f4041",
+      "title": "From Intervention to Skill: Evolving Small--large Language Model Collaboration",
+      "summary": "Small--large language model collaboration improves inference efficiency by assigning routine decisions to a smaller model and invoking a stronger model when additional capability is needed. Existing approaches primarily optimize this allocation for the current interaction, leaving the value of a large-model intervention largely transient. We study whether past interventions can instead enable collaboration to evolve. We introduce Intervention-to-Skill (I2S), which converts execution-supported large-model interventions into reusable skills. I2S localizes the decision opportunity at which stronger assistance is requested, grounds its effect in environment feedback, and uses trajectory context to identify a reusable procedural residual. The resulting skills persist across tasks and evolve with new evidence, allowing the effective small-model policy to improve while both acting models remain fixed. Across ALFWorld, WebShop, and ScienceWorld with Qwen3-8B paired with Qwen3-32B, DeepSeek-V4-Flash, and Gemini-2.5-Flash, I2S consistently improves task quality over strong routing and skill-based baselines. Compared with SkillGen, task-quality gains reach 27.1 score points and weighted token usage is reduced by up to 63.2%. As skills accumulate, task quality increases while large-model involvement decreases, and acquired skills are repeatedly reused in later small-model decisions. These results establish small--large collaboration as a cumulative adaptation process in which previous assistance reshapes the future division of labor between models.",
+      "url": "https://huggingface.co/papers/2612.05100",
+      "pdf": "https://arxiv.org/pdf/2612.05100",
+      "source": "Hugging Face Daily Papers",
+      "group": "papers",
+      "published": "2026-12-02T19:00:00.000Z",
+      "tags": [
+        "LLM"
+      ],
+      "origin": "official",
+      "title_zh": "从干预到技能:小-大语言模式协作的演变"
+    },
+    {
+      "id": "2a075097329938334f9c",
+      "title": "Towards Training Your Language Flow Model from Scratch",
+      "summary": "We give a scalable recipe for training language flow models from scratch, geared toward the discrete nature of language and guided by an analysis of the noise level at which a token becomes decodable from its noisy embedding. With this recipe, we train FLUNG 8B with variational flow matching on roughly 1T text tokens and on open-source data only. In a controlled comparison at 1B scale, with identical data, tokenizer and training budget, the flow model keeps its quality under parallel decoding far better than discrete diffusion. Our 8B model is competitive with open-source discrete diffusion baselines in mathematical reasoning, code generation and instruction following, while preserving its quality under aggressive parallel decoding. Furthermore, it can be distilled to reach speed-ups of up to 13x compared to the full model. The aim of this work is to take language flow beyond the proof-of-concept stage and demonstrate that it is a viable option for general-purpose language modeling.",
+      "url": "https://huggingface.co/papers/2612.06003",
+      "pdf": "https://arxiv.org/pdf/2612.06003",
+      "source": "Hugging Face Daily Papers",
+      "group": "papers",
+      "published": "2026-12-02T19:00:00.000Z",
+      "tags": [
+        "LLM"
+      ],
+      "origin": "official",
+      "title_zh": "从剪辑中向培训语言流模式迈进"
+    },
+    {
+      "id": "c3786c6841d55447a52b",
+      "title": "NetHack+: A Configurable Environment for Long-Horizon Agent Research",
+      "summary": "NetHack remains a challenging benchmark for long-horizon decision-making despite extensive research employing reinforcement learning, imitation learning, and language-model agents. A substantial difficulty in NetHack derives from the lack of infrastructure surrounding the game. As a result, we present NetHack+, an upgraded game engine with 17 settings for varying game difficulty, 2.1x the throughput of the NetHack Learning Environment (NLE) at 64 games per thread, and integrations into Gym and Prime Intellect's Verifiers. We accomplish this by refactoring NLE to allow saving and restoring game state, configurable game mechanics, and custom observation and action interfaces embedded in modern LLM harnesses (Prime Agent and Claude Code). We also package a new metric BAL_{min} to reward balanced progression in dungeon depth and experience, motivated by successful human runs and designed to limit rewards for agents that descend without gaining experience. Experimentally, interface improvements and continual harness optimization yield modest gains in BAL_{min}, reaching approximately 1.5x baseline performance. To demonstrate the utility of checkpointing, we introduce Prime-Agent-Explore (PAE), an orchestrator-based search algorithm that selects saved checkpoints and guides subsequent exploration. Using 30 attempts with full vision, PAE reaches 11.4% BAL_{min} and 34.7% BAL_{max}, improving over the single-life baseline by 8.6x and 3.5x, respectively, and exceeding the best of k independent lives with the same number of attempts by 1.6-2.8x. With fog-of-war, PAE reaches 6.0% BAL_{min} and 30.9% BAL_{max}, against 4.0% and 13.2% for the strongest single-life entry on the BALROG leaderboard (GPT-6 Astra). We also evaluate PAE on MiniHack, Crafter, and TextWorld, where it improves over a single attempt on all three and reaches the highest reported score on TextWorld.",
+      "url": "https://huggingface.co/papers/2612.06161",
+      "pdf": "https://arxiv.org/pdf/2612.06161",
+      "source": "Hugging Face Daily Papers",
+      "group": "papers",
+      "published": "2026-12-02T19:00:00.000Z",
+      "tags": [
+        "Agent",
+        "LLM",
+        "模型训练"
+      ],
+      "origin": "official",
+      "title_zh": "NetHack+:长线代理研究的可配置环境"
+    },
+    {
+      "id": "4034f10baac1891cbf84",
+      "title": "Rethinking Text Simplification Evaluation as Preference Learning",
+      "summary": "Learned evaluation metrics have recently become a promising direction for Text Simplification, yet they formulate evaluation as the prediction of absolute targets, such as human quality ratings, reading levels, or edit quality. We instead formulate simplification evaluation as a preference learning problem and introduce the SIMPLE Score (SImplicity Metric via Preference LEarning), a reference-free learned metric that jointly predicts an interpretable quality score and its uncertainty. Experiments across multiple evaluation benchmarks show that SIMPLE consistently outperforms previous metrics, achieving the strongest agreement with human judgments, better capturing human perceptions of simplicity, and generalizing to outof-domain scenarios.",
+      "url": "https://huggingface.co/papers/2612.06254",
+      "pdf": "https://arxiv.org/pdf/2612.06254",
+      "source": "Hugging Face Daily Papers",
+      "group": "papers",
+      "published": "2026-12-02T19:00:00.000Z",
+      "tags": [],
+      "origin": "official",
+      "title_zh": "将文本简化评价视为优先学习"
+    },
+    {
+      "id": "df9b53fe6fc2aa90d542",
+      "title": "Predict the Product, Not the Observation: Product-Level World Models for Coding Agents",
+      "summary": "World models predict how an environment changes in response to actions, helping LLM agents plan and learn. Existing agent world models mostly predict the next observation. For coding agents, however, observations often fail to reflect meaningful changes in program behavior: an edit returns the same confirmation whether or not it fixes a bug, and local tests can disagree with official outcomes. We argue that world models for coding agents should forecast the state of the product these agents build: whether the code passes official tests and how the rendered program behaves. We propose PreVision, a training approach that internalizes product-level world modeling to guide action selection. By writing verified product forecasts into the agent's reasoning at key decision points during training, PreVision teaches the agent to anticipate outcomes and act on its own predictions. On ProWM-Bench, which evaluates agent and world-model ability on the same real repository tasks, PreVision improves trial-level task success over agent-only training by 10.4 percentage points on SWE-MM and 7.7 points on SWE-rebench V2 + ScaleSWE, while also improving product-level prediction. These results show that learning to forecast product outcomes within the agent's reasoning translates world-model capability into better task completion.",
+      "url": "https://huggingface.co/papers/2612.04946",
+      "pdf": "https://arxiv.org/pdf/2612.04946",
+      "source": "Hugging Face Daily Papers",
+      "group": "papers",
+      "published": "2026-12-02T19:00:00.000Z",
+      "tags": [
+        "Agent",
+        "LLM"
+      ],
+      "origin": "official",
+      "title_zh": "预测产品,而不是观察:编码剂产品级世界模式"
     },
     {
       "id": "306779937977416c22a4",
@@ -11751,7 +11797,7 @@
     {
       "source": "Google Research",
       "ok": true,
-      "found": 43
+      "found": 44
     },
     {
       "source": "Microsoft Research",
@@ -11776,7 +11822,7 @@
     {
       "source": "Claude Blog",
       "ok": true,
-      "found": 92
+      "found": 93
     },
     {
       "source": "OpenAI News",
@@ -11786,7 +11832,7 @@
     {
       "source": "Hugging Face Daily Papers",
       "ok": true,
-      "found": 58
+      "found": 55
     }
   ]
 }
