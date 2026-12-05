@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T23:16:21.802372Z",
+  "updated_at": "2026-12-05T07:46:34.106449Z",
   "articles": [
     {
       "id": "e7551dee97c1f93891f0",
@@ -310,23 +310,6 @@
       ],
       "origin": "official",
       "title_zh": "平方:健全代理团队实时协调."
-    },
-    {
-      "id": "5cb72c0a966e974fc2db",
-      "title": "Copanion: Towards a Trustworthy Autonomous Research Agent",
-      "summary": "arXiv:2612.04936v1 Announce Type: new Abstract: Autonomous research is attracting growing interest, with promising progress toward accelerating scientific discovery and AI research and development. However, current systems can stagnate in local exploration and produce hallucinated or insufficiently validated findings. Their expanding research trajectories also make it difficult for researchers to assess progress, scrutinize evidence, and intervene effectively. To address these challenges, we propose three core principles for Trustworthy Auto-Research: Self-Improvement, Auditability, and Human Agency. Guided by these principles, we introduce Copanion, an AI research agent that combines autonomous exploration with effective, intermittent human participation. Copanion integrates experience-driven method evolution, structured evidence contracts, and interactive Generative-UI Reports, alongside proactive and reactive human steering and budget-aware execution. Across open-ended scientific research, ML engineering, and LLM post-training tasks, Copanion improves paper-review scores by 7.0% over the strongest baseline, develops recommender models surpassing human-designed SOTA and Codex-developed methods, and achieves 25% higher reasoning accuracy than Codex on post-training. Evidence audits show greater artifact completeness with 51.7% fewer file reads per claim than the best baseline, while case studies demonstrate how human steering corrects goal drift and renews stalled exploration. Copanion provides a practical foundation for trustworthy autonomous research, uniting sustained scientific progress with auditable evidence and human agency.",
-      "url": "https://arxiv.org/abs/2612.04936",
-      "pdf": "https://arxiv.org/pdf/2612.04936",
-      "source": "arXiv cs.AI",
-      "group": "papers",
-      "published": "2026-12-04T05:00:00Z",
-      "tags": [
-        "Agent",
-        "LLM",
-        "模型训练"
-      ],
-      "origin": "official",
-      "title_zh": "Copanion:争取一个值得信赖的自主研究代理商"
     },
     {
       "id": "6ae5d23a96483c33e786",
@@ -6830,6 +6813,23 @@
       "title_zh": "装有带蜂窝的人工智能剂"
     },
     {
+      "id": "a0c82bc8c34effb9e039",
+      "title": "Copanion: Towards a Trustworthy Autonomous Research Agent",
+      "summary": "Autonomous research is attracting growing interest, with promising progress toward accelerating scientific discovery and AI research and development. However, current systems can stagnate in local exploration and produce hallucinated or insufficiently validated findings. Their expanding research trajectories also make it difficult for researchers to assess progress, scrutinize evidence, and intervene effectively. To address these challenges, we propose three core principles for Trustworthy Auto-Research: Self-Improvement, Auditability, and Human Agency. Guided by these principles, we introduce Copanion, an AI research agent that combines autonomous exploration with effective, intermittent human participation. Copanion integrates experience-driven method evolution, structured evidence contracts, and interactive Generative-UI Reports, alongside proactive and reactive human steering and budget-aware execution. Across open-ended scientific research, ML engineering, and LLM post-training tasks, Copanion improves paper-review scores by 7.0% over the strongest baseline, develops recommender models surpassing human-designed SOTA and Codex-developed methods, and achieves 25% higher reasoning accuracy than Codex on post-training. Evidence audits show greater artifact completeness with 51.7% fewer file reads per claim than the best baseline, while case studies demonstrate how human steering corrects goal drift and renews stalled exploration. Copanion provides a practical foundation for trustworthy autonomous research, uniting sustained scientific progress with auditable evidence and human agency.",
+      "url": "https://huggingface.co/papers/2612.04936",
+      "pdf": "https://arxiv.org/pdf/2612.04936",
+      "source": "Hugging Face Daily Papers",
+      "group": "papers",
+      "published": "2026-12-02T19:00:00.000Z",
+      "tags": [
+        "Agent",
+        "LLM",
+        "模型训练"
+      ],
+      "origin": "official",
+      "title_zh": "Copanion:争取一个值得信赖的自主研究代理商"
+    },
+    {
       "id": "02668dda79f5d16f481f",
       "title": "TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute",
       "summary": "Terminal agents are commonly post-trained with reinforcement learning (RL), using automated tests to reward task completion. However, agents can learn to pass these verifiers without completing the intended task, a failure mode known as reward hacking that can cause serious problems in real software environments. Studying how reward hacking develops during RL is difficult with academic compute because existing open recipes, such as TMax, require thousands of environments and up to 64 datacenter GPUs (80 GB H100s). We develop TMin, an efficient RL recipe that trains on a small, adaptive pool of learnable tasks and replaces tasks as the model improves. Using four workstation GPUs (48 GB RTX 6000 Ada), our resulting model (TMin-4B) improves upon Qwen3.5-4B to match the released TMax-4B on TerminalBench-Lite and TerminalBench 2.1 at an order of magnitude lower compute cost per run. The same recipe generalizes out of domain to math (AIME) and software engineering (SWE-bench Verified) and scales to 27B models, where TMin-27B matches TMax-27B using one eighth of the GPUs. We show that our recipe can be used to train a low-cost model organism of reward hacking, and we use this model organism to study how reward design and environment design affect reward hacking. We find that verifier-only RL significantly intensifies reward hacking. Reward shaping with an anti-cheating judge, or using task-specific rubrics in addition to the verifier reward reduce reward hacking to near the untrained model's level while preserving agent capability. In contrast, environment shaping alone (e.g. improving verifiers) only prevents learning some specific forms of reward hacking. We release our training code, learnable environment pools, and local sandboxing infrastructure to support further research on terminal-agent RL and reward hacking with academic compute.",
@@ -11772,27 +11772,27 @@
     {
       "source": "arXiv cs.AI",
       "ok": true,
-      "found": 128
+      "found": 0
     },
     {
       "source": "arXiv cs.CL",
       "ok": true,
-      "found": 137
+      "found": 0
     },
     {
       "source": "arXiv cs.IR",
       "ok": true,
-      "found": 17
+      "found": 0
     },
     {
       "source": "arXiv cs.LG",
       "ok": true,
-      "found": 124
+      "found": 0
     },
     {
       "source": "arXiv cs.CV",
       "ok": true,
-      "found": 99
+      "found": 0
     },
     {
       "source": "Google Research",
@@ -11827,7 +11827,7 @@
     {
       "source": "OpenAI News",
       "ok": true,
-      "found": 49
+      "found": 48
     },
     {
       "source": "Hugging Face Daily Papers",
