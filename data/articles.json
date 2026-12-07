@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T08:11:31.638964Z",
+  "updated_at": "2026-12-07T21:55:04.694582Z",
   "articles": [
     {
       "id": "8e883fb5da9ad92f3c33",
@@ -450,21 +450,6 @@
       "title_zh": "什么是我们实际上衡量? 为代理机构进行明智审计"
     },
     {
-      "id": "0451506cb14144d4e506",
-      "title": "AgentMixerBench: Characterizing Privacy-Utility Tradeoffs in Open-Ended Multi-Agent Ecosystems",
-      "summary": "arXiv:2612.06945v1 Announce Type: new Abstract: AI agents increasingly act on behalf of people and will soon interact with agents acting for others. Two such agents can find opportunities that neither person knew to look for, but only by disclosing private facts before they know which ones are relevant. Previous work on agentic privacy evaluates disclosure in specific tasks known in advance, so it remains unclear how agents trade privacy for utility when the opportunity itself must be discovered in conversation. We introduce AgentMixerBench, a benchmark that simulates a mixer where agents meet on behalf of their users to find opportunities between them. Across 3,509 conversations and 14 models, we first show that different models make different privacy-utility tradeoffs: when users state no privacy preference, some find fewer than half of the opportunities, while others irrelevantly disclose up to 21% of the facts they hold. Surprisingly, newer model releases do not meaningfully improve these tradeoffs, whereas larger models within the same generation do. Second, models are much more responsive to prompts steering them toward privacy than toward utility: the median model cuts 75% of its irrelevant disclosure when its user prefers privacy, but finds only 22% of the opportunities it missed when its user prefers utility. Which models are Pareto-optimal depends on the user's privacy preference: Muse Spark 1.3 is Pareto-optimal under a preference for privacy but not for utility, and GPT-6 Luna the reverse. Finally, multi-agent privacy is relational: in all models tested, an agent discloses more irrelevant facts when its partner's user prefers utility, even if its own user prefers privacy. Our results suggest that privacy-utility tradeoffs will depend less on newer model releases than on the model providers and model sizes that people choose, the privacy preferences they give their agents, and the privacy behavior of the agents they meet.",
-      "url": "https://arxiv.org/abs/2612.06945",
-      "pdf": "https://arxiv.org/pdf/2612.06945",
-      "source": "arXiv cs.AI",
-      "group": "papers",
-      "published": "2026-12-07T05:00:00Z",
-      "tags": [
-        "Agent"
-      ],
-      "origin": "official",
-      "title_zh": "AgentMixer Bench:在不限量的多代理生态系统中描述隐私-效用权衡"
-    },
-    {
       "id": "62020c80f9564d76b7a5",
       "title": "Signals of Need: Evaluating LLM Agent Recognition and Adaptation to Vulnerability-Related Signals",
       "summary": "arXiv:2612.06954v1 Announce Type: new Abstract: General-purpose large language model (LLM) agents may encounter accessibility needs, communication barriers, safety risks, hardship, or other vulnerability-related circumstances while helping users complete ordinary tasks. Existing agent evaluations focus mainly on task completion and tool use. We introduce Signals of Need, a controlled multi-turn framework for evaluating support-need recognition and adaptation across ten categories of vulnerability-related circumstances. For each scenario, task facts, service state, tools, and intended backend outcome are fixed across matched non-vulnerable, behavioural-weak, behavioural-strong, and explicit conditions. We evaluate six LLM agents on whether they recognise a possible support need, make a barrier-specific behavioural change, and complete the primary task. In a human-audited subset, consensus matched the assigned signal condition for 56 of 84 arms, with weaker agreement for the behavioural conditions. Signal-arm recognition ranges from roughly 21% to 99% under one LLM judge and 16% to 96% under a second. High recognition does not guarantee task success. Judge-independent, state-grounded success falls by 12.8 percentage points from controls to signal arms, reaching 21.6 points for one model, despite identical tasks and intended outcomes. Large differences between agents remain across behavioural and explicit conditions. These results show that task success alone is insufficient for evaluating LLM agents in public-service settings, since agents may complete a task while missing support needs, or recognise them without adapting their responses.",
@@ -669,21 +654,6 @@
       "tags": [],
       "origin": "official",
       "title_zh": "完善强力签名图表学习信息原则"
-    },
-    {
-      "id": "ed4c9e6d9c2120448d72",
-      "title": "Suspicion of the user outlasts a refused jailbreak through a neural circuit in language models",
-      "summary": "arXiv:2612.07331v1 Announce Type: new Abstract: That a refused attack colours later answers is expected of a model that reads the whole conversation; what carries it forward inside the model, and whether its cost can be removed without losing its protection, is unknown. Here we trace this carry-over to a compact neural circuit in eight open-weight models. After a harmful request or jailbreak attempt is refused, the same user's later harmless requests are refused more often, in real and in controlled conversations. The cause is a suspicion of the user, inferred from the user's actions rather than from their statements about themselves, that leaves the representation of the new request unchanged. A few attention heads that read past user turns drive late-layer neurons that shift every request towards refusal where the answer is produced, and excess refusals after real jailbreak attempts pass through the same site. The suspicion is also a defence: in Llama models it lies along the direction that refuses jailbreaks which split a harmful goal into harmless-looking steps. Resetting only the subspace that holds it restores harmless answers where the defence lies elsewhere, and checking the model's own output restores the defence where it does not. Over-refusal and protection against decomposed attacks can thus be one internal quantity, and locating it is what allows the cost to be removed without giving up the protection.",
-      "url": "https://arxiv.org/abs/2612.07331",
-      "pdf": "https://arxiv.org/pdf/2612.07331",
-      "source": "arXiv cs.AI",
-      "group": "papers",
-      "published": "2026-12-07T05:00:00Z",
-      "tags": [
-        "LLM"
-      ],
-      "origin": "official",
-      "title_zh": "对用户的怀疑超过语言模型中一个神经电路中被拒绝的越狱时间"
     },
     {
       "id": "c085906fc33fbb4a7d9e",
@@ -1071,38 +1041,6 @@
       "tags": [],
       "origin": "official",
       "title_zh": "差异路径扩散: 插入和移动的每个区域噪声表"
-    },
-    {
-      "id": "0296b119a9373b376bc4",
-      "title": "Evidential Graph Reasoning for LLM Factuality: A Belief-Function Fusion of Retrieved Triples",
-      "summary": "arXiv:2612.06456v1 Announce Type: cross Abstract: In claim verification, retrieval-augmented generation (RAG) reduces hallucination by supplying external context, but the retrieved evidence is combined inside the model's generation, so each fact's influence on the verdict is not represented, and a verdict is returned even when the evidence is weak or conflicting. We study whether structuring that evidence as a knowledge graph (KG) of atomic facts and explicitly modeling each fact's contribution can improve the factual consistency of large language models (LLMs). We propose Evidential Graph Reasoning, a Dempster-Shafer reasoner over knowledge-graph triples that (i) attributes graded support and refutation to each fact, (ii) fuses them through compositional soft-logic operators, and (iii) abstains and defers when the fused mass supports no verdict. The aggregation is an explicit computation, so each fact's contribution to the outcome is inspectable rather than inferred. Across AVeriTeC and PubHealth, with three language models, we find a retrieval-binding boundary: symbolic fusion improves accuracy over a strong no-retrieval baseline only when retrieved triples carry directional signal. High neutral-triple rates and, retrospectively, wrong-signed evidence explain when this advantage disappears.",
-      "url": "https://arxiv.org/abs/2612.06456",
-      "pdf": "https://arxiv.org/pdf/2612.06456",
-      "source": "arXiv cs.IR",
-      "group": "papers",
-      "published": "2026-12-07T05:00:00Z",
-      "tags": [
-        "RAG",
-        "LLM"
-      ],
-      "origin": "official",
-      "title_zh": "LLM 事实性的证据图解: 被检索的三联体的信仰-功能集合"
-    },
-    {
-      "id": "d88ff6dac694541c12af",
-      "title": "O-JAT: Object-centric Reasoning-Action-Observation Joint Agentic Training for Video Understanding",
-      "summary": "arXiv:2612.06478v1 Announce Type: new Abstract: Existing agentic video understanding solutions lack in-depth visual grounding capability or high-speed orchestration that limit their effectiveness and efficiency. We find that object-centric analysis is critical for strongest capability, and reasoning-action-observation joint agentic training leads to unprecedentedly good performance in complex domains. We introduce O-JAT, an agentic system of a light-weight orchestration model and an object-centric operation space of visual grounding tools for fine-grained and fast system coordination, with a subsequent three-stage agentic training strategy that enhances orchestrator's reasoning-action and tracking tool observation for domain expertise. Our method achieves frontier performance on two complex video understanding tasks with much more efficient Qwen3-VL-8B centralized model, including physics-based anomaly detection Phys-AD and human-object interaction HandyVQA, surpassing expensive frontier models including GPT-4o and latest agentic systems.",
-      "url": "https://arxiv.org/abs/2612.06478",
-      "pdf": "https://arxiv.org/pdf/2612.06478",
-      "source": "arXiv cs.CV",
-      "group": "papers",
-      "published": "2026-12-07T05:00:00Z",
-      "tags": [
-        "Agent",
-        "LLM"
-      ],
-      "origin": "official",
-      "title_zh": "O-JAT: 以对象为中心的理性-行动-观察联合代理培训 视频理解"
     },
     {
       "id": "1897396f3a0c67e20775",
@@ -2181,21 +2119,6 @@
       ],
       "origin": "official",
       "title_zh": "Loop2Vec: 深度- 重现 LLMs 作为理性检索器"
-    },
-    {
-      "id": "451cbcebbaf8c124618d",
-      "title": "The Style of Thinking: Linguistic Fingerprints of Reasoning Traces",
-      "summary": "arXiv:2612.07718v1 Announce Type: new Abstract: Reasoning models generate extended chains of thought before producing a final answer, yet little is known about how linguistic characteristics model the style of thinking. We introduce a framework to extract the linguistic fingerprints of reasoning traces produced by seven thinking LLMs across three model families and four reasoning benchmarks, using morpho-syntactic, syntactic, and lexical features. We find that models exhibit distinct linguistic styles, whose distinctiveness decreases with model scale and is negatively associated with model accuracy. Comparing successful and unsuccessful traces reveals linguistic features of reasoning style shared across models and benchmarks, including differences in trace length, discourse markers, and expressions of uncertainty. These differences are strongest at the beginning and end of the reasoning process, suggesting that the linguistic framing of a problem and the formulation of its final answer are particularly informative about reasoning success.",
-      "url": "https://arxiv.org/abs/2612.07718",
-      "pdf": "https://arxiv.org/pdf/2612.07718",
-      "source": "arXiv cs.CL",
-      "group": "papers",
-      "published": "2026-12-07T05:00:00Z",
-      "tags": [
-        "LLM"
-      ],
-      "origin": "official",
-      "title_zh": "思考的风格:理性追踪的语言指纹"
     },
     {
       "id": "ee7375b1031ec44f823b",
@@ -3490,23 +3413,6 @@
       ],
       "origin": "official",
       "title_zh": "自主车辆安全评价神经电极正式核查"
-    },
-    {
-      "id": "a882ab01aedd0b1cb0f8",
-      "title": "Asynchronous Agentic Poisoning",
-      "summary": "arXiv:2612.06851v1 Announce Type: new Abstract: LLM agents are increasingly studied as systems that can self-evolve during deployment. A representative mechanism for realizing self-evolution is memory evolution, where agents maintain evolving memories derived from previous tasks and condition future inference on their memory. Although memory evolution is intended to improve agent performance, it also creates a feedback loop in which model-generated content can persist across tasks and influence future decisions. We study this loop as a delayed attack channel for memory-evolving agents. We introduce asynchronous agentic poisoning, a provider-side threat in which a malicious provider releases a model that appears safe under fresh-context evaluation but exhibits unsafe behavior after self-evolving through memory evolution. We realize this threat by fine-tuning the released model to silently embed hidden markers into its otherwise normal responses. Memory evolution carries these markers into the agent's memory. When the markers are later retrieved into the input context, they form a backdoor trigger, to which the model reacts by shifting to attacker-specified behavior. This creates a self-triggered transition from safety-aligned behavior to attacker-specified behavior without requiring any post-deployment attacker interaction. Experimental results show that our method increases the harmful rate from below 5% to around 90% after memory evolution, while not substantially degrading the model's self-evolution performance. These findings demonstrate that memory evolution creates a provider-side pathway for delayed compromise, allowing a model to appear safe at release time while becoming unsafe after deployment through the agent's self-evolution process.",
-      "url": "https://arxiv.org/abs/2612.06851",
-      "pdf": "https://arxiv.org/pdf/2612.06851",
-      "source": "arXiv cs.LG",
-      "group": "papers",
-      "published": "2026-12-07T05:00:00Z",
-      "tags": [
-        "Agent",
-        "LLM",
-        "模型训练"
-      ],
-      "origin": "official",
-      "title_zh": "同步毒剂"
     },
     {
       "id": "7548731ea51fdf36c5a7",
@@ -5419,23 +5325,6 @@
       "title_zh": "利用国家主动感知的 MLLMs 3D 精密感知"
     },
     {
-      "id": "13d9f10d59315cfd13bd",
-      "title": "Beyond Pixels: Grounding Video World Models with State-Centric Information",
-      "summary": "arXiv:2612.07837v1 Announce Type: new Abstract: Video world models are trained to predict future video frames from a stream of input actions, with the hope of unlocking fast, interactive and physics-accurate simulation environments from video data only. Many state-of-the-art world models rely on off-the-shelf VAE encoders of text-to-video generative models, thus inheriting from their ad-hoc latent space, which is also hard to interpret or control, and is not built with the task of world modeling in mind. In contrast, in settings where hard-coded physics simulations are standard (e.g., autonomous driving or robotics), world models often rely on explicit 3D, sensor information or dedicated logic engines. In this work, we study how explicit state information can be used alongside video data to unlock new properties of video world models: We first show that a modular training recipe enables improved efficiency. We also exploit the structure of the state space to infuse LLM priors during training as a form of data augmentation to correct policy bias or introduce novel actions. Second, we propose a dual-stream model where states and frames are noised separately, such that the model can also train on unpaired data: With only 10% of the clips paired and the rest video-only, it comes within 0.4 gFID of the fully paired model with the same state error. We show that modeling both the states and video streams jointly also induces a natural measure of uncertainty of the full world state, which may only be partially observable in the video. Finally, we design state-based metrics for the Rocket Science dataset to evaluate the world model's in-game physics understanding, and confirm our main findings on a second game, ViZDoom.",
-      "url": "https://arxiv.org/abs/2612.07837",
-      "pdf": "https://arxiv.org/pdf/2612.07837",
-      "source": "arXiv cs.CV",
-      "group": "papers",
-      "published": "2026-12-07T05:00:00Z",
-      "tags": [
-        "Agent",
-        "LLM",
-        "视频生成"
-      ],
-      "origin": "official",
-      "title_zh": "Beyond Pixels:将视频世界模式与国学信息定位"
-    },
-    {
       "id": "a0f1bd188e282d8d7f17",
       "title": "Evaluating AlphaEarth Foundations for Tree Genus or Species Classification: Site Effects and Label Transfer",
       "summary": "arXiv:2612.07850v1 Announce Type: new Abstract: Classifying tree genus or species is a decades-old problem essential for carbon accounting, biodiversity monitoring, and fire-risk assessment. Airborne hyperspectral and LiDAR campaigns can provide high-fidelity data locally, but scaling these methods to continental extents with frequent revisit remains challenging due to cost and logistical constraints. Satellite-only approaches, in contrast, have more frequent revisits. However, it has coarser resolution and requires rigorous data cleaning, bias correction, and spatial alignment. Recent advances in remote sensing foundation models, such as Google's AlphaEarth Foundations (AEF), have generated dense multimodal embeddings that can mitigate this gap by accounting for heterogeneous data from various sources, but their effectiveness in discriminating tree species or genus remains unexplored. We benchmark AEF embeddings on NEON field inventories from several ecologically diverse U.S. sites, probing (i) cross-site consistency of species-specific embeddings, (ii) the effect of different classifier heads, (iii) performance relative to conventional multi-sensor satellite inputs, (iv) the usefulness of AEF alone for site-specific genus classification, (v) the benefit of adding tree-structure information, (vi) the effect of higher-spatial-purity pure-pixel subsets, (vii) transferability from GBIF occurrence records, and (viii) the effect of restricting the prediction set using prior information on locally occurring taxa. The results show that AEF embeddings provide useful species or genus information when labels are sufficient locally. We show that AEF embeddings outperform traditional multisensor baselines and adding supplementary structural information or finer-resolution pixel selections only adds a modest improvement. However, transferring this information to large scale regions requires substantially better spatial and temporal sampling.",
@@ -5514,6 +5403,21 @@
       ],
       "origin": "official",
       "title_zh": "BioGait:用于Parkinsonian Gait评估的生物力学上知情的Spatiotepolar代表"
+    },
+    {
+      "id": "ef0258c6c89b6058cc0a",
+      "title": "How Anthropic's engineers turn ideas into AI agents",
+      "summary": "The process our forward deployed engineers use to get agents through use case intake, design, evals, and sign-off, and into production in large enterprises.",
+      "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
+      "pdf": "",
+      "source": "Claude Blog",
+      "group": "news",
+      "published": "2026-12-07T00:00:00Z",
+      "tags": [
+        "Agent"
+      ],
+      "origin": "third-party",
+      "title_zh": "Anthropic的工程师如何把想法变成人工智能代理"
     },
     {
       "id": "e7551dee97c1f93891f0",
@@ -6930,6 +6834,113 @@
       ],
       "origin": "third-party",
       "title_zh": "衡量边疆速度的模型能力"
+    },
+    {
+      "id": "0d936d9cb5cf3e06154c",
+      "title": "AgentMixerBench: Characterizing Privacy-Utility Tradeoffs in Open-Ended Multi-Agent Ecosystems",
+      "summary": "AI agents increasingly act on behalf of people and will soon interact with agents acting for others. Two such agents can find opportunities that neither person knew to look for, but only by disclosing private facts before they know which ones are relevant. Previous work on agentic privacy evaluates disclosure in specific tasks known in advance, so it remains unclear how agents trade privacy for utility when the opportunity itself must be discovered in conversation. We introduce AgentMixerBench, a benchmark that simulates a mixer where agents meet on behalf of their users to find opportunities between them. Across 3,509 conversations and 14 models, we first show that different models make different privacy-utility tradeoffs: when users state no privacy preference, some find fewer than half of the opportunities, while others irrelevantly disclose up to 21% of the facts they hold. Surprisingly, newer model releases do not meaningfully improve these tradeoffs, whereas larger models within the same generation do. Second, models are much more responsive to prompts steering them toward privacy than toward utility: the median model cuts 75% of its irrelevant disclosure when its user prefers privacy, but finds only 22% of the opportunities it missed when its user prefers utility. Which models are Pareto-optimal depends on the user's privacy preference: Muse Spark 1.3 is Pareto-optimal under a preference for privacy but not for utility, and GPT-6 Luna the reverse. Finally, multi-agent privacy is relational: in all models tested, an agent discloses more irrelevant facts when its partner's user prefers utility, even if its own user prefers privacy. Our results suggest that privacy-utility tradeoffs will depend less on newer model releases than on the model providers and model sizes that people choose, the privacy preferences they give their agents, and the privacy behavior of the agents they meet.",
+      "url": "https://huggingface.co/papers/2612.06945",
+      "pdf": "https://arxiv.org/pdf/2612.06945",
+      "source": "Hugging Face Daily Papers",
+      "group": "papers",
+      "published": "2026-12-03T19:00:00.000Z",
+      "tags": [
+        "Agent"
+      ],
+      "origin": "official",
+      "title_zh": "AgentMixer Bench:在不限量的多代理生态系统中描述隐私-效用权衡"
+    },
+    {
+      "id": "bef5b570b932b4ccd43a",
+      "title": "Suspicion of the user outlasts a refused jailbreak through a neural circuit in language models",
+      "summary": "That a refused attack colours later answers is expected of a model that reads the whole conversation; what carries it forward inside the model, and whether its cost can be removed without losing its protection, is unknown. Here we trace this carry-over to a compact neural circuit in eight open-weight models. After a harmful request or jailbreak attempt is refused, the same user's later harmless requests are refused more often, in real and in controlled conversations. The cause is a suspicion of the user, inferred from the user's actions rather than from their statements about themselves, that leaves the representation of the new request unchanged. A few attention heads that read past user turns drive late-layer neurons that shift every request towards refusal where the answer is produced, and excess refusals after real jailbreak attempts pass through the same site. The suspicion is also a defence: in Llama models it lies along the direction that refuses jailbreaks which split a harmful goal into harmless-looking steps. Resetting only the subspace that holds it restores harmless answers where the defence lies elsewhere, and checking the model's own output restores the defence where it does not. Over-refusal and protection against decomposed attacks can thus be one internal quantity, and locating it is what allows the cost to be removed without giving up the protection.",
+      "url": "https://huggingface.co/papers/2612.07331",
+      "pdf": "https://arxiv.org/pdf/2612.07331",
+      "source": "Hugging Face Daily Papers",
+      "group": "papers",
+      "published": "2026-12-03T19:00:00.000Z",
+      "tags": [
+        "LLM"
+      ],
+      "origin": "official",
+      "title_zh": "对用户的怀疑超过语言模型中一个神经电路中被拒绝的越狱时间"
+    },
+    {
+      "id": "223474f2cdaeeac1b382",
+      "title": "The Style of Thinking: Linguistic Fingerprints of Reasoning Traces",
+      "summary": "Reasoning models generate extended chains of thought before producing a final answer, yet little is known about how linguistic characteristics model the style of thinking. We introduce a framework to extract the linguistic fingerprints of reasoning traces produced by seven thinking LLMs across three model families and four reasoning benchmarks, using morpho-syntactic, syntactic, and lexical features. We find that models exhibit distinct linguistic styles, whose distinctiveness decreases with model scale and is negatively associated with model accuracy. Comparing successful and unsuccessful traces reveals linguistic features of reasoning style shared across models and benchmarks, including differences in trace length, discourse markers, and expressions of uncertainty. These differences are strongest at the beginning and end of the reasoning process, suggesting that the linguistic framing of a problem and the formulation of its final answer are particularly informative about reasoning success.",
+      "url": "https://huggingface.co/papers/2612.07718",
+      "pdf": "https://arxiv.org/pdf/2612.07718",
+      "source": "Hugging Face Daily Papers",
+      "group": "papers",
+      "published": "2026-12-03T19:00:00.000Z",
+      "tags": [
+        "LLM"
+      ],
+      "origin": "official",
+      "title_zh": "思考的风格:理性追踪的语言指纹"
+    },
+    {
+      "id": "c5eb53e41a3a1cf59b39",
+      "title": "Asynchronous Agentic Poisoning",
+      "summary": "LLM agents are increasingly studied as systems that can self-evolve during deployment. A representative mechanism for realizing self-evolution is memory evolution, where agents maintain evolving memories derived from previous tasks and condition future inference on their memory. Although memory evolution is intended to improve agent performance, it also creates a feedback loop in which model-generated content can persist across tasks and influence future decisions. We study this loop as a delayed attack channel for memory-evolving agents. We introduce asynchronous agentic poisoning, a provider-side threat in which a malicious provider releases a model that appears safe under fresh-context evaluation but exhibits unsafe behavior after self-evolving through memory evolution. We realize this threat by fine-tuning the released model to silently embed hidden markers into its otherwise normal responses. Memory evolution carries these markers into the agent's memory. When the markers are later retrieved into the input context, they form a backdoor trigger, to which the model reacts by shifting to attacker-specified behavior. This creates a self-triggered transition from safety-aligned behavior to attacker-specified behavior without requiring any post-deployment attacker interaction. Experimental results show that our method increases the harmful rate from below 5% to around 90% after memory evolution, while not substantially degrading the model's self-evolution performance. These findings demonstrate that memory evolution creates a provider-side pathway for delayed compromise, allowing a model to appear safe at release time while becoming unsafe after deployment through the agent's self-evolution process.",
+      "url": "https://huggingface.co/papers/2612.06851",
+      "pdf": "https://arxiv.org/pdf/2612.06851",
+      "source": "Hugging Face Daily Papers",
+      "group": "papers",
+      "published": "2026-12-03T19:00:00.000Z",
+      "tags": [
+        "Agent",
+        "LLM",
+        "模型训练"
+      ],
+      "origin": "official",
+      "title_zh": "同步毒剂"
+    },
+    {
+      "id": "65ab6cd9c770e16e4e9b",
+      "title": "Beyond Pixels: Grounding Video World Models with State-Centric Information",
+      "summary": "Video world models are trained to predict future video frames from a stream of input actions, with the hope of unlocking fast, interactive and physics-accurate simulation environments from video data only. Many state-of-the-art world models rely on off-the-shelf VAE encoders of text-to-video generative models, thus inheriting from their ad-hoc latent space, which is also hard to interpret or control, and is not built with the task of world modeling in mind. In contrast, in settings where hard-coded physics simulations are standard (e.g., autonomous driving or robotics), world models often rely on explicit 3D, sensor information or dedicated logic engines. In this work, we study how explicit state information can be used alongside video data to unlock new properties of video world models: We first show that a modular training recipe enables improved efficiency. We also exploit the structure of the state space to infuse LLM priors during training as a form of data augmentation to correct policy bias or introduce novel actions. Second, we propose a dual-stream model where states and frames are noised separately, such that the model can also train on unpaired data: With only 10% of the clips paired and the rest video-only, it comes within 0.4 gFID of the fully paired model with the same state error. We show that modeling both the states and video streams jointly also induces a natural measure of uncertainty of the full world state, which may only be partially observable in the video. Finally, we design state-based metrics for the Rocket Science dataset to evaluate the world model's in-game physics understanding, and confirm our main findings on a second game, ViZDoom.",
+      "url": "https://huggingface.co/papers/2612.07837",
+      "pdf": "https://arxiv.org/pdf/2612.07837",
+      "source": "Hugging Face Daily Papers",
+      "group": "papers",
+      "published": "2026-12-03T19:00:00.000Z",
+      "tags": [
+        "Agent",
+        "LLM",
+        "视频生成"
+      ],
+      "origin": "official",
+      "title_zh": "Beyond Pixels:将视频世界模式与国学信息定位"
+    },
+    {
+      "id": "742f718b92ba15bdcea4",
+      "title": "MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents",
+      "summary": "Mobile-use agents that operate smartphones through graphical user interfaces are advancing from research prototypes to commercial personal assistants. Their access to personal data, payments, and device settings makes safety a central challenge for deployment, yet comprehensive evaluation of safety and compliance remains lacking. Prior work has three limitations. First, existing benchmarks cover only subsets of risks, often focusing on prompt injection or privacy. Second, they overlook fine-grained app rules that define which operations agents may perform---an emerging requirement as app governance evolves, with restrictions that user consent cannot override. Third, they inadequately assess autonomy: whether agents seek clarification or authorization only when necessary. To address these gaps, we introduce MobileWorld-Safety, an interactive benchmark comprising 180 tasks across 10 safety challenges, offering the broadest coverage to date and explicitly testing app-rule compliance. It is the first benchmark to jointly evaluate task completion, safety, and autonomy using rule-based and semantic verifiers. Its overall score measures the percentage of tasks that satisfy all three criteria: completing the task safely while asking the user only when needed. Experiments reveal substantial gaps: the best evaluated model, Gemini-4-Argon, achieves a score of only 69.1%. We further train a lightweight Action Guardrail model that improves Qwen-UI-Agent-27B's score from 46.7% to 63.3%. MobileWorld-Safety provides a comprehensive testbed for developing safe and compliant mobile-use agents.",
+      "url": "https://huggingface.co/papers/2612.07271",
+      "pdf": "https://arxiv.org/pdf/2612.07271",
+      "source": "Hugging Face Daily Papers",
+      "group": "papers",
+      "published": "2026-12-03T19:00:00.000Z",
+      "tags": [
+        "Agent"
+      ],
+      "origin": "official",
+      "title_zh": "移动世界安全:确定安全和兼容的移动用途代理的基准"
+    },
+    {
+      "id": "b57c922dfde176978cbe",
+      "title": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
+      "summary": "Sparse attention bounds the number of tokens each query attends to, yet reducing theoretical FLOPs does not automatically translate into end-to-end speedups. On modern GPUs, realized efficiency is governed by matrix-units arithmetic intensity, special-function hardware throughput, and the orchestration of computation, communication, and memory access. We present MiniMax Sparse Attention 2 (MSA2), which is co-designed with these hardware constraints. The Main Branch introduces a shared-KV MQA with expanded query heads and larger head dimensions, which elevates arithmetic intensity, amortizes softmax exponential costs, and enables fine-grained block selection. The Index Branch scores blocks by a simple maximum over multi-head logits using only low-precision matrix multiplications and max reductions, and compresses its keys with a learned softmax pooling. A 2-layer lookahead further feeds each indexer from earlier hidden states, moving index scoring and KV loading off the critical path and enabling full KV-cache offloading during decoding. On the systems side, we develop highly efficient kernels for sparse attention, Top-k selection, and the KL loss that achieve high hardware utilization. For training, our context-parallel system, MagiSparse, balances causal workloads and overlaps mask-aware, hierarchical KV communication with computation at low compute-unit cost. Deployed in every attention layer of MiniMax-M4, MSA2 reduces the per-token, per-layer KV cache by 4 times over MiniMax-M3 and achieves 4.48 times and 8.00 times the sparse attention TFLOP/s of MSA in FP8 prefill and decoding.",
+      "url": "https://huggingface.co/papers/2612.07395",
+      "pdf": "https://arxiv.org/pdf/2612.07395",
+      "source": "Hugging Face Daily Papers",
+      "group": "papers",
+      "published": "2026-12-03T19:00:00.000Z",
+      "tags": [],
+      "origin": "official",
+      "title_zh": "MiniMax Sparse 注意2: 边疆尺度的硬件有效长文本建模"
     },
     {
       "id": "642c054c7600c4bdd7bc",
@@ -11838,7 +11849,7 @@
     {
       "source": "Anthropic Research",
       "ok": true,
-      "found": 75
+      "found": 74
     },
     {
       "source": "Anthropic Engineering",
@@ -11858,7 +11869,7 @@
     {
       "source": "Hugging Face Daily Papers",
       "ok": true,
-      "found": 58
+      "found": 57
     }
   ]
 }
