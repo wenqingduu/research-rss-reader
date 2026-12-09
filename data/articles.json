@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-08T10:57:12.911548Z",
+  "updated_at": "2026-12-09T01:53:17.652444Z",
   "articles": [
+    {
+      "id": "ca5273349a795b8efe2d",
+      "title": "Global models, local rivers: our flood forecasting pilot with the WMO",
+      "summary": "Climate & Sustainability",
+      "url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
+      "pdf": "",
+      "source": "Google Research",
+      "group": "research",
+      "published": "2026-12-08T22:34:04Z",
+      "tags": [],
+      "origin": "official",
+      "title_zh": "全球模型,当地河流:我们与气象组织的洪水预报试点"
+    },
+    {
+      "id": "ed1489c8631c87b39cf4",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "pdf": "",
+      "source": "OpenAI News",
+      "group": "news",
+      "published": "2026-12-08T18:00:00Z",
+      "tags": [],
+      "origin": "official",
+      "title_zh": "加强对重大脆弱性的协调应对"
+    },
     {
       "id": "0614ff65d811a16e4787",
       "title": "LLM-Enhanced Multi-Hypergraph Diffusion Network for API Recommendation",
@@ -1043,22 +1069,6 @@
       ],
       "origin": "official",
       "title_zh": "问两次, 搜索一次: 语义性查询增强, 使用重压检索器"
-    },
-    {
-      "id": "2c09ec5d8b3b1b762130",
-      "title": "All Strong Chess AIs Are Alike: Evidence for the Platonic Representation Hypothesis",
-      "summary": "arXiv:2612.09309v1 Announce Type: new Abstract: The Platonic Representation Hypothesis posits that as neural networks become more capable, their internal representations converge toward a shared model of the world that generated their data, regardless of architectures, objectives, or modalities. Chess is a natural testbed: positions have ground truth value, and public models differ widely in training data, training objective (human imitation, self-play, distillation), architecture (square-token transformers, a convolutional network, a transformer that reads the position as text), and size. We began with the hypothesis that outcome-trained networks would build better machinery to recognize tempting blunders than imitation-trained ones. This prediction failed. The decodability of blunders from a model's activations follows playing strength, not training regime. We then directly tested the convergence of representations: (i) In middle layers, nearest neighbors are shared by each pair of models. (ii) A single learned linear map stitches the early layers of one model into the late layers of another, including a convolutional neural network stitched with a transformer, and the stitched models remain strong. (iii) Highly similar attention heads are learned independently across square-token transformers. (iv) Two networks with different architectures and data grow increasingly aligned with each other as they train. Together, these results indicate that strong chess models, however built, converge on a shared internal representation of the board, evidence for the Platonic Hypothesis in a controlled domain. Whether expert human brains converge on the same representations is an important open question, with early brain imaging evidence suggesting they do.",
-      "url": "https://arxiv.org/abs/2612.09309",
-      "pdf": "https://arxiv.org/pdf/2612.09309",
-      "source": "arXiv cs.AI",
-      "group": "papers",
-      "published": "2026-12-08T05:00:00Z",
-      "tags": [
-        "LLM",
-        "模型训练"
-      ],
-      "origin": "official",
-      "title_zh": "所有强力国际象棋AI Are Alike:柏拉图表现假说的证据"
     },
     {
       "id": "98392c23e3e49503aded",
@@ -2639,21 +2649,6 @@
       "tags": [],
       "origin": "official",
       "title_zh": "过时的调试器设置超态 RMU 取消对小亚细亚的学习"
-    },
-    {
-      "id": "72f02c1955899e4bc520",
-      "title": "Is AI Interpretability Out of Control? Mapping and Auditing Methodological Risks",
-      "summary": "arXiv:2612.10031v1 Announce Type: new Abstract: AI interpretability has a false-positive problem: its methods can yield convincing explanations even for untrained networks. While recent work has documented many such failures and the controls that catch them, it remains unclear whether these best practices have been adopted in making interpretability claims more statistically rigorous. To address this, we organize this knowledge into an expert-curated taxonomy of claim types, method families and risks in interpretability research, paired with a growing library of published findings recommending family- and claim-specific controls to help address these risks. Building on this, we introduce \\agentname, an LLM pipeline that extracts a paper's empirical claims, identifies risks that could undermine them, and recommends missing controls, grounding each recommendation in supported findings. Applied to 1{,}993 interpretability papers from eight major ML and NLP venues (2024--2026), \\agentname detects that 59\\% of papers are potentially missing at least one control whose outcome could challenge a central claim.",
-      "url": "https://arxiv.org/abs/2612.10031",
-      "pdf": "https://arxiv.org/pdf/2612.10031",
-      "source": "arXiv cs.CL",
-      "group": "papers",
-      "published": "2026-12-08T05:00:00Z",
-      "tags": [
-        "LLM"
-      ],
-      "origin": "official",
-      "title_zh": "AI是否失控了? 绘图和审计方法风险"
     },
     {
       "id": "09696582c1c1789b85c0",
@@ -6892,6 +6887,48 @@
       ],
       "origin": "official",
       "title_zh": "Photokoopman-ODE: 光度校准双比例 3D 高斯大陆世界模型"
+    },
+    {
+      "id": "0296b119a9373b376bc4",
+      "title": "Evidential Graph Reasoning for LLM Factuality: A Belief-Function Fusion of Retrieved Triples",
+      "summary": "arXiv:2612.06456v2 Announce Type: replace-cross Abstract: In claim verification, retrieval-augmented generation (RAG) reduces hallucination by supplying external context, but the retrieved evidence is combined inside the model's generation, so each fact's influence on the verdict is not represented, and a verdict is returned even when the evidence is weak or conflicting. We study whether structuring that evidence as a knowledge graph (KG) of atomic facts and explicitly modeling each fact's contribution can improve the factual consistency of large language models (LLMs). We propose Evidential Graph Reasoning, a Dempster-Shafer reasoner over knowledge-graph triples that (i) attributes graded support and refutation to each fact, (ii) fuses them through compositional soft-logic operators, and (iii) abstains and defers when the fused mass supports no verdict. The aggregation is an explicit computation, so each fact's contribution to the outcome is inspectable rather than inferred. Across AVeriTeC and PubHealth, with three language models, we find a retrieval-binding boundary: symbolic fusion improves accuracy over a strong no-retrieval baseline only when retrieved triples carry directional signal. High neutral-triple rates and, retrospectively, wrong-signed evidence explain when this advantage disappears.",
+      "url": "https://arxiv.org/abs/2612.06456",
+      "pdf": "https://arxiv.org/pdf/2612.06456",
+      "source": "arXiv cs.IR",
+      "group": "papers",
+      "published": "2026-12-08T05:00:00Z",
+      "tags": [
+        "RAG",
+        "LLM"
+      ],
+      "origin": "official",
+      "title_zh": "LLM 真实性的证据图解:被检索的三联体的信仰-功能组合"
+    },
+    {
+      "id": "266a47cab40f37a45fb8",
+      "title": "Beyond Missing Modalities: A Dynamic Target-Evidence Degradation Benchmark and Observability-Tempered State Innovation Diffusion for RGB-T Tracking",
+      "summary": "arXiv:2612.08791v1 Announce Type: new Abstract: RGB-thermal tracking benefits from complementary cross-modal cues, whereas recent modality-missing methods primarily address complete modality absence. In practice, however, modality availability does not guarantee usable target evidence, which may be degraded, stale, misleading, or effectively absent. We term this failure mode dynamic target-evidence degradation and introduce RGBT-TED, a benchmark that systematically varies affected modalities, degradation severity, and temporal lifecycle while preserving the original target trajectories and annotations. We cast tracking as partially observable state estimation and propose Observability-Tempered State Innovation Diffusion (OTSID). OTSID estimates token-wise observability from modality availability, repetition-based temporal validity, target relevance, and relative response reliability. It then selects the highest-observability tokens across modalities to derive an evidence representation and a scalar observation strength. Rather than diffusing the absolute state, OTSID diffuses the innovation relative to a temporal prediction and uses the estimated strength to temper the observation-conditioned correction. Experiments across Standard, graded degradation, hard modality missingness, and degradation lifecycles validate the proposed benchmark and framework.",
+      "url": "https://arxiv.org/abs/2612.08791",
+      "pdf": "https://arxiv.org/pdf/2612.08791",
+      "source": "arXiv cs.CV",
+      "group": "papers",
+      "published": "2026-12-08T05:00:00Z",
+      "tags": [],
+      "origin": "official",
+      "title_zh": "超出缺失模式:动态目标-证据退化基准和可观察性-用于RGB-T跟踪的国家创新传播"
+    },
+    {
+      "id": "9d9823e93f22dcd61429",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "pdf": "",
+      "source": "OpenAI News",
+      "group": "news",
+      "published": "2026-12-08T05:00:00Z",
+      "tags": [],
+      "origin": "official",
+      "title_zh": "千年扩大获得OpenAI模型和专门知识的机会"
     },
     {
       "id": "ef0258c6c89b6058cc0a",
@@ -11830,7 +11867,7 @@
     {
       "source": "Google Research",
       "ok": true,
-      "found": 44
+      "found": 45
     },
     {
       "source": "Microsoft Research",
@@ -11845,7 +11882,7 @@
     {
       "source": "Anthropic Research",
       "ok": true,
-      "found": 74
+      "found": 73
     },
     {
       "source": "Anthropic Engineering",
@@ -11855,17 +11892,17 @@
     {
       "source": "Claude Blog",
       "ok": true,
-      "found": 93
+      "found": 91
     },
     {
       "source": "OpenAI News",
       "ok": true,
-      "found": 48
+      "found": 49
     },
     {
       "source": "Hugging Face Daily Papers",
       "ok": true,
-      "found": 54
+      "found": 53
     }
   ]
 }
