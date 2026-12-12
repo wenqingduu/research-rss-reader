@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T08:06:15.338637Z",
+  "updated_at": "2026-12-12T01:32:42.526460Z",
   "articles": [
     {
       "id": "2b09c0cb0d060e839143",
@@ -382,24 +382,6 @@
       "tags": [],
       "origin": "official",
       "title_zh": "图ECG:用于心电图学习的基于体基的电极代表"
-    },
-    {
-      "id": "3e79fc3c6de21e592e3d",
-      "title": "B-MEM: Belief-Grounded Procedural Knowledge Use for LLM Agents",
-      "summary": "arXiv:2612.16400v1 Announce Type: new Abstract: LLM agents can act more reliably and efficiently by reusing procedural knowledge from past experience or expert demonstrations. This knowledge is distilled into skills and retrieved at inference time to guide task execution. However, directly adding retrieved skills to the context, as in conventional RAG, can lead agents to follow unnecessary or infeasible procedures. We introduce B-MEM, to our knowledge the first framework that grounds skill use in an explicit belief state. B-MEM maintains a natural-language belief about the environment and task progress, inferred from past actions and observations, and uses it to assess each retrieved skill's applicability and utility and to adapt its useful content into execution guidance. As an inference framework, B-MEM achieves the highest success rates among the compared methods on ALFWorld and WebShop while using the fewest environment steps on average. When used to train agents through reinforcement learning, B-MEM achieves state-of-the-art performance, reaching an average success rate of 98.8\\% on ALFWorld and a score of 90.3 on WebShop. Integrated into a production-grade CLI agent, B-MEM also improves performance on SkillsBench with skills retrieved in the wild. These findings suggest that grounding skill adaptation in an explicit belief state enables agents to use skills more reliably.",
-      "url": "https://arxiv.org/abs/2612.16400",
-      "pdf": "https://arxiv.org/pdf/2612.16400",
-      "source": "arXiv cs.AI",
-      "group": "papers",
-      "published": "2026-12-11T05:00:00Z",
-      "tags": [
-        "Agent",
-        "RAG",
-        "LLM",
-        "模型训练"
-      ],
-      "origin": "official",
-      "title_zh": "B-MEM: LLM 智能体的信仰全方位程序知识使用"
     },
     {
       "id": "a86ef29e76c1406611d2",
@@ -2097,22 +2079,6 @@
       ],
       "origin": "official",
       "title_zh": "运行一个 Lap 直至 LLMS 输出同一个单词: 语言模型汇合更快, 更直接地比作为一个人类更直接"
-    },
-    {
-      "id": "b6ae1442f6d34deb881b",
-      "title": "How to Train a Frontier LLM-based ASR Model",
-      "summary": "arXiv:2612.15931v1 Announce Type: new Abstract: Public Automatic Speech Recognition (ASR) leaderboards are dominated by systems that attach an acoustic encoder to a pre-trained large language model (LLM). These models' training stages mirror those of LLMs: pre-training, supervised fine-tuning (SFT), and reinforcement learning (RL). Yet progress in state-of-the-art (SoTA) ASR models is almost exclusively documented through technical reports that omit many training and ablation details, leaving it unclear which decisions drive frontier performance. To address this gap in the literature, we build one such system end to end: CTC pre-training of the acoustic encoder, SFT of an adapter and language model decoder, and RL post-training of the decoder with GRPO. At each stage, we ablate and sweep the design space, reporting which architecture and training choices improve or degrade word error rate. The resulting model achieves SoTA performance on English ASR among competing systems in the 1-billion-parameter class.",
-      "url": "https://arxiv.org/abs/2612.15931",
-      "pdf": "https://arxiv.org/pdf/2612.15931",
-      "source": "arXiv cs.CL",
-      "group": "papers",
-      "published": "2026-12-11T05:00:00Z",
-      "tags": [
-        "LLM",
-        "模型训练"
-      ],
-      "origin": "official",
-      "title_zh": "如何培训基于LLM的前沿ASR模型"
     },
     {
       "id": "f90412399208cb093a98",
@@ -4665,22 +4631,6 @@
       "title_zh": "RECON: RGBT 微小对象检测的回收与转换网络"
     },
     {
-      "id": "11a210799d35dc72f427",
-      "title": "Towards Trustworthy Change Captioning: A Semantic-Guided Framework for Hallucination Suppression in Remote Sensing Images",
-      "summary": "arXiv:2612.16118v1 Announce Type: new Abstract: Remote sensing image change captioning (RSICC) aims to describe bi-temporal changes with natural language, but its reliability is often compromised by object hallucination and insufficient direction-aware modeling. Existing methods may generate visually plausible but non-existent entities due to ambiguous overhead imagery, while symmetric change operators provide limited cues for distinguishing appeared from disappeared objects. To address these issues, we propose TrustCC, a reliability-oriented framework that enhances semantic grounding and asymmetric change perception for trustworthy change captioning. Specifically, TrustCC mines scene-level semantic priors from bi-temporal images via a vision-language foundation model (VLM) and grounds them into visual features to alleviate semantic ambiguity. It further introduces a semantic-guided asymmetric change perception operator that decomposes temporal differences into \"addition\" and \"removal\" streams for more explicit transition modeling. A visual-semantic fusion decoder then adaptively integrates cross-modal contexts for caption generation. Crucially, we adapt Caption Hallucination Assessment with Image Relevance (CHAIR) to the RSICC evaluation protocol for reference-based object hallucination assessment, complementing conventional captioning metrics. Extensive experiments on LEVIR-CC and WHU-CDC demonstrate that TrustCC achieves competitive scores of 79.79 and 88.91 on the unified captioning metric $S_m^*$, while reducing instance-level $\\mathrm{CHAIR}_i$ to 8.72% and 10.87%, respectively. Code and weights will be available at https://github.com/zxXie-Air/TrustCC after a possible publication.",
-      "url": "https://arxiv.org/abs/2612.16118",
-      "pdf": "https://arxiv.org/pdf/2612.16118",
-      "source": "arXiv cs.CV",
-      "group": "papers",
-      "published": "2026-12-11T05:00:00Z",
-      "tags": [
-        "LLM",
-        "多模态"
-      ],
-      "origin": "official",
-      "title_zh": "实现值得信赖的改变说明:在遥感图像中抑制幻觉的语义指导框架"
-    },
-    {
       "id": "da494e4d91d83de1ea5d",
       "title": "AudioMixdown: Specialize with Multi-Reward RL, Then Distill into One Video-to-Audio Generative Model",
       "summary": "arXiv:2612.16135v1 Announce Type: new Abstract: Reinforcement learning (RL) with reward models improves pretrained image and video generative models, but a general-purpose video-to-audio (V2A) generative model must serve various audio domains that may disagree on what to reward. Some rewards apply to only one audio domain. A shared reward can be valued in opposite directions in different domains. Domains also need different amounts of RL training. We introduce AudioMixdown, a post-training recipe built on this observation and the final video-to-audio model it produces. We train one expert per audio domain from the same pretrained weights, each with diffusion RL on its own mix of general and domain-specific rewards, and keep a checkpoint at its own step. We then distill the domain experts into a single student model by routed on-policy distillation: the student generates its own samples and, at every sampler timestep, matches the velocity of the expert for each sample's domain. In our experiments, the distilled model preserves most of the experts' gains in their domains, resulting in a unified model that improves on the base model in every expert's audio domain. We apply the proposed recipe to AudioX for sound effects, instrument music, and background music video-to-audio generation, exploring an effective recipe to keep RL affordable on the 2.2B-parameter model. The resulting AudioMixdown model improves on its base model on almost every metric in each input mode, including metrics never used as rewards, and outperforms PrismAudio, the prior RL-trained video-to-audio model, on most evaluation metrics.",
@@ -4955,21 +4905,6 @@
       "title_zh": "ResWAM:世界行动模式中行动错误的因果关系追踪和恢复"
     },
     {
-      "id": "7ceb2c220a1fd0c538a5",
-      "title": "Flow Model Post-Training as Representation Distribution Matching",
-      "summary": "arXiv:2612.16508v1 Announce Type: new Abstract: Flow models are often post-trained with non-differentiable rewards. Most methods weight samples independently or move a group along one mean direction, ignoring the relations among samples. We propose FlowRDM, a unified framework that formulates flow-model post-training as representation distribution matching (RDM). It matches samples to their reward-weighted distribution in feature space, letting high-reward samples guide updates without reward gradients. In embodied control, it compares actions sampled at the same visited state. Across diverse tasks and base models in visual generation and embodied control, it matches or surpasses state-of-the-art methods. On SD3.5-Medium and FLUX.1-dev, it raises total reward by 59.7% and 14.1% over the respective base models, outperforming DiffusionART and DiffusionNFT on total reward and two reward models excluded from training. Post-trained on simulated videos alone, Cosmos3-Super and Cosmos3-Nano score 67.8 and 63.7 on Physics-IQ Verified. In closed-loop driving, it improves the base policy's distance per at-fault event by 45.5%. In humanoid motion tracking from scratch, it surpasses FPO++ and Gaussian PPO on all seven motions with 33% fewer environment steps.",
-      "url": "https://arxiv.org/abs/2612.16508",
-      "pdf": "https://arxiv.org/pdf/2612.16508",
-      "source": "arXiv cs.CV",
-      "group": "papers",
-      "published": "2026-12-11T05:00:00Z",
-      "tags": [
-        "模型训练"
-      ],
-      "origin": "official",
-      "title_zh": "流程模型 后培训作为代表分布匹配"
-    },
-    {
       "id": "cccc953863a1fb612d65",
       "title": "Sepia: A Public Framework for Evaluating Pathology Foundation Models on Immunohistochemistry",
       "summary": "arXiv:2612.16520v1 Announce Type: new Abstract: Immunohistochemistry (IHC) provides essential information for diagnosis and treatment selection, yet pathology foundation models (FMs) are predominantly evaluated on haematoxylin and eosin (H&E) images in current public benchmarks. Their generalisation to IHC therefore remains largely unknown, especially on cellular and tissue-level tasks. We introduce Sepia, an open evaluation framework for FMs on IHC. It brings together 17 public datasets and 4 external test sets spanning 33 markers and 11 organ and tissue groups, organised into 22 evaluation columns across seven task families, from cell detection and segmentation to slide-level clinical endpoints. The framework provides standardised splits, training seeds and bootstrap confidence intervals. Additionally, we introduce a unique paired HER2 dataset for assessing cross-scanner robustness on IHC, evaluating both grading agreement and feature similarity between images scanned using two scanners (AT2 and GT450). We compare 22 FMs and find that the 7 highest-ranked models, and 7 of the 8 most robust, were pretrained on both H&E and IHC. A scanner change alone shifts predicted HER2 grades upward in 16 of 22 models and moves a median 8% of predictions across the HER2-0 vs. HER2-low boundary. Smaller (8-pixel) patches are associated with higher cell-level rankings (p = 0.013). Code, data resources and leaderboard are publicly available at https://github.com/wearewaiv/sepia",
@@ -5153,21 +5088,6 @@
       ],
       "origin": "official",
       "title_zh": "DirectCrowd:用于人群密度预测的带有有条件的传播条件的直接清洁目标预测"
-    },
-    {
-      "id": "2a97e7df60274b39fa84",
-      "title": "Edit What Matters: Context-Aware Sparse Inference for Visual Editing",
-      "summary": "arXiv:2612.16694v1 Announce Type: new Abstract: Pretrained image editors process every image token at every denoising step. As a result, a local edit costs as much as a full redraw. We present SLICE (Sparse Localized Inference for Context-Aware Editing), which runs the editor only on the tokens selected for an edit and their context, without retraining the editor or changing the number of steps. A single edit evaluation selects these tokens by comparing the predicted velocity with the velocity that would exactly reconstruct the source image, then discounting differences that would occur without an edit or are not spatially consistent. Since running the editor only on these tokens makes the predictions drift from those of the full editor, SLICE inserts occasional dense evaluations of all image tokens and treats each of them as a measurement of this drift. SLICE reuses the measured drift as a correction for the following sparse steps, and uses the same measurement with calibrated predictors to decide when to refresh the correction and how much source context to keep. On local edits, SLICE achieves $2.24\\times$ and $2.35\\times$ H100 speedups on Qwen-Image-Edit and FLUX.1 Kontext with competitive editing quality. The spatial savings of SLICE complement temporal caching, and combining the two reaches $4.37\\times$ on these edits. Since SLICE needs no retraining, sparse execution alone also applies to a four-step distilled editor and gives a further $1.66\\times$ on local edits.",
-      "url": "https://arxiv.org/abs/2612.16694",
-      "pdf": "https://arxiv.org/pdf/2612.16694",
-      "source": "arXiv cs.CV",
-      "group": "papers",
-      "published": "2026-12-11T05:00:00Z",
-      "tags": [
-        "LLM"
-      ],
-      "origin": "official",
-      "title_zh": "编辑什么事项:用于视觉编辑的上下文助理推论"
     },
     {
       "id": "55066ed000a79c66815d",
@@ -5496,19 +5416,6 @@
       "title_zh": "PRIMA: 与互动指导的多模式代理机构进行人类-目标-场景重建"
     },
     {
-      "id": "3d837a93510cc3fa8b3c",
-      "title": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",
-      "summary": "arXiv:2612.17284v1 Announce Type: new Abstract: Telling whether a video plays forward or backward, the Arrow of Time (AoT), is a natural test of temporal understanding in video and world models. We revisit evaluations of AoT and reveal that asymmetric video codec artifacts persist in videos and their embeddings, providing shortcuts to solving the AoT. To investigate reliance on these cues, we introduce two complementary approaches: COCOCHAOS measures sensitivity to video codec information, and AoT Codec-Free evaluates performance when video codec cues are unavailable. Using two common evaluation paradigms, probing and violation of expectation, we find that AoT assessment is sensitive to video codec artifacts, suggesting that some performance previously attributed to semantic AoT understanding may instead arise from video codec shortcuts. Code is available at https://github.com/gmum/aot-cheat.",
-      "url": "https://arxiv.org/abs/2612.17284",
-      "pdf": "https://arxiv.org/pdf/2612.17284",
-      "source": "arXiv cs.CV",
-      "group": "papers",
-      "published": "2026-12-11T05:00:00Z",
-      "tags": [],
-      "origin": "official",
-      "title_zh": "视频和世界模型应该理解时间的箭头,但可以暗中欺骗压缩术"
-    },
-    {
       "id": "c96cd053b21a152a386b",
       "title": "Do Generators Think in Pixels? Locating Reasoning in Image and Video Generators",
       "summary": "arXiv:2612.17285v1 Announce Type: new Abstract: Image and video generators are increasingly tested as visual reasoners: given a problem as an image, they must generate the answer. When they succeed, it is unclear whether the reasoning happened in pixels or in words, and when they fail, whether they lacked the answer or the ability to draw it. We separate these cases with PixelProbe, a diagnostic suite curated from existing benchmarks: 1,800 problems from ten benchmarks, from text-only math to visual math to mazes, ARC and Queens, posed in paired views: solve and draw the answer, draw an answer we give, and answer in the model's own words. We test generators grouped by where reasoning can happen: in the denoiser, in a vision-language encoder, or in written text. Only one model solves text and visual math, and it does so by reasoning in text and rewriting the task into an instruction that states the answer; all others, including a unified model with its thinking mode on, solve almost nothing. Yet the same models draw a given answer most of the time, and one model's thinking trace states the correct answer for 28% of numeric problems while its image shows none of them; the successful model draws the value its rewritten instruction states in 98% of filled answer boxes. Apparent solving in pixels is mostly a shortcut: models solve the mazes whose path follows the outer corridor and few others, and given the full solution they still cannot draw ARC grids or Queens boards. Today's generators reason in words, not pixels, and fail most at carrying the answer from words to the image.",
@@ -5554,6 +5461,19 @@
       ],
       "origin": "official",
       "title_zh": "利用空间证据思考:3D全方位证据学习促进视频空间理解"
+    },
+    {
+      "id": "e81222d1930030d56abf",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "pdf": "",
+      "source": "OpenAI News",
+      "group": "news",
+      "published": "2026-12-11T00:00:00Z",
+      "tags": [],
+      "origin": "official",
+      "title_zh": "Mozilla如何使用GPT-6 Cyber 找到146个 Firefox 错误"
     },
     {
       "id": "454c1a6080b4d980ec7b",
@@ -6885,6 +6805,99 @@
       ],
       "origin": "official",
       "title_zh": "无处不在:几何组合、免费培训弱势道路使用者,用于压力测试驾驶模式"
+    },
+    {
+      "id": "764984a13f7618d8b6f8",
+      "title": "B-MEM: Belief-Grounded Procedural Knowledge Use for LLM Agents",
+      "summary": "LLM agents can act more reliably and efficiently by reusing procedural knowledge from past experience or expert demonstrations. This knowledge is distilled into skills and retrieved at inference time to guide task execution. However, directly adding retrieved skills to the context, as in conventional RAG, can lead agents to follow unnecessary or infeasible procedures. We introduce B-MEM, to our knowledge the first framework that grounds skill use in an explicit belief state. B-MEM maintains a natural-language belief about the environment and task progress, inferred from past actions and observations, and uses it to assess each retrieved skill's applicability and utility and to adapt its useful content into execution guidance. As an inference framework, B-MEM achieves the highest success rates among the compared methods on ALFWorld and WebShop while using the fewest environment steps on average. When used to train agents through reinforcement learning, B-MEM achieves state-of-the-art performance, reaching an average success rate of 98.8\\% on ALFWorld and a score of 90.3 on WebShop. Integrated into a production-grade CLI agent, B-MEM also improves performance on SkillsBench with skills retrieved in the wild. These findings suggest that grounding skill adaptation in an explicit belief state enables agents to use skills more reliably.",
+      "url": "https://huggingface.co/papers/2612.16400",
+      "pdf": "https://arxiv.org/pdf/2612.16400",
+      "source": "Hugging Face Daily Papers",
+      "group": "papers",
+      "published": "2026-12-09T19:00:00.000Z",
+      "tags": [
+        "Agent",
+        "RAG",
+        "LLM",
+        "模型训练"
+      ],
+      "origin": "official",
+      "title_zh": "B-MEM: LLM 智能体的信仰全方位程序知识使用"
+    },
+    {
+      "id": "2082db02f605bbd02e10",
+      "title": "How to Train a Frontier LLM-based ASR Model",
+      "summary": "Public Automatic Speech Recognition (ASR) leaderboards are dominated by systems that attach an acoustic encoder to a pre-trained large language model (LLM). These models' training stages mirror those of LLMs: pre-training, supervised fine-tuning (SFT), and reinforcement learning (RL). Yet progress in state-of-the-art (SoTA) ASR models is almost exclusively documented through technical reports that omit many training and ablation details, leaving it unclear which decisions drive frontier performance. To address this gap in the literature, we build one such system end to end: CTC pre-training of the acoustic encoder, SFT of an adapter and language model decoder, and RL post-training of the decoder with GRPO. At each stage, we ablate and sweep the design space, reporting which architecture and training choices improve or degrade word error rate. The resulting model achieves SoTA performance on English ASR among competing systems in the 1-billion-parameter class.",
+      "url": "https://huggingface.co/papers/2612.15931",
+      "pdf": "https://arxiv.org/pdf/2612.15931",
+      "source": "Hugging Face Daily Papers",
+      "group": "papers",
+      "published": "2026-12-09T19:00:00.000Z",
+      "tags": [
+        "LLM",
+        "模型训练"
+      ],
+      "origin": "official",
+      "title_zh": "如何培训基于LLM的前沿ASR模型"
+    },
+    {
+      "id": "5fb06e8cc5e3a26cb009",
+      "title": "Towards Trustworthy Change Captioning: A Semantic-Guided Framework for Hallucination Suppression in Remote Sensing Images",
+      "summary": "Remote sensing image change captioning (RSICC) aims to describe bi-temporal changes with natural language, but its reliability is often compromised by object hallucination and insufficient direction-aware modeling. Existing methods may generate visually plausible but non-existent entities due to ambiguous overhead imagery, while symmetric change operators provide limited cues for distinguishing appeared from disappeared objects. To address these issues, we propose TrustCC, a reliability-oriented framework that enhances semantic grounding and asymmetric change perception for trustworthy change captioning. Specifically, TrustCC mines scene-level semantic priors from bi-temporal images via a vision-language foundation model (VLM) and grounds them into visual features to alleviate semantic ambiguity. It further introduces a semantic-guided asymmetric change perception operator that decomposes temporal differences into \"addition\" and \"removal\" streams for more explicit transition modeling. A visual-semantic fusion decoder then adaptively integrates cross-modal contexts for caption generation. Crucially, we adapt Caption Hallucination Assessment with Image Relevance (CHAIR) to the RSICC evaluation protocol for reference-based object hallucination assessment, complementing conventional captioning metrics. Extensive experiments on LEVIR-CC and WHU-CDC demonstrate that TrustCC achieves competitive scores of 79.79 and 88.91 on the unified captioning metric S_m^*, while reducing instance-level CHAIR_i to 8.72% and 10.87%, respectively. Code and weights will be available at https://github.com/zxXie-Air/TrustCC after a possible publication.",
+      "url": "https://huggingface.co/papers/2612.16118",
+      "pdf": "https://arxiv.org/pdf/2612.16118",
+      "source": "Hugging Face Daily Papers",
+      "group": "papers",
+      "published": "2026-12-09T19:00:00.000Z",
+      "tags": [
+        "LLM",
+        "多模态"
+      ],
+      "origin": "official",
+      "title_zh": "实现值得信赖的改变说明:在遥感图像中抑制幻觉的语义指导框架"
+    },
+    {
+      "id": "5be422cbf5776e37fdcc",
+      "title": "Flow Model Post-Training as Representation Distribution Matching",
+      "summary": "Flow models are often post-trained with non-differentiable rewards. Most methods weight samples independently or move a group along one mean direction, ignoring the relations among samples. We propose FlowRDM, a unified framework that formulates flow-model post-training as representation distribution matching (RDM). It matches samples to their reward-weighted distribution in feature space, letting high-reward samples guide updates without reward gradients. In embodied control, it compares actions sampled at the same visited state. Across diverse tasks and base models in visual generation and embodied control, it matches or surpasses state-of-the-art methods. On SD3.5-Medium and FLUX.1-dev, it raises total reward by 59.7% and 14.1% over the respective base models, outperforming DiffusionART and DiffusionNFT on total reward and two reward models excluded from training. Post-trained on simulated videos alone, Cosmos3-Super and Cosmos3-Nano score 67.8 and 63.7 on Physics-IQ Verified. In closed-loop driving, it improves the base policy's distance per at-fault event by 45.5%. In humanoid motion tracking from scratch, it surpasses FPO++ and Gaussian PPO on all seven motions with 33% fewer environment steps.",
+      "url": "https://huggingface.co/papers/2612.16508",
+      "pdf": "https://arxiv.org/pdf/2612.16508",
+      "source": "Hugging Face Daily Papers",
+      "group": "papers",
+      "published": "2026-12-09T19:00:00.000Z",
+      "tags": [
+        "模型训练"
+      ],
+      "origin": "official",
+      "title_zh": "流程模型 后培训作为代表分布匹配"
+    },
+    {
+      "id": "4df968f0860ef3614d6b",
+      "title": "Edit What Matters: Context-Aware Sparse Inference for Visual Editing",
+      "summary": "Pretrained image editors process every image token at every denoising step. As a result, a local edit costs as much as a full redraw. We present SLICE (Sparse Localized Inference for Context-Aware Editing), which runs the editor only on the tokens selected for an edit and their context, without retraining the editor or changing the number of steps. A single edit evaluation selects these tokens by comparing the predicted velocity with the velocity that would exactly reconstruct the source image, then discounting differences that would occur without an edit or are not spatially consistent. Since running the editor only on these tokens makes the predictions drift from those of the full editor, SLICE inserts occasional dense evaluations of all image tokens and treats each of them as a measurement of this drift. SLICE reuses the measured drift as a correction for the following sparse steps, and uses the same measurement with calibrated predictors to decide when to refresh the correction and how much source context to keep. On local edits, SLICE achieves 2.24times and 2.35times H100 speedups on Qwen-Image-Edit and FLUX.1 Kontext with competitive editing quality. The spatial savings of SLICE complement temporal caching, and combining the two reaches 4.37times on these edits. Since SLICE needs no retraining, sparse execution alone also applies to a four-step distilled editor and gives a further 1.66times on local edits.",
+      "url": "https://huggingface.co/papers/2612.16694",
+      "pdf": "https://arxiv.org/pdf/2612.16694",
+      "source": "Hugging Face Daily Papers",
+      "group": "papers",
+      "published": "2026-12-09T19:00:00.000Z",
+      "tags": [
+        "LLM"
+      ],
+      "origin": "official",
+      "title_zh": "编辑什么事项:用于视觉编辑的上下文助理推论"
+    },
+    {
+      "id": "11239ba8e5e930727c1f",
+      "title": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",
+      "summary": "Telling whether a video plays forward or backward, the Arrow of Time (AoT), is a natural test of temporal understanding in video and world models. We revisit evaluations of AoT and reveal that asymmetric video codec artifacts persist in videos and their embeddings, providing shortcuts to solving the AoT. To investigate reliance on these cues, we introduce two complementary approaches: COCOCHAOS measures sensitivity to video codec information, and AoT Codec-Free evaluates performance when video codec cues are unavailable. Using two common evaluation paradigms, probing and violation of expectation, we find that AoT assessment is sensitive to video codec artifacts, suggesting that some performance previously attributed to semantic AoT understanding may instead arise from video codec shortcuts. Code is available at https://github.com/gmum/aot-cheat.",
+      "url": "https://huggingface.co/papers/2612.17284",
+      "pdf": "https://arxiv.org/pdf/2612.17284",
+      "source": "Hugging Face Daily Papers",
+      "group": "papers",
+      "published": "2026-12-09T19:00:00.000Z",
+      "tags": [],
+      "origin": "official",
+      "title_zh": "视频和世界模型应该理解时间的箭头,但可以暗中欺骗压缩术"
     },
     {
       "id": "1d9e9ff7a36c0f55144c",
@@ -11935,12 +11948,12 @@
     {
       "source": "OpenAI News",
       "ok": true,
-      "found": 48
+      "found": 49
     },
     {
       "source": "Hugging Face Daily Papers",
       "ok": true,
-      "found": 56
+      "found": 60
     }
   ]
 }
