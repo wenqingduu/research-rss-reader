@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T06:28:30.884887Z",
+  "updated_at": "2026-12-15T05:08:22.600202Z",
   "articles": [
     {
       "id": "092c1abfbab49e26da5c",
@@ -186,22 +186,6 @@
       ],
       "origin": "official",
       "title_zh": "ReWARD:通过强化学习进行跨领域奖励估计,并配以相适应的职等代表指示"
-    },
-    {
-      "id": "432de4df1f77ff34e05b",
-      "title": "SwingState: Benchmarking How AI Forecasters Search, Revise and Commit to Decisions",
-      "summary": "arXiv:2612.17741v1 Announce Type: cross Abstract: We introduce SwingState, a capability and safety benchmark for AI forecasting agents. First, it evaluates forecast accuracy against the collective judgment reflected in prediction market prices. Second, it enables human oversight and control by tracing and intervening in agents' forecasting decisions. Seven language models predict 506 races' outcomes in the 2026 U.S. midterm elections over the course of five weeks up to Election Day. SwingState archives each agent's objective, search query, prediction market quotes, and subsequent forecasts. We then replay selected decision points to understand how counterfactual information influences agentic behavior. Polymarket's prices achieve a lower average Brier loss (lower is better) than every agent across the five weeks, even after agents see its prices. Moreover, we learn that agents frequently fail to construct concrete search plans and execute on them--and cannot always calibrate their forecasts with new information. Interestingly, we find that agents prematurely choose to stop researching, hastily arriving at a decision. Yet requiring them to search one more time reduces their Brier loss by 0.92 points. Finally, agents exhibit large heterogeneity: Claude Opus 5.5 forecasts best but searches poorly, and pairing GPT-6 Luna's search with Opus's reading achieved a lower Brier loss than any model working alone on hard races. Although frontier AI agents fall short of collective human intelligence in forecasting electoral behavior, understanding their decisions offers an opportunity to improve them. As such, we release 121,236 forecasts and 23,465 search records at https://www.swingstatebench.com.",
-      "url": "https://arxiv.org/abs/2612.17741",
-      "pdf": "https://arxiv.org/pdf/2612.17741",
-      "source": "arXiv cs.LG",
-      "group": "papers",
-      "published": "2026-12-14T05:00:00Z",
-      "tags": [
-        "Agent",
-        "LLM"
-      ],
-      "origin": "official",
-      "title_zh": "摇摆状态:AI预测者如何搜索、修订和服从决定的基准"
     },
     {
       "id": "1e0c718e8df8f9238f59",
@@ -1048,21 +1032,6 @@
       ],
       "origin": "official",
       "title_zh": "MechAudit:利用Sparse自动编码器对大赦国际协助的庇护裁决中的性别偏见进行机械审计"
-    },
-    {
-      "id": "0422cc59f9173592b8c7",
-      "title": "RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement",
-      "summary": "arXiv:2612.18769v1 Announce Type: cross Abstract: Whether an artificial intelligence (AI) system can learn from its own research experience to become a stronger researcher, and ultimately accelerate its own improvement, is one of the defining open problems of the field. As frontier agents begin executing long-horizon machine learning and scientific workflows, turning self-improvement (SI) and recursive self-improvement (RSI) from speculation into empirical science has become a central challenge. Yet existing evaluations leave a major blind spot: autonomous research benchmarks freeze the agent and grade only a single task outcome, whereas agent self-evolution benchmarks rely on short, simplified tasks that neither reflect real research complexity nor test whether gains transfer or compound. We introduce RSI-Compass, an open, extensible evaluation framework and benchmark suite for measuring autonomous research, self-improvement, and recursive self-improvement under leakage-free controls. Evaluating six frontier research systems and three distinct self-evolution paradigms uncovers three main findings: (i) no single frontier system dominates across AI systems and scientific discovery; (ii) outer-loop self-improvement reliably boosts long-horizon research, enabling a mid-tier agent to rival or surpass stronger static frontier systems; yet (iii) naive evolution is brittle, as aggressive updates trigger negative transfer when target models scale up and harness gains attenuate across environments. Built to be plug-and-play and algorithm-agnostic, RSI-Compass provides open tasks, verifiable containers, and a live leaderboard for researchers building and benchmarking the next generation of self-improving agents. Code: https://github.com/hypervolve-ai/rsi-compass",
-      "url": "https://arxiv.org/abs/2612.18769",
-      "pdf": "https://arxiv.org/pdf/2612.18769",
-      "source": "arXiv cs.CL",
-      "group": "papers",
-      "published": "2026-12-14T05:00:00Z",
-      "tags": [
-        "Agent"
-      ],
-      "origin": "official",
-      "title_zh": "RSI-Compass:评估自主研究、自我改进和自我改进的广泛框架"
     },
     {
       "id": "1f256e965c655a5fd912",
@@ -2056,22 +2025,6 @@
       "title_zh": "Logits Don't Lie: 简易监管快速校准理性模型"
     },
     {
-      "id": "44bd177a5acfa469caa8",
-      "title": "Self-Awareness in Frontier Language Models",
-      "summary": "arXiv:2612.18003v1 Announce Type: cross Abstract: A model that can predict its own behavior can help users decide when to rely on it and help researchers monitor its behavior. Prior work has studied self-prediction on a limited amount of individual tasks using fixed datasets, limiting the generality of any finding derived and of measurement framework itself. We argue that this form of self-awareness should be a top-level dimension of model evaluation, parallel to, for example, robustness and generalization. We introduce the Self-Awareness Index, a scalable framework that measures the alignment between a model's predictions and observed behavior. It requires no reference answers and can be seamlessly generalized to new behaviors, tasks, and models. We evaluate 18 frontier models on five behavioral categories using 12 datasets spanning six general task domains, measuring accuracy, discrimination, and privilege. Our evaluation reveals three core patterns. First, models often predict the direction of differences in their behavior across questions even when their numerical predictions are inaccurate. Second, results on a single task vary substantially, but a stable ordering of models emerges once tasks and behaviors are combined. Third, models that predict these differences well for one behavior tend to do so for the others, suggesting a general component of self-awareness.",
-      "url": "https://arxiv.org/abs/2612.18003",
-      "pdf": "https://arxiv.org/pdf/2612.18003",
-      "source": "arXiv cs.LG",
-      "group": "papers",
-      "published": "2026-12-14T05:00:00Z",
-      "tags": [
-        "LLM",
-        "模型训练"
-      ],
-      "origin": "official",
-      "title_zh": "边疆语言模型中的自觉性"
-    },
-    {
       "id": "4e067b5f979f0669a837",
       "title": "CAMEL Framework: A Comprehensive Framework for Scaling Agent Systems and Applications",
       "summary": "arXiv:2612.18082v1 Announce Type: new Abstract: While research on multi-agent systems has shown their potential to handle increasingly complex tasks, we aim to provide a research infrastructure for finding the scaling laws of agents, which we hypothesize emerge from scaling the number of agents, environments, and evolution. Guided by this, we propose CAMEL, a multi-agent framework built on four core principles: evolvability, scalability, statefulness, and code-as-prompt. It provides a suite of plug-and-play modular components, with interfaces designed for both autonomous coding agents and human developers. We empirically evaluate the framework on 30+ benchmarks and applications across several domains, demonstrating its generality and effectiveness. CAMEL is open-sourced under the Apache-2.0 license and has received over 18,000 stars and 2,200 forks.",
@@ -2133,22 +2086,6 @@
       ],
       "origin": "official",
       "title_zh": "ADMIT: 文档 QA 代理的支持- Gated 内存- 写入录用"
-    },
-    {
-      "id": "b196169a792411e0fd08",
-      "title": "CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information",
-      "summary": "arXiv:2612.18226v1 Announce Type: new Abstract: World models help large language model agents anticipate action outcomes, but are mostly trained to reproduce the real next observation. When guiding agent decisions, however, such exact predictions waste world-model capacity on irrelevant details that can also bury what the agent needs. We propose CoWISE, which learns the content and form of world-model predictions from the agent's task outcome. A cold start teaches the world model diverse text and code forms. During joint training, the agent keeps or revises each action based on world-model predictions, so the task outcome selects those that help the agent succeed. Unlike prior joint training, where the world model still reproduces the environment and gains only more training data from the improving agent, CoWISE lets it adapt what it expresses as the agent's abilities change. Since both roles share one backbone, the agent in turn internalizes the world model's abilities: beyond anticipating action outcomes, it also learns to locate important world information in real observations. With only 7B and 9B backbones, CoWISE outperforms all baselines and many frontier API-called models on four benchmarks. Analyses confirm both effects: the agent performs well alone and under noisy observations, and the world model's preferred forms vary across tasks but remain consistent across backbones, showing that task outcome indeed shapes them.",
-      "url": "https://arxiv.org/abs/2612.18226",
-      "pdf": "https://arxiv.org/pdf/2612.18226",
-      "source": "arXiv cs.CL",
-      "group": "papers",
-      "published": "2026-12-14T05:00:00Z",
-      "tags": [
-        "Agent",
-        "LLM"
-      ],
-      "origin": "official",
-      "title_zh": "CoWISE:联合培训LLM代理商和世界模型以表达和使用世界信息"
     },
     {
       "id": "8540a7123a2dcb5d2519",
@@ -3411,22 +3348,6 @@
       "tags": [],
       "origin": "official",
       "title_zh": "以增强的 Koopman 动态加速神经网络培训"
-    },
-    {
-      "id": "f07a7fa4debe944926b5",
-      "title": "Config2Weights: Generating LLM Initializations from Architecture Configurations",
-      "summary": "arXiv:2612.18451v1 Announce Type: new Abstract: Training large language models (LLMs) from scratch remains prohibitively expensive, motivating growing interest in weight-space generative modeling as a route to direct parameter synthesis. Existing generative approaches, however, are largely confined to small vision models or model-specific, task-conditioned low-rank adapters, while heuristic model expansion methods rely on rigid, architecture-specific transformations. We propose Config2Weights, a generative initialization framework that learns from a collection of pretrained LLM weights to initialize new architectures conditioned on their architectural configuration, together with a task embedding when task information is available. Config2Weights comprises two complementary variants: a direct configuration-to-weight mapping, and a conditional latent flow that operates in the latent space of a pretrained conditional variational autoencoder over model weights. We evaluate Config2Weights on LoRA adapters and full-model weights in both in-distribution and out-of-distribution settings, including unseen architectures and configurations. On held-out Llama models, adapters generated by Config2Weights improve final HellaSwag accuracy over random initialization by up to 12.35 points. On full models, Config2Weights improves early pre-training over random initialization and remains competitive with existing weight-expansion methods. Against learned weight generators, it reaches 115.8--131.0 GPT-2 test perplexity versus 454.3--552.2 for LoGAH in our settings, generates functional policies for eight unseen robotic-policy architectures without fine-tuning, and exceeds Drag-and-Drop LLMs on held-out ARC-Challenge by more than 9 points with a single shared generator.",
-      "url": "https://arxiv.org/abs/2612.18451",
-      "pdf": "https://arxiv.org/pdf/2612.18451",
-      "source": "arXiv cs.LG",
-      "group": "papers",
-      "published": "2026-12-14T05:00:00Z",
-      "tags": [
-        "LLM",
-        "模型训练"
-      ],
-      "origin": "official",
-      "title_zh": "配置2威特: 从架构配置生成 LLM 初始化"
     },
     {
       "id": "b3c666e617d82473d1eb",
@@ -5095,21 +5016,6 @@
       "title_zh": "TAMCAR-Morph:基于Mamba的变形心动核磁共振登记框架"
     },
     {
-      "id": "8a995def93db06800b01",
-      "title": "$\\Sigma$-0: Learning Humanoid Dexterous Whole-Body Manipulation from Any Demonstration",
-      "summary": "arXiv:2612.18396v1 Announce Type: cross Abstract: Humanoid demonstrations now come from diverse sources, including teleoperation through different whole-body controllers, wearable human motion capture, and public online datasets. However, existing interfaces tie each demonstration to how it was collected: hardware-matched geometric interfaces such as UMI transfer across robots only when the capture gripper and wrist camera are replicated on the robot, while controller-native interfaces such as SONIC's motion tokens are tied to their source robot-controller configuration and require frequent re-adaptation as that configuration changes. This limits direct pooling of demonstrations across systems. To address this limitation, we present $\\Sigma$-0, which learns from achieved geometry: head, root, and wrist poses and ten fingertip positions, computed from measured states by forward kinematics or from human motion tracking. Each source provides these labels without matching hardware or converting data into a controller's action space. To make such lossy labels sufficient, $\\Sigma$-0 supervises fingertips where they act in the scene and executes predicted chunks continuously under inference and tracking delays, using one whole-body controller fixed across all tasks and sources. On three local G1 tasks, adding human demonstrations and a second teleoperation source raises mean success from 53.3% to 83.3% in distribution and from 8.3% to 61.7% on objects unseen in the initial teleoperation pool. Policies trained entirely on public demonstrations achieve 65-100% success across five evaluated tasks, including the first stage of a longer sorting sequence. These results show that dexterous whole-body demonstrations can be reused across collection systems without matching hardware or controllers.",
-      "url": "https://arxiv.org/abs/2612.18396",
-      "pdf": "https://arxiv.org/pdf/2612.18396",
-      "source": "arXiv cs.CV",
-      "group": "papers",
-      "published": "2026-12-14T05:00:00Z",
-      "tags": [
-        "LLM"
-      ],
-      "origin": "official",
-      "title_zh": "$\\Sigma$-0:从任何演示中学习人造Dexterous 整体操纵"
-    },
-    {
       "id": "ef89b51f009d55b6ba95",
       "title": "DILITHIUM: Deep Learning with Limited Supervision for the Segmentation of Vessels in High-Resolution 7 Tesla Magnetic Resonance Angiography Using Unsupervised and Weakly Supervised Learning",
       "summary": "arXiv:2612.18829v1 Announce Type: cross Abstract: Deep learning segments cerebral vessels in 7 Tesla (7T) Time-of-Flight Magnetic Resonance Angiography (TOF-MRA) well, but it needs voxel-wise 3D annotations, which are slow to produce at 0.3 mm resolution. DILITHIUM trains a 3D WNet, built from Attention U-Nets or from U-Nets with multi-scale supervision, either without labels (soft normalised cut and perceptual reconstruction losses) or with 2D Maximum Intensity Projections (MIPs) of the annotations as the only labels. In 5-fold cross-validation on 14 StudyForrest volumes with four held-out test volumes, unsupervised models reached a median Dice of 53.8-54.3 on the three artefact-free test volumes. MIP supervision raised this to 60.6-64.8, in at least four of five folds and in every test volume, recovering 7 to 10 of the 25 Dice points between unsupervised and fully supervised training. Binary masks also need no 3D labels: choosing the output channel on MIP annotations and the threshold from the expected vessel volume fraction gave 52.7-65.1, not distinguishable from 3D calibration for five of six models, whereas label-free binarisation failed. We also report where the models fail: most false-positive voxels (median 76%) lie outside the brain, and a volume with wrap-around artefacts lowered all methods, including supervised ones.",
@@ -5307,6 +5213,105 @@
       "title_zh": "LoR-LUT:通过低Rank残余物学习契约3D检索表"
     },
     {
+      "id": "6b1e7e3867910f98cbb8",
+      "title": "Introducing the reseller program for the Claude Partner Network",
+      "summary": "Introducing the reseller program for the Claude Partner Network",
+      "url": "https://claude.com/resources/articles/introducing-reseller-program",
+      "pdf": "",
+      "source": "Claude Blog",
+      "group": "news",
+      "published": "2026-12-14T00:00:00Z",
+      "tags": [],
+      "origin": "third-party",
+      "title_zh": "引入Claude伙伴网络的再销售程序"
+    },
+    {
+      "id": "253cb125cc36537cdb94",
+      "title": "Don't let infrastructure slow down your agent build",
+      "summary": "Enterprise agent projects are rarely delayed because the agent is too hard to build. More often, they are blocked on data, access, and infrastructure.",
+      "url": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
+      "pdf": "",
+      "source": "Claude Blog",
+      "group": "news",
+      "published": "2026-12-14T00:00:00Z",
+      "tags": [
+        "Agent"
+      ],
+      "origin": "third-party",
+      "title_zh": "不要让基础设施 放慢你的经纪人建设"
+    },
+    {
+      "id": "e9c6b6d4486520e1df40",
+      "title": "Introducing a model router for Claude Enterprise",
+      "summary": "Introducing a model router for Claude Enterprise",
+      "url": "https://claude.com/resources/articles/auto-model-router",
+      "pdf": "",
+      "source": "Claude Blog",
+      "group": "news",
+      "published": "2026-12-14T00:00:00Z",
+      "tags": [],
+      "origin": "third-party",
+      "title_zh": "引入 Claude Entertainment 的模型路由器"
+    },
+    {
+      "id": "be7dd943d58146611d41",
+      "title": "How teams across MIXI build software with Codex",
+      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "pdf": "",
+      "source": "OpenAI News",
+      "group": "news",
+      "published": "2026-12-14T00:00:00Z",
+      "tags": [],
+      "origin": "official",
+      "title_zh": "跨 MIXI 团队如何用 Codex 构建软件"
+    },
+    {
+      "id": "5410625b4f9dcddccce5",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "pdf": "",
+      "source": "OpenAI News",
+      "group": "news",
+      "published": "2026-12-14T00:00:00Z",
+      "tags": [],
+      "origin": "official",
+      "title_zh": "在 CodeRabbit 中, 设计师将想法转换为带有 Codex 的软件"
+    },
+    {
+      "id": "cf43bdf1328935a67eb6",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "pdf": "",
+      "source": "OpenAI News",
+      "group": "news",
+      "published": "2026-12-14T00:00:00Z",
+      "tags": [
+        "Agent"
+      ],
+      "origin": "official",
+      "title_zh": "Ollive AI 保持代理与决定 API 和 Codex 的核对"
+    },
+    {
+      "id": "e84e5f34657e59def42e",
+      "title": "MSP: From Weight-Space Programming to Model-Space Programming for Zero-Gradient Repair of Foundation Models",
+      "summary": "Foundation models often fail on domain invariants such as molecular chirality, and fine-tuning on scarce data risks forgetting. We introduce Model-Space Programming (MSP), a zero-gradient repair paradigm that extends Weight-Space Programming so that a single patch can jointly modify a model's weights and architecture, or abstain when evidence is insufficient. On MSP-Bench v1, a 23-task benchmark, fixed-architecture baselines solved none of the 11 architecture and joint tasks, while coding agents passed up to 28 of 33 runs. In case studies, agents' architecture edits lifted Uni-Mol chirality AUROC from chance to above 0.87 and recovered overlapping cells in Cellpose-SAM, where fixed-architecture baselines failed. These results show that a model's input representation and output space bound what weight editing can repair. MSP makes the architecture an editable target for zero-gradient repair, and MSP-Bench offers a common protocol to test when joint edits are needed and whether they preserve normal behavior.",
+      "url": "https://huggingface.co/papers/2612.20369",
+      "pdf": "https://arxiv.org/pdf/2612.20369",
+      "source": "Hugging Face Daily Papers",
+      "group": "papers",
+      "published": "2026-12-12T19:00:00.000Z",
+      "tags": [
+        "Agent",
+        "LLM",
+        "模型训练"
+      ],
+      "origin": "official",
+      "title_zh": "MSP: 从重空编程到零高分修复基础模型的模型-空间编程"
+    },
+    {
       "id": "e0fda8d7c37002731305",
       "title": "Controlled Memory Interference in Continual LLM Agents",
       "summary": "arXiv:2608.07622v4 Announce Type: replace-cross Abstract: Long-term memory enables AI agents to maintain continuity across sessions, personalize behavior, and evolve through accumulated experience. Yet memory evolution is not simply a process of storing more information: new experiences may reinforce, revise, or interfere with existing memory states. Existing systems mainly emphasize memory construction and relevance-based retrieval, but several memories may remain simultaneously relevant while differing in state, temporal validity, or authority. We introduce Controlled Memory Interference (CMI), a controlled diagnostic and data-generation framework for studying how agent memory evolves under different memory relationships. Across controlled memory evolution, benign accumulation has limited effects, whereas relationship-specific interference sharply suppresses measured update plasticity with little stability gain. In the composition diagnostic, success requires both retrieval of the designated record and adoption of its value. Lexical and Dense retrieval exhibit distinct interference pathways, while poisoning is more sensitive to update framing than to recency alone. Beyond diagnosis, CMI provides targeted examples for interference-aware memory learning, improving in-domain target access and noisy-update answer success with no observed decrease in answer-success point estimates on matched unnoised cases. These findings show that memory evolution is shaped not only by memory scale, but also by interactions among accumulated experiences. More broadly, memory interference emerges as an important factor for reliable continual agent memory systems.",
@@ -5412,22 +5417,6 @@
       ],
       "origin": "official",
       "title_zh": "Beyond discription collaps: Epistemic unsurety 下的多剂辩论的共性"
-    },
-    {
-      "id": "63d5de625311bff1fe70",
-      "title": "Agentic Skill Attribution via Causal Graph Discovery",
-      "summary": "arXiv:2612.15898v1 Announce Type: new Abstract: As large language model (LLM) agents are deployed in increasingly complex interactive environments, reusable skill documents have emerged as a modular way to store procedural knowledge. These documents can be incorporated into the agent's input context as needed. However, recent benchmarks reveal that even carefully crafted skill documents can contain redundant or harmful chunks that degrade task performance. This motivates the problem of agentic skill attribution, which asks how individual skill chunks influence task success. To address this problem, this paper proposes Skill Attribution via Causal Discovery (SACD), a framework that recovers the skill-behavior-outcome attribution pathway by modeling agent-environment interactions as a heterogeneous graph over task contexts, skill chunks, agent behaviors, and task success. SACD collects both skill-level and behavior-level interventional data to mitigate confounding in observational rollouts, and adapts differentiable causal discovery to jointly learn the underlying causal structure and mechanisms. The learned model supports two attribution settings: post-hoc diagnosis, which identifies beneficial, harmful, or neutral chunks based on the behaviors promoted within executed trajectories, and pre-hoc prediction, which estimates skill-induced behavior and outcome distributions prior to execution. Across multiple benchmarks, SACD's post-hoc diagnosis enables harmful-chunk removal that improves success rates by 20.3% on average, and neutral-chunk pruning that compresses skill text by 31.5% with negligible performance loss. In pre-hoc settings, SACD also consistently outperforms correlation-based and standard causal discovery baselines in behavior and outcome prediction. These results highlight SACD's potential for interpreting, auditing, and improving agent skill documents.",
-      "url": "https://arxiv.org/abs/2612.15898",
-      "pdf": "https://arxiv.org/pdf/2612.15898",
-      "source": "arXiv cs.AI",
-      "group": "papers",
-      "published": "2026-12-12T05:00:00Z",
-      "tags": [
-        "Agent",
-        "LLM"
-      ],
-      "origin": "official",
-      "title_zh": "通过 Causal 图表发现的代理技能分配"
     },
     {
       "id": "1a6b2f17cabfeebd57b0",
@@ -5944,22 +5933,6 @@
       ],
       "origin": "official",
       "title_zh": "TGSA:对带LLMs的文本属性图的零点点分类的地形学指导语义适应"
-    },
-    {
-      "id": "5c545128600975289024",
-      "title": "EvidenceQuest: A Woven, Deterministically Graded Benchmark for Reproducible Evaluations of Web Agents",
-      "summary": "arXiv:2612.16826v1 Announce Type: new Abstract: Benchmarks for tool-using agents should measure task performance, not fact recall, lenient grading, or luck with a working search engine. We introduce EvidenceQuest, a benchmark of 120 Brazilian Portuguese web-agent tasks built around four requirements: capability isolation, evaluation verifiability, grader reliability, and environmental reproducibility. Tasks are woven from chains of evidence in long-lived public sources and filtered with closed-book probes; numeric answers are scored by a typed, deterministic grader without an LLM judge (99.0% agreement with human review on 300 audited answers); and a frozen snapshot serves all tools offline, so runs replay exactly. Across 26 models, scores range from 0% to 99.2%, while thirteen models without tools solve only 2.7% of attempts. Local and live scores correlate at r=0.99, yet live search endpoints can substantially affect performance (degraded in five of ten live runs, costing one model up to 15 points), making live results less reliable and reproducible. Reasoning yields mixed results: in eleven of thirteen model pairs, its larger generation budget degrades accuracy. We release the tasks, harness, snapshot, and all traces for community use and further development.",
-      "url": "https://arxiv.org/abs/2612.16826",
-      "pdf": "https://arxiv.org/pdf/2612.16826",
-      "source": "arXiv cs.AI",
-      "group": "papers",
-      "published": "2026-12-12T05:00:00Z",
-      "tags": [
-        "Agent",
-        "LLM"
-      ],
-      "origin": "official",
-      "title_zh": "证据查询:可复制的网络代理评价基准"
     },
     {
       "id": "c499fb1c2315ef790c35",
@@ -6600,6 +6573,70 @@
       "title_zh": "LLM多代理系统的法证本地化"
     },
     {
+      "id": "4039b9e511556fc74a14",
+      "title": "Self-Shot In-Context Learning for Robot-Use Agents",
+      "summary": "General-purpose foundation models can act as robot-use agents that control robots through in-context demonstrations without task-specific training. However, expert demonstrations must be collected for each task and robot, limiting their use when such data are unavailable. We propose self-shot in-context learning, in which a robot-use agent builds its own demonstration from experience during deployment. We introduce Self-Shot, which starts without a demonstration and alternates between execution and review. After each episode, it segments the trajectory into gripper interactions and uses before-and-after images to identify completed steps. It then composes these interactions with their executed actions into a demonstration, which it updates or retires based on subsequent experience. In this way, even failed episodes can provide useful examples for later attempts, without expert data, reward, environment-provided success signals, simulator state, or weight updates. We evaluate Self-Shot in a streaming setting where every episode, including those before a demonstration is available, contributes to the reported score. With GPT-6.2 Astra (medium), on all 42 RoboDojo tasks, Self-Shot raises the mean progress score of zero-shot RoboICL from 40.9 to 53.8 and improves every task category, with the largest gain on Memory tasks (44.4 to 71.8). On the 34 tasks that have expert demonstrations, it reaches 51.0 without expert data, between zero-shot RoboICL (36.0) and one-shot RoboICL (56.4). With GPT-6 Astra (xhigh), it raises zero-shot RoboICL from 73.0 to 85.4 on six tasks without expert demonstrations and approaches one-shot RoboICL on 17 tasks with demonstrations (62.8 versus 63.6). Project page is available at https://ai-nuts.github.io/self-shot/",
+      "url": "https://huggingface.co/papers/2612.20074",
+      "pdf": "https://arxiv.org/pdf/2612.20074",
+      "source": "Hugging Face Daily Papers",
+      "group": "papers",
+      "published": "2026-12-11T19:00:00.000Z",
+      "tags": [
+        "Agent",
+        "LLM"
+      ],
+      "origin": "official",
+      "title_zh": "机器人使用代理自热内容学习"
+    },
+    {
+      "id": "02fb73aeea6d3d2bba47",
+      "title": "Hierarchical Reinforcement Learning with Temporally-extended Latent Action World Models",
+      "summary": "World Models enable counterfactual reasoning and planning but struggle in long horizon tasks because prediction errors compound over the horizon. Temporal abstraction can mitigate these errors by simply requiring fewer consecutive predictions for a given horizon. We propose a Temporally-extended Latent Action World Model (Te-LAWM) and present a hierarchical model-based framework for goal-conditioned reinforcement learning that leverages it to generate subgoals for a value-based model-free policy. Our temporally-extended latent action model learns a multi-step action abstraction, a multi-step dynamics model conditioned on these abstract actions (the Te-LAWM), and a prior policy over the actions within a single objective. Subgoal planning is done by rolling out the prior policy within the Te-LAWM. We study the capabilities of our framework compared to representative model-based and model-free approaches for solving long-horizon tasks. Our approach matches or outperforms baselines in a variety of navigation and manipulation tasks, and does so by a large margin in long-horizon tasks that require stitching. Ablations show that autoregressive subgoal generation allows the agent to stitch together experience from different trajectories, and that temporal action abstraction is essential for scaling world model predictions to long horizons and large action spaces.",
+      "url": "https://huggingface.co/papers/2612.20272",
+      "pdf": "https://arxiv.org/pdf/2612.20272",
+      "source": "Hugging Face Daily Papers",
+      "group": "papers",
+      "published": "2026-12-11T19:00:00.000Z",
+      "tags": [
+        "Agent",
+        "LLM",
+        "模型训练"
+      ],
+      "origin": "official",
+      "title_zh": "以暂时延长的后期行动世界模式进行分级强化学习"
+    },
+    {
+      "id": "1f193b10084d7f75a554",
+      "title": "MTVEdit-Bench: Benchmarking Editability and Audio-Visual Quality in Multi-Turn Video Editing",
+      "summary": "In multi-turn video editing, each edited clip becomes the input to the next edit. Even when individual edits succeed, brightness loss, visual artifacts, and audio distortion can accumulate until the clip is unsuitable for delivery. We use separate controls to probe how repeated variational autoencoder (VAE) reconstruction, unintended changes introduced by diffusion transformers, and lossy media transcoding contribute to this degradation. Even with direct latent handover, video and audio still drift when the model is instructed to leave the clip unchanged. Single-turn evaluations fail to capture this cumulative drift. We therefore introduce MTVEdit-Bench, which tracks editing success and audio-visual quality across 350 five- and ten-turn chains comprising 2,375 annotated edits, with still-image references on selected turns. To mitigate model-induced drift, we further propose MTVEdit, which trains video editing models on their own multi-turn rollouts. On-Policy Masked Distillation guides changes within the estimated edit region, while frequency-split supervision and an audio loss encourage preservation of the surrounding scene and soundtrack. We evaluate MTVEdit against MiniMax-H3 and H3-Pika on 20 five-second local visual editing chains from MTVEdit-Bench and all 200 chains from its companion set, MTVEdit-Bench-H3. Across both test sets and chain lengths, MTVEdit achieves the highest mean final scores for technical video quality, frame quality, and audio production quality. Compared with H3-Pika, it better preserves all three from the first edit to the last, with a trade-off in average editing success. The quality advantage persists even on chains where both models pass every turn.",
+      "url": "https://huggingface.co/papers/2612.20174",
+      "pdf": "https://arxiv.org/pdf/2612.20174",
+      "source": "Hugging Face Daily Papers",
+      "group": "papers",
+      "published": "2026-12-11T19:00:00.000Z",
+      "tags": [
+        "LLM",
+        "模型训练"
+      ],
+      "origin": "official",
+      "title_zh": "MTVedit-Bench:多窗视频编辑中的基准可编辑性和视听质量"
+    },
+    {
+      "id": "ab016d6a2909a2464e54",
+      "title": "NexTron: Next-Generation Training Engine for Frontier Models",
+      "summary": "The cost of advancing frontier intelligence depends as much on software as on hardware. We present NexTron, Physion Labs' GPU-agnostic training engine, which introduces a new paradigm for model training by breaking the traditional dependence of model scale and training efficiency on GPU memory capacity through a RAM-centric architecture: persistent model states reside in host RAM, while GPU high-bandwidth memory (HBM) holds only the working set of computation. This separation enables larger batches, less recomputation, and longer contexts, while the runtime overlaps data movement and state updates with GPU execution. Across 14 open dense and Mixture-of-Experts (MoE) models spanning 4B to 2.8T parameters on 8 to 224 NVIDIA H100 GPUs, NexTron achieves up to 54.9% Model FLOPs Utilization (MFU) in BF16, scales MoE pre-training to 224 GPUs at 97.5% of linear throughput, and enables full-parameter training of the 2.8T-parameter Kimi-K3.1-Pro at a million-token context length. On the same models, NexTron achieves 1.13--6.6times the per-GPU throughput of NVIDIA's fastest published Megatron Bridge runs, including one using FP8 matrix multiplications, and 3.35--21.4times that of Megatron Core and DeepSpeed ZeRO-3. On eight AMD Instinct MI325X GPUs, the same engine achieves 45.6% MFU, up to 4.44times the throughput of ROCm + Megatron, and 1.22--1.67times its own throughput on eight NVIDIA H200 GPUs. In online reinforcement learning, NexTron achieves 1.3--3.3times the GRPO iteration throughput of veRL and Miles on Qwen3.8-27B using the same 16 GPUs, with GRPO and vLLM rollouts demonstrated across eight models on up to 96 GPUs. Within the same hardware budget, NexTron enables the training of far larger models while extracting substantially more computational performance from existing GPUs.",
+      "url": "https://huggingface.co/papers/2612.20313",
+      "pdf": "https://arxiv.org/pdf/2612.20313",
+      "source": "Hugging Face Daily Papers",
+      "group": "papers",
+      "published": "2026-12-11T19:00:00.000Z",
+      "tags": [
+        "模型训练"
+      ],
+      "origin": "official",
+      "title_zh": "NexTron:前沿模型的下一代培训引擎"
+    },
+    {
       "id": "2b09c0cb0d060e839143",
       "title": "What and How: A Content-Style Dual-View Framework for Machine-Revised Text Detection",
       "summary": "arXiv:2612.14875v2 Announce Type: replace Abstract: The widespread adoption of large language models (LLM) has led to a proliferation of machine-revised text-such as polished, expanded, or rewritten text-across diverse domains, posing serious threats to information integrity and credibility. In response, a variety of detection methods have been developed to differentiate between human-written text (HWT) and machine-revised text (MRT). However, most existing methods predominantly rely on likelihood- or distribution-based statistical features to capture LLM fingerprints, resulting in detectors that are overly sensitive to surface vocabulary preferences and fluency patterns. Consequently, these models often degrade substantially under distribution shifts, particularly when transferred to new domains or tasks. To address this issue, we design a novel Content-Style Dual-view Framework (CSDF) that jointly leverages Content (\"what is written\") and Style (\"how it is written\"), enabling more accurate detection across diverse domains and tasks. The two views are naturally complementary: the content view extracts semantic features from the representation space, while the style view captures generation preferences from the distribution space. Specifically, (1) in the content view, we propose Hierarchical Content Modeling (HCM) and Content Preference Perception (CPP) to capture multi-granularity content features and characterize differences between HWT and MRT; (2) in the style view, we introduce Style Preference Learning (SPL) to capture style patterns from both HWT and MRT, which are then combined with content features to enable robust detection. We conduct experiments across four domains, eight model families, and four types of machine-operated texts. Using only 500 sample pairs and less than 10 minutes of training, CSDF achieves an average absolute improvement of 17.93 percentage points on texts modified by mainstream closed-source models.",
@@ -6787,21 +6824,6 @@
       "title_zh": "LLM法官使用审计证据:证据-合同试点"
     },
     {
-      "id": "0eef3cb6bf6529859d52",
-      "title": "DecisionScore: Exploring Decision Models for Summarization Evaluation",
-      "summary": "arXiv:2612.15773v1 Announce Type: new Abstract: Two widely used approaches to automatic summarization evaluation are pre-trained language model (PLM)-based evaluators and prompted large language model (LLM) judges. The former are efficient but often limited in flexibility, while the latter are flexible but costly. Recent decision models build on the language understanding and instruction-following capabilities of LLMs and are specifically post-trained for decision-making. They directly return answer probabilities without autoregressive generation. In this work, we introduce Decision-as-a-Judge, a new paradigm for summarization evaluation. Our framework, DecisionScore, explores decision models for faithfulness and coverage evaluation in zero-shot and fine-tuned settings. DecisionScore-ZS outperforms all baselines in overall faithfulness at an estimated API cost as low as 1/70 of G-Eval's. DecisionScore-FT provides a unified 2B local evaluator that requires only one forward pass per summary-level judgment and outperforms all local baselines in overall faithfulness and on both coverage benchmarks. On an independent benchmark featuring LLM-generated summaries, DecisionScore-FT achieves the strongest agreement with human faithfulness judgments among the evaluated methods. Our analysis further examines the roles of the underlying model and scoring mechanism, revealing how decision probabilities capture quality differences missed by generated ratings. We will release our code and fine-tuned model.",
-      "url": "https://arxiv.org/abs/2612.15773",
-      "pdf": "https://arxiv.org/pdf/2612.15773",
-      "source": "arXiv cs.CL",
-      "group": "papers",
-      "published": "2026-12-11T05:00:00Z",
-      "tags": [
-        "LLM"
-      ],
-      "origin": "official",
-      "title_zh": "决定分数:探索总结评价决定模式."
-    },
-    {
       "id": "9bce8ddb0b3bc18a02bf",
       "title": "Running a Lap Until LLMs Output the Same Word: Language Models Converge Faster and More Directly Than Humans in As One",
       "summary": "arXiv:2612.15785v1 Announce Type: new Abstract: We ask whether language models live in the same semantic world as humans, a question As One makes observable, since two players must converge on the same word with no direct communication. We had three large language models, Sol, DeepSeek, and GLM-5.3, play against copies of themselves and against each other, in free-choice games and on the 83 nonidentical starting pairs from the Cazalets human baseline, and we measured convergence in rounds and directness with path efficiency in MiniLM, Word2Vec, and GloVe. Model pairs matched in nearly every game and in two to three rounds where humans took about eight, with cross-play slower than self-play but still faster than humans. Paired by starting pair, model trajectories were more efficient than human trajectories in 26 of 27 population-by-embedding comparisons. The results support the Platonic Representation Hypothesis as a behavioral finding and leave the causal mechanism open for a player trained with the Joint Embedding Predictive Architecture (JEPA) objective.",
@@ -6876,6 +6898,69 @@
       "tags": [],
       "origin": "official",
       "title_zh": "Mozilla如何使用GPT-6 Cyber 找到146个 Firefox 错误"
+    },
+    {
+      "id": "80004b667322647501cd",
+      "title": "RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement",
+      "summary": "Whether an artificial intelligence (AI) system can learn from its own research experience to become a stronger researcher, and ultimately accelerate its own improvement, is one of the defining open problems of the field. As frontier agents begin executing long-horizon machine learning and scientific workflows, turning self-improvement (SI) and recursive self-improvement (RSI) from speculation into empirical science has become a central challenge. Yet existing evaluations leave a major blind spot: autonomous research benchmarks freeze the agent and grade only a single task outcome, whereas agent self-evolution benchmarks rely on short, simplified tasks that neither reflect real research complexity nor test whether gains transfer or compound. We introduce RSI-Compass, an open, extensible evaluation framework and benchmark suite for measuring autonomous research, self-improvement, and recursive self-improvement under leakage-free controls. Evaluating six frontier research systems and three distinct self-evolution paradigms uncovers three main findings: (i) no single frontier system dominates across AI systems and scientific discovery; (ii) outer-loop self-improvement reliably boosts long-horizon research, enabling a mid-tier agent to rival or surpass stronger static frontier systems; yet (iii) naive evolution is brittle, as aggressive updates trigger negative transfer when target models scale up and harness gains attenuate across environments. Built to be plug-and-play and algorithm-agnostic, RSI-Compass provides open tasks, verifiable containers, and a live leaderboard for researchers building and benchmarking the next generation of self-improving agents. Code: https://github.com/hypervolve-ai/rsi-compass",
+      "url": "https://huggingface.co/papers/2612.18769",
+      "pdf": "https://arxiv.org/pdf/2612.18769",
+      "source": "Hugging Face Daily Papers",
+      "group": "papers",
+      "published": "2026-12-10T19:00:00.000Z",
+      "tags": [
+        "Agent"
+      ],
+      "origin": "official",
+      "title_zh": "RSI-Compass:评估自主研究、自我改进和自我改进的广泛框架"
+    },
+    {
+      "id": "d07d84e41c8f210c53b0",
+      "title": "Self-Awareness in Frontier Language Models",
+      "summary": "A model that can predict its own behavior can help users decide when to rely on it and help researchers monitor its behavior. Prior work has studied self-prediction on a limited amount of individual tasks using fixed datasets, limiting the generality of any finding derived and of measurement framework itself. We argue that this form of self-awareness should be a top-level dimension of model evaluation, parallel to, for example, robustness and generalization. We introduce the Self-Awareness Index, a scalable framework that measures the alignment between a model's predictions and observed behavior. It requires no reference answers and can be seamlessly generalized to new behaviors, tasks, and models. We evaluate 18 frontier models on five behavioral categories using 12 datasets spanning six general task domains, measuring accuracy, discrimination, and privilege. Our evaluation reveals three core patterns. First, models often predict the direction of differences in their behavior across questions even when their numerical predictions are inaccurate. Second, results on a single task vary substantially, but a stable ordering of models emerges once tasks and behaviors are combined. Third, models that predict these differences well for one behavior tend to do so for the others, suggesting a general component of self-awareness.",
+      "url": "https://huggingface.co/papers/2612.18003",
+      "pdf": "https://arxiv.org/pdf/2612.18003",
+      "source": "Hugging Face Daily Papers",
+      "group": "papers",
+      "published": "2026-12-10T19:00:00.000Z",
+      "tags": [
+        "LLM",
+        "模型训练"
+      ],
+      "origin": "official",
+      "title_zh": "边疆语言模型中的自觉性"
+    },
+    {
+      "id": "000e00413a97c78257a1",
+      "title": "CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information",
+      "summary": "World models help large language model agents anticipate action outcomes, but are mostly trained to reproduce the real next observation. When guiding agent decisions, however, such exact predictions waste world-model capacity on irrelevant details that can also bury what the agent needs. We propose CoWISE, which learns the content and form of world-model predictions from the agent's task outcome. A cold start teaches the world model diverse text and code forms. During joint training, the agent keeps or revises each action based on world-model predictions, so the task outcome selects those that help the agent succeed. Unlike prior joint training, where the world model still reproduces the environment and gains only more training data from the improving agent, CoWISE lets it adapt what it expresses as the agent's abilities change. Since both roles share one backbone, the agent in turn internalizes the world model's abilities: beyond anticipating action outcomes, it also learns to locate important world information in real observations. With only 7B and 9B backbones, CoWISE outperforms all baselines and many frontier API-called models on four benchmarks. Analyses confirm both effects: the agent performs well alone and under noisy observations, and the world model's preferred forms vary across tasks but remain consistent across backbones, showing that task outcome indeed shapes them.",
+      "url": "https://huggingface.co/papers/2612.18226",
+      "pdf": "https://arxiv.org/pdf/2612.18226",
+      "source": "Hugging Face Daily Papers",
+      "group": "papers",
+      "published": "2026-12-10T19:00:00.000Z",
+      "tags": [
+        "Agent",
+        "LLM"
+      ],
+      "origin": "official",
+      "title_zh": "CoWISE:联合培训LLM代理商和世界模型以表达和使用世界信息"
+    },
+    {
+      "id": "8e8278dffcfff1c5ad3e",
+      "title": "Config2Weights: Generating LLM Initializations from Architecture Configurations",
+      "summary": "Training large language models (LLMs) from scratch remains prohibitively expensive, motivating growing interest in weight-space generative modeling as a route to direct parameter synthesis. Existing generative approaches, however, are largely confined to small vision models or model-specific, task-conditioned low-rank adapters, while heuristic model expansion methods rely on rigid, architecture-specific transformations. We propose Config2Weights, a generative initialization framework that learns from a collection of pretrained LLM weights to initialize new architectures conditioned on their architectural configuration, together with a task embedding when task information is available. Config2Weights comprises two complementary variants: a direct configuration-to-weight mapping, and a conditional latent flow that operates in the latent space of a pretrained conditional variational autoencoder over model weights. We evaluate Config2Weights on LoRA adapters and full-model weights in both in-distribution and out-of-distribution settings, including unseen architectures and configurations. On held-out Llama models, adapters generated by Config2Weights improve final HellaSwag accuracy over random initialization by up to 12.35 points. On full models, Config2Weights improves early pre-training over random initialization and remains competitive with existing weight-expansion methods. Against learned weight generators, it reaches 115.8--131.0 GPT-2 test perplexity versus 454.3--552.2 for LoGAH in our settings, generates functional policies for eight unseen robotic-policy architectures without fine-tuning, and exceeds Drag-and-Drop LLMs on held-out ARC-Challenge by more than 9 points with a single shared generator.",
+      "url": "https://huggingface.co/papers/2612.18451",
+      "pdf": "https://arxiv.org/pdf/2612.18451",
+      "source": "Hugging Face Daily Papers",
+      "group": "papers",
+      "published": "2026-12-10T19:00:00.000Z",
+      "tags": [
+        "LLM",
+        "模型训练"
+      ],
+      "origin": "official",
+      "title_zh": "配置2威特: 从架构配置生成 LLM 初始化"
     },
     {
       "id": "454c1a6080b4d980ec7b",
@@ -11897,27 +11982,27 @@
     {
       "source": "arXiv cs.AI",
       "ok": true,
-      "found": 115
+      "found": 0
     },
     {
       "source": "arXiv cs.CL",
       "ok": true,
-      "found": 94
+      "found": 0
     },
     {
       "source": "arXiv cs.IR",
       "ok": true,
-      "found": 17
+      "found": 0
     },
     {
       "source": "arXiv cs.LG",
       "ok": true,
-      "found": 106
+      "found": 0
     },
     {
       "source": "arXiv cs.CV",
       "ok": true,
-      "found": 100
+      "found": 0
     },
     {
       "source": "Google Research",
@@ -11952,12 +12037,12 @@
     {
       "source": "OpenAI News",
       "ok": true,
-      "found": 49
+      "found": 51
     },
     {
       "source": "Hugging Face Daily Papers",
       "ok": true,
-      "found": 58
+      "found": 56
     }
   ]
 }
