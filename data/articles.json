@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T15:06:15.097653Z",
+  "updated_at": "2026-12-17T20:36:07.032946Z",
   "articles": [
     {
       "id": "b1f3190a9b1addb084ff",
@@ -269,22 +269,6 @@
       ],
       "origin": "official",
       "title_zh": "代理全球化者:LLM-Associated 从MIP模型中回收全球制约因素"
-    },
-    {
-      "id": "74275d97fac3bcd77f01",
-      "title": "Apriel Agent Preview: Efficient Post-Training for Enterprise Agents",
-      "summary": "arXiv:2612.25636v1 Announce Type: cross Abstract: We introduce Apriel Agent Preview, an open-weight enterprise agent post-trained from google/gemma4-26B-A4B-it. Our post-training recipe strengthens enterprise performance on a modest compute budget (approximately 12,500 GPU-hours) while retaining the base model's broader capabilities. Our approach focuses on choosing the right tasks and maximizing their supervision signal. We use AutoSynthData, an agentic task generation pipeline that creates verifiable problems targeting specific capability gaps, prioritizing tasks with controlled difficulty to maximize the learnable signals. Using tasks with different difficulties, we stage training so that harder and more specialized tasks build on a shared foundation. Distillation and merging then combine specialist improvements into one model. Apriel Agent outperforms Gemma on single- and cross-application workflows, policy-governed customer service, knowledge-grounded technical support, and spreadsheet analysis. Across workflow automation, enterprise operations, and customer service benchmarks, it surpasses both a peer-sized and a much larger Western open-weight model while retaining Gemma's broader capabilities on control evaluations. We release the model weights under the MIT license alongside an interactive playground for testing Apriel Agent on enterprise applications.",
-      "url": "https://arxiv.org/abs/2612.25636",
-      "pdf": "https://arxiv.org/pdf/2612.25636",
-      "source": "arXiv cs.LG",
-      "group": "papers",
-      "published": "2026-12-17T05:00:00Z",
-      "tags": [
-        "Agent",
-        "模型训练"
-      ],
-      "origin": "official",
-      "title_zh": "Appriel代理预览:企业代理的高效培训后"
     },
     {
       "id": "e9d34283a0b878fb4733",
@@ -3754,22 +3738,6 @@
       "title_zh": "LoopFlash:循环语言模型的多键自起草和历史重用"
     },
     {
-      "id": "be4946e8cc76efa7af0a",
-      "title": "Online Context Distillation: Learning from a Single Forward Pass",
-      "summary": "arXiv:2612.26372v1 Announce Type: new Abstract: Context distillation usually requires a separate training pipeline to learn some form of adapter that is then lifecycle-managed and applied to a serving model. We propose a method called online-context-distillation that simultaneously learns a LoRA adapter at the same time as serving inference in an online fashion. Initially we keep a document in-context, then as queries arrive we mask those (document) tokens in the attention computation and use the block-wise residual as the target for ridge regression. By using a fused kernel we are able to simultaneously perform inference with the document in-context but doing direct adapter updates, thus keeping the VRAM and compute to a minimum during the training phase. Thus, we learn the adapter using predominantly a single forward pass (something that would be performed anyway as part of normal inference serving), eliminating the need for a separate training infrastructure. Across 3 classification tasks using Mistral-7B, our method reaches 81.6% accuracy with 10% document-free passes, compared with 81.9% with the document in-context. During training, our fused kernel cost ~4% more compute than the pure inference pass on vLLM. But already after ~50 requests, the model is close to convergence and the document can be removed from in-context and purely be served as an adapter. After which point our method is 26.6%-46.9% cheaper than a statically KV-cached document, and 75.5%-90% cheaper under more realistic production cache-hit scenarios. This means that the training is breaking even already at 3 requests after the switch. Additionally, our LoRA adapter uses about 80 MiB VRAM, as compared to about 1 GiB KV-cache for a 8K token document. That's VRAM that can potentially be used for more KV-cache or larger models.",
-      "url": "https://arxiv.org/abs/2612.26372",
-      "pdf": "https://arxiv.org/pdf/2612.26372",
-      "source": "arXiv cs.LG",
-      "group": "papers",
-      "published": "2026-12-17T05:00:00Z",
-      "tags": [
-        "LLM",
-        "模型训练"
-      ],
-      "origin": "official",
-      "title_zh": "在线上下文抖动:从单行本学习"
-    },
-    {
       "id": "cac796dcabba06e2f440",
       "title": "Draft the Gap: Faster Diffusion Sampling by Predicting the Response to Noise",
       "summary": "arXiv:2612.26392v1 Announce Type: new Abstract: In a pixel DDPM, reusing the last clean estimate for three calls nearly halves the mean RGB distance between images generated from the same state, even though the sampler still injects every scheduled perturbation. We compute each draw's direct effect exactly and train a Draft Head to predict the missing denoiser response as a weighted sum of clean estimates. On DDPM, giving the head the sampler's own draws reduces conditional energy distance by 42.9% relative to independent draws. On DiT-XL/2, Draft achieves a lower distance than a head retrained without the draws on 122 of 128 unseen class prefixes. Paired errors alone cannot establish these gains. We construct two samplers with identical output distributions and different paired errors. The sampler update determines when a correction can take effect. MiniMax-H3 builds each state from a clean estimate and fresh noise. A 2,304-coefficient video head corrects the input before the backbone resumes. At six calls it improves frame MUSIQ over matched reuse on 28 of 32 held-out scenes. Compared with eight calls, Draft cuts mean generation time by 22.7% across four timed conditions. Three four-person panels viewed the same 25 video pairs with method labels hidden. The first panel reported 91.7% visual ties among judged pairs (22/24) and the two panels without project members reported 90.5% (38/42).",
@@ -5636,6 +5604,18 @@
       "title_zh": "Coop3rSLAM:无基础设施合作SLAM 与Feed-forward 三维重建前身"
     },
     {
+      "id": "c8d2eaccbab4873387da",
+      "title": "How to evaluate new models: four best practices from six teams",
+      "summary": "Optiver, Rogo, Deloitte, Walleye Capital, Factory, and Box on building evals from real work and finding the right balance between quality and cost.",
+      "url": "https://claude.com/resources/articles/how-teams-evaluate-new-models",
+      "pdf": "",
+      "source": "Claude Blog",
+      "group": "news",
+      "published": "2026-12-17T00:00:00Z",
+      "tags": [],
+      "origin": "third-party"
+    },
+    {
       "id": "66d0a21dd4df8ff15d9d",
       "title": "WebSearchActions: Harnessing Site Search Endpoints for Agentic and Federated Search",
       "summary": "LLM agents increasingly search on their own while they solve a task, which is known as agentic search. They usually query one general web search engine, although many websites run their own search, which reaches pages that the general engine misses. We propose to use these site search engines for federated search over the open web and to find them through SearchAction markup from schema.org, with which a website declares a URL template for its own search. To the best of our knowledge, we are the first to use this markup as a source of search endpoints for federated search. As a first step, we build WebSearchActions from the latest Web Data Commons release (2024), a registry of 7,941,993 declared endpoints on 6,713,767 domains, and we test and describe with an LLM a core of 130,484 sites with a working endpoint. Web search misses much of their content: on average, 64% of a site's own top-10 search results are missing from Brave web search restricted to that site. We also release a benchmark for site selection, the federated-search task of choosing the right site for an information need, with 586 queries and validated LLM relevance labels. On it, an LLM reranker reaches an nDCG@10 of 0.669, while the word-matching baseline BM25 reaches only 0.276.",
@@ -5666,6 +5646,22 @@
       ],
       "origin": "official",
       "title_zh": "隐形神经切除器"
+    },
+    {
+      "id": "f55ad10fa2d3e16d09b9",
+      "title": "Online Context Distillation: Learning from a Single Forward Pass",
+      "summary": "Context distillation usually requires a separate training pipeline to learn some form of adapter that is then lifecycle-managed and applied to a serving model. We propose a method called online-context-distillation that simultaneously learns a LoRA adapter at the same time as serving inference in an online fashion. Initially we keep a document in-context, then as queries arrive we mask those (document) tokens in the attention computation and use the block-wise residual as the target for ridge regression. By using a fused kernel we are able to simultaneously perform inference with the document in-context but doing direct adapter updates, thus keeping the VRAM and compute to a minimum during the training phase. Thus, we learn the adapter using predominantly a single forward pass (something that would be performed anyway as part of normal inference serving), eliminating the need for a separate training infrastructure. Across 3 classification tasks using Mistral-7B, our method reaches 81.6% accuracy with 10% document-free passes, compared with 81.9% with the document in-context. During training, our fused kernel cost ~4% more compute than the pure inference pass on vLLM. But already after ~50 requests, the model is close to convergence and the document can be removed from in-context and purely be served as an adapter. After which point our method is 26.6%-46.9% cheaper than a statically KV-cached document, and 75.5%-90% cheaper under more realistic production cache-hit scenarios. This means that the training is breaking even already at 3 requests after the switch. Additionally, our LoRA adapter uses about 80 MiB VRAM, as compared to about 1 GiB KV-cache for a 8K token document. That's VRAM that can potentially be used for more KV-cache or larger models.",
+      "url": "https://huggingface.co/papers/2612.26372",
+      "pdf": "https://arxiv.org/pdf/2612.26372",
+      "source": "Hugging Face Daily Papers",
+      "group": "papers",
+      "published": "2026-12-16T06:09:37.000Z",
+      "tags": [
+        "LLM",
+        "模型训练"
+      ],
+      "origin": "official",
+      "title_zh": "在线上下文抖动:从单行本学习"
     },
     {
       "id": "1a247f948c341d92fd36",
@@ -6949,6 +6945,21 @@
       ],
       "origin": "official",
       "title_zh": "噪声低沉的语义问题:推动VAEs的重建-可转让边界,促进多式联运"
+    },
+    {
+      "id": "e61d58c2b7984568ae36",
+      "title": "NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses",
+      "summary": "Automated harness optimization is a central research direction in the recursive self-improvement (RSI) of large language model (LLM) agents, aiming to improve agent capabilities through iterative harness modifications without updating model weights. In practice, however, Agent RSI must balance multiple competing objectives, including task utility, safety, token consumption, and tool-call cost. This raises two fundamental questions: (1) Can existing Agent RSI identify the right optimization direction? (2) Once the direction is identified, can it effectively modify the harness to achieve reliable multi-objective gains? To address these questions, we propose NavRSI, a closed-loop framework for multi-objective Agent RSI. The framework uses the evolving Pareto frontier to dynamically guide search, improving underperforming objectives while exploring under-covered trade-off regions. We further introduce NavSkill, a lightweight, evolving skill base that distills per-objective experience from previous successes and failures to guide targeted hook modifications while preserving previous gains. Experiments across four agent benchmarks and five backbone models under matched optimization token budgets demonstrate that our approach outperforms representative baselines in both best-harness overall score and Pareto frontier hypervolume, while exhibiting strong cross-benchmark generalization and robustness to alternative proposers and agent harnesses.",
+      "url": "https://huggingface.co/papers/2612.25663",
+      "pdf": "https://arxiv.org/pdf/2612.25663",
+      "source": "Hugging Face Daily Papers",
+      "group": "papers",
+      "published": "2026-12-15T19:00:00.000Z",
+      "tags": [
+        "Agent",
+        "LLM"
+      ],
+      "origin": "official"
     },
     {
       "id": "e86aae62215a24bc76a7",
@@ -12146,7 +12157,7 @@
     {
       "source": "Anthropic Research",
       "ok": true,
-      "found": 71
+      "found": 70
     },
     {
       "source": "Anthropic Engineering",
@@ -12156,17 +12167,17 @@
     {
       "source": "Claude Blog",
       "ok": true,
-      "found": 88
+      "found": 87
     },
     {
       "source": "OpenAI News",
       "ok": true,
-      "found": 49
+      "found": 48
     },
     {
       "source": "Hugging Face Daily Papers",
       "ok": true,
-      "found": 56
+      "found": 57
     }
   ]
 }
