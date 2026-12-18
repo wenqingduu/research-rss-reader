@@ -1,6 +1,56 @@
 {
-  "updated_at": "2026-12-18T15:02:01.638735Z",
+  "updated_at": "2026-12-18T20:33:14.383947Z",
   "articles": [
+    {
+      "id": "c42093e44f560e9b4cb9",
+      "title": "Mathematical proof discovery with Gemini",
+      "summary": "Algorithms & Theory",
+      "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+      "pdf": "",
+      "source": "Google Research",
+      "group": "research",
+      "published": "2026-12-18T19:40:00Z",
+      "tags": [],
+      "origin": "official"
+    },
+    {
+      "id": "8581291c60b6bb203221",
+      "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+      "summary": "Health & Bioscience",
+      "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+      "pdf": "",
+      "source": "Google Research",
+      "group": "research",
+      "published": "2026-12-18T16:53:57Z",
+      "tags": [],
+      "origin": "official"
+    },
+    {
+      "id": "88f5bfc0a828ea1a25fb",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "pdf": "",
+      "source": "OpenAI News",
+      "group": "news",
+      "published": "2026-12-18T11:30:00Z",
+      "tags": [
+        "Agent"
+      ],
+      "origin": "official"
+    },
+    {
+      "id": "88243b2551bd3a7bd598",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "pdf": "",
+      "source": "OpenAI News",
+      "group": "news",
+      "published": "2026-12-18T08:00:00Z",
+      "tags": [],
+      "origin": "official"
+    },
     {
       "id": "a080d5be06d1d294534c",
       "title": "From Context-Aware to Conflict-Aware: Generalizing Contrastive Decoding for Knowledge Conflict in LLMs",
@@ -339,20 +389,6 @@
       "tags": [
         "LLM",
         "多模态"
-      ],
-      "origin": "official"
-    },
-    {
-      "id": "98352c89e86ffb74c71a",
-      "title": "DECIDE Benchmark: Decision Evaluation in Calls",
-      "summary": "arXiv:2612.28106v1 Announce Type: cross Abstract: Voice AI call systems are rapidly transforming from scripted interactive voice response menus to smarter systems that can hold human-like conversations. They are getting widely adopted in customer-facing settings like banking, finance and healthcare. A majority of voice AI systems work on a cascaded architecture, where an automatic speech recognition (ASR) model transcribes the speech to text, and the downstream decisions are made using the transcribed text. The agent never makes use of the audio signals directly, thereby losing out on prosodic and other acoustic cues. The current LALMs can process these audio signals, but are way too expensive in terms of both cost and latency, which are of utmost importance in a voice AI setting. Audio decision models offer a more efficient and cheaper way to integrate acoustic signals directly in a voice AI system. We introduce DECIDE, a benchmark for evaluating audio decision models on grounded tasks with real-world complexity. We used 570 production AI-human call recordings to create 4867 questions covering tasks like business intent, intent routing, tool selection, turn-taking and voice properties. These questions are based on clips with durations ranging from 3 seconds to 25 seconds, extracted from these AI-human call recordings.",
-      "url": "https://arxiv.org/abs/2612.28106",
-      "pdf": "https://arxiv.org/pdf/2612.28106",
-      "source": "arXiv cs.CL",
-      "group": "papers",
-      "published": "2026-12-18T05:00:00Z",
-      "tags": [
-        "Agent"
       ],
       "origin": "official"
     },
@@ -1163,20 +1199,6 @@
       "published": "2026-12-18T05:00:00Z",
       "tags": [
         "LLM"
-      ],
-      "origin": "official"
-    },
-    {
-      "id": "7d863d40d073deab420c",
-      "title": "Benchmarking Embodied Fluid Intelligence",
-      "summary": "arXiv:2612.29393v1 Announce Type: new Abstract: We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person perspective in immersive three-dimensional environments. We present Flint, a benchmark of 283 physical puzzles staged in immersive environments. The agent perceives each environment from first-person perspective, using vision, with no privileged information. The agent must infer the environment's objective from the layout and appearance of the environment itself -- and then achieve the objective by physically manipulating the environment's mechanisms. Our experimental results indicate that embodied fluid intelligence in frontier models has undergone a dramatic transformation. The success rate of frontier models on Flint went from 25.6% for Claude Opus 4.8 (released in late May 2026) to 98.1% for Gemini 4 Neon (released in November 2026) -- a 39x reduction in failure rate in six months. In comparison, human testers solved 92.9% of Flint environments on average. We perform extensive analyses that shed light on this transformation and highlight opportunities for further advancing embodied fluid intelligence.",
-      "url": "https://arxiv.org/abs/2612.29393",
-      "pdf": "https://arxiv.org/pdf/2612.29393",
-      "source": "arXiv cs.AI",
-      "group": "papers",
-      "published": "2026-12-18T05:00:00Z",
-      "tags": [
-        "Agent"
       ],
       "origin": "official"
     },
@@ -3933,20 +3955,6 @@
       "origin": "official"
     },
     {
-      "id": "3ab6bcc0d400dede24e6",
-      "title": "A$^2$-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models",
-      "summary": "arXiv:2612.28528v1 Announce Type: new Abstract: Joint-embedding predictive architecture (JEPA) world models have proven effective for goal-conditioned planning in latent space. However, they are often trained on expert demonstrations, limiting their ability to generalize to goals beyond expert trajectories. Most existing methods improve the planner or the model, but leave this data limitation unaddressed. We argue that expert-trained models learn continuation rather than consequences, because the expert's action is almost entirely determined by the state. We propose A$^2$-JEPA, a framework that combines action excitation with action inference. Action excitation perturbs the expert's commands during data collection to expose the consequences of different actions, while action inference uses inverse dynamics to predict the executed actions during training, keeping the representation sensitive to them. Across seven Meta-World tasks, A$^2$-JEPA raises success on goals beyond expert trajectories from 23.9% to 71.9%, and its excitation strategy generalizes to other planners and world models.",
-      "url": "https://arxiv.org/abs/2612.28528",
-      "pdf": "https://arxiv.org/pdf/2612.28528",
-      "source": "arXiv cs.LG",
-      "group": "papers",
-      "published": "2026-12-18T05:00:00Z",
-      "tags": [
-        "LLM"
-      ],
-      "origin": "official"
-    },
-    {
       "id": "9ebe31798beb243b7231",
       "title": "AdaRelate: Learning to Acquire Multiscale Evidence for EEG Emotion Recognition",
       "summary": "arXiv:2612.28615v1 Announce Type: new Abstract: Emotion-related EEG structure spans individual channels, geometry-defined regions, and relations between regions, yet the useful scale and target change with each recording. Existing static and sample-adaptive graphs generally instantiate a broad relational representation in one pass, before the value of its constituent computations is known. AdaRelate instead formulates recognition as reliability-anchored sequential hierarchical evidence acquisition. A training-fitted low-order anchor supplies initial class logits. A graph-constrained actor-critic then selects a REGION, CHANNEL, RELATION, or STOP action; only the selected shared expert is evaluated, and its evidence conditions the next decision. A strictly forward accumulator incorporates preceding windows within each trial. Matched single-window comparisons favour AdaRelate over instance-adaptive graphs on four datasets. At six expert calls, three-seed comparisons give gains of 0.54-0.71 percentage points over the strongest alternative router without history. On MPED, a matched three-seed evaluation yields 66.81% Accuracy, against 65.87% for one-shot top-$k$, 65.64% for no-RL routing, and 65.42% for legal random. The original MPED component analysis attributes 7.42 points to the anchor and 6.06 points to forward history. Evidence-nulling diagnostics show that acquired evidence changes subsequent actions and stopping decisions, and four-dataset maps reveal distinct channel, region, and relation allocations. Call-matched stopping controls and held-out-session evaluation further support adaptive evidence acquisition. The results support a hierarchical EEG interface that combines a reliable prediction base with sample-conditioned computation.",
@@ -5957,21 +5965,6 @@
       "origin": "official"
     },
     {
-      "id": "4a6b6caf519e1b383dce",
-      "title": "OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation",
-      "summary": "arXiv:2612.29445v1 Announce Type: new Abstract: Recent video generation models produce visually compelling videos, yet they often struggle to depict physically plausible dynamics. This challenge becomes more pronounced when multiple physical events unfold simultaneously: models may entangle distinct behaviors, assigning the effects of one event to the objects involved in another. For example, a scene depicting \"smoke rising from an incense stick and honey dripping from a spoon\" may instead show smoke emerging from the spoon. To address this, we introduce OctoPhys, a novel framework for disentangling concurrent physical events via an orthogonality objective that discourages interference between independent events and an alignment objective that promotes physically plausible dynamics for each event. Our experiments across VideoPhy2, OctoPhysBench, and Physics-IQ, covering both single and multiple physical events, show that OctoPhys substantially improves physical plausibility over the base model and outperforms existing approaches. We also release OctoPhysBench, a benchmark for evaluating the physical plausibility of generated videos depicting multiple concurrent physical events.",
-      "url": "https://arxiv.org/abs/2612.29445",
-      "pdf": "https://arxiv.org/pdf/2612.29445",
-      "source": "arXiv cs.CV",
-      "group": "papers",
-      "published": "2026-12-18T05:00:00Z",
-      "tags": [
-        "视频生成",
-        "模型训练"
-      ],
-      "origin": "official"
-    },
-    {
       "id": "59c1bb1b12391f15da46",
       "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
       "summary": "arXiv:2612.29447v1 Announce Type: new Abstract: Rectified LpJEPA enables direct control over representation sparsity in joint-embedding predictive architectures (JEPA), yet its performance degrades as representations approach extreme sparsity. We show that much of this degradation is an optimization cost rather than a limit of the sparse code, as aggressive sparsity shrinks gradients and limits early formation of informative features. We therefore introduce S$^2$-JEPA, a self-sparsifying JEPA that paces sparsification from loss curvature and corrects optimization strength from code density, adapting both throughout learning without labels or reference runs. At $\\sim 96\\%$ sparsity, reference-free S$^2$-JEPA improves frozen encoder and sparse projector accuracy over fixed-sparse training by up to $14.4$ and $14.5$ points, and exceeds its dense counterpart on CIFAR-100 and STL-10, while retaining $97.2\\%$ of its accuracy on ImageNet-100. On ImageNet-1K, it improves encoder accuracy by $10.0$ points over fixed-sparse training at the same $95\\%$ sparsity, with gains consistent across ResNet and ViT backbones and four optimizers. Pretrained on CIFAR-100, S$^2$-JEPA improves mean transfer accuracy across five datasets by $8.7$ points over fixed-sparse training, matches dense transfer accuracy, and outperforms dense JEPA codes in nearest-neighbor retrieval while using $12\\times$ less storage. On the full ImageNet-1K gallery, its codes enable $11.4\\times$ faster exact search on CPU and $3.1\\times$ faster on GPU, with a $10\\times$ smaller index.",
@@ -6000,6 +5993,30 @@
         "模型训练"
       ],
       "origin": "official"
+    },
+    {
+      "id": "a2f9643b686c8984bafa",
+      "title": "Seven security projects for defenders to start now",
+      "summary": "Anthropic Cybersecurity Lead Michael Moore shares seven longer-term projects that security teams should start now to keep hardening against AI-enabled attacks.",
+      "url": "https://claude.com/resources/articles/seven-security-projects-defenders-start-now",
+      "pdf": "",
+      "source": "Claude Blog",
+      "group": "news",
+      "published": "2026-12-18T00:00:00Z",
+      "tags": [],
+      "origin": "third-party"
+    },
+    {
+      "id": "a7c2e8371b3c255d6a29",
+      "title": "Salesforce’s Meir Amiel on why safeguards belong in architecture",
+      "summary": "Salesforce's Chief Trust and Infrastructure Officer on protecting more than two decades of customer trust, and the questions security leaders should ask before running frontier AI.",
+      "url": "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture",
+      "pdf": "",
+      "source": "Claude Blog",
+      "group": "news",
+      "published": "2026-12-18T00:00:00Z",
+      "tags": [],
+      "origin": "third-party"
     },
     {
       "id": "45db8cb243f9d1857013",
@@ -6056,6 +6073,20 @@
       "tags": [
         "Agent",
         "LLM"
+      ],
+      "origin": "official"
+    },
+    {
+      "id": "d620ac5af80014de2b6b",
+      "title": "Benchmarking Embodied Fluid Intelligence",
+      "summary": "We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person perspective in immersive three-dimensional environments. We present Flint, a benchmark of 283 physical puzzles staged in immersive environments. The agent perceives each environment from first-person perspective, using vision, with no privileged information. The agent must infer the environment's objective from the layout and appearance of the environment itself -- and then achieve the objective by physically manipulating the environment's mechanisms. Our experimental results indicate that embodied fluid intelligence in frontier models has undergone a dramatic transformation. The success rate of frontier models on Flint went from 25.6% for Claude Opus 4.8 (released in late May 2026) to 98.1% for Gemini 4 Neon (released in November 2026) -- a 39x reduction in failure rate in six months. In comparison, human testers solved 92.9% of Flint environments on average. We perform extensive analyses that shed light on this transformation and highlight opportunities for further advancing embodied fluid intelligence.",
+      "url": "https://huggingface.co/papers/2612.29393",
+      "pdf": "https://arxiv.org/pdf/2612.29393",
+      "source": "Hugging Face Daily Papers",
+      "group": "papers",
+      "published": "2026-12-17T13:51:00.000Z",
+      "tags": [
+        "Agent"
       ],
       "origin": "official"
     },
@@ -6236,6 +6267,20 @@
         "LLM",
         "视频生成",
         "模型训练"
+      ],
+      "origin": "official"
+    },
+    {
+      "id": "4c9e3a12a5b6ba02bed9",
+      "title": "A^2-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models",
+      "summary": "Joint-embedding predictive architecture (JEPA) world models have proven effective for goal-conditioned planning in latent space. However, they are often trained on expert demonstrations, limiting their ability to generalize to goals beyond expert trajectories. Most existing methods improve the planner or the model, but leave this data limitation unaddressed. We argue that expert-trained models learn continuation rather than consequences, because the expert's action is almost entirely determined by the state. We propose A^2-JEPA, a framework that combines action excitation with action inference. Action excitation perturbs the expert's commands during data collection to expose the consequences of different actions, while action inference uses inverse dynamics to predict the executed actions during training, keeping the representation sensitive to them. Across seven Meta-World tasks, A^2-JEPA raises success on goals beyond expert trajectories from 23.9% to 71.9%, and its excitation strategy generalizes to other planners and world models.",
+      "url": "https://huggingface.co/papers/2612.28528",
+      "pdf": "https://arxiv.org/pdf/2612.28528",
+      "source": "Hugging Face Daily Papers",
+      "group": "papers",
+      "published": "2026-12-17T07:24:06.000Z",
+      "tags": [
+        "LLM"
       ],
       "origin": "official"
     },
@@ -6428,6 +6473,34 @@
       "tags": [],
       "origin": "official",
       "title_zh": "分配图何时恢复模型交互? 特性模块的搁置审计"
+    },
+    {
+      "id": "cbd4baaefe0873abbfdf",
+      "title": "DECIDE Benchmark: Decision Evaluation in Calls",
+      "summary": "Voice AI call systems are rapidly transforming from scripted interactive voice response menus to smarter systems that can hold human-like conversations. They are getting widely adopted in customer-facing settings like banking, finance and healthcare. A majority of voice AI systems work on a cascaded architecture, where an automatic speech recognition (ASR) model transcribes the speech to text, and the downstream decisions are made using the transcribed text. The agent never makes use of the audio signals directly, thereby losing out on prosodic and other acoustic cues. The current LALMs can process these audio signals, but are way too expensive in terms of both cost and latency, which are of utmost importance in a voice AI setting. Audio decision models offer a more efficient and cheaper way to integrate acoustic signals directly in a voice AI system. We introduce DECIDE, a benchmark for evaluating audio decision models on grounded tasks with real-world complexity. We used 570 production AI-human call recordings to create 4867 questions covering tasks like business intent, intent routing, tool selection, turn-taking and voice properties. These questions are based on clips with durations ranging from 3 seconds to 25 seconds, extracted from these AI-human call recordings.",
+      "url": "https://huggingface.co/papers/2612.28106",
+      "pdf": "https://arxiv.org/pdf/2612.28106",
+      "source": "Hugging Face Daily Papers",
+      "group": "papers",
+      "published": "2026-12-17T02:40:36.000Z",
+      "tags": [
+        "Agent"
+      ],
+      "origin": "official"
+    },
+    {
+      "id": "9dbe6bb1f8e3edf1c433",
+      "title": "Ageval: Composable and Durable Framework for Evaluating Long-Running Agents",
+      "summary": "As single-task agent runtimes stretch over hours, evaluation frameworks must support comparisons across models, harnesses, and environments under fixed tasks and grading criteria while persisting execution state to handle interruptions and enable process reuse. However, existing frameworks often couple interaction control flow to a specific harness or execution backend and retain only task-level outcomes, lacking synchronized persistence of interaction history and environment state. We propose ageval, a composable and durable framework for evaluating long-running agents. For the coupling between control flow and execution backends, ageval separates task logic, harnesses, execution environments, and model configurations via programmable task scripts and declarative plugin slots, validates component contracts and locks configurations before execution, and isolates reference materials during solving. For the lack of synchronized persistence of interaction history and environment state, ageval pairs activity logs with file snapshots as runtime infrastructure supporting upper-layer interruption recovery, same-progress branching, and terminal-action replay, alongside an open-source Hub for tracing results and evidence. Experiments with seven frontier models across five benchmark categories show that model rankings and resource efficiency diverge markedly by task type, and archived trajectories reveal distinct dominant failure causes across models. On self-built long-horizon tasks with injected faults, interruption-recovery comparisons confirm the completion and cost gains of this infrastructure: at a 10% request fault rate, completion reaches 75.6% versus 33.3% and 37.8% for two from-scratch rerun baselines, and under fixed crash depths, paired token usage drops by 14.6%-42.8%.",
+      "url": "https://huggingface.co/papers/2612.28044",
+      "pdf": "https://arxiv.org/pdf/2612.28044",
+      "source": "Hugging Face Daily Papers",
+      "group": "papers",
+      "published": "2026-12-17T01:55:04.000Z",
+      "tags": [
+        "Agent"
+      ],
+      "origin": "official"
     },
     {
       "id": "c8d2eaccbab4873387da",
@@ -11671,12 +11744,12 @@
     {
       "source": "Google DeepMind",
       "ok": true,
-      "found": 43
+      "found": 42
     },
     {
       "source": "Anthropic Research",
       "ok": true,
-      "found": 70
+      "found": 69
     },
     {
       "source": "Anthropic Engineering",
@@ -11686,17 +11759,17 @@
     {
       "source": "Claude Blog",
       "ok": true,
-      "found": 87
+      "found": 89
     },
     {
       "source": "OpenAI News",
       "ok": true,
-      "found": 48
+      "found": 49
     },
     {
       "source": "Hugging Face Daily Papers",
       "ok": true,
-      "found": 55
+      "found": 56
     }
   ]
 }
