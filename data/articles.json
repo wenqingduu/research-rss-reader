@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-18T20:33:14.383947Z",
+  "updated_at": "2026-12-19T05:13:22.177346Z",
   "articles": [
+    {
+      "id": "64e711f047d971ae997d",
+      "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
+      "summary": "Machine Intelligence",
+      "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+      "pdf": "",
+      "source": "Google Research",
+      "group": "research",
+      "published": "2026-12-18T22:05:00Z",
+      "tags": [],
+      "origin": "official"
+    },
     {
       "id": "c42093e44f560e9b4cb9",
       "title": "Mathematical proof discovery with Gemini",
@@ -6019,6 +6031,32 @@
       "origin": "third-party"
     },
     {
+      "id": "cafa28babd98a68fd2cb",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "pdf": "",
+      "source": "OpenAI News",
+      "group": "news",
+      "published": "2026-12-18T00:00:00Z",
+      "tags": [],
+      "origin": "official"
+    },
+    {
+      "id": "30bc467cf00aa22895aa",
+      "title": "From better models to faster inference with Etched",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "pdf": "",
+      "source": "OpenAI News",
+      "group": "news",
+      "published": "2026-12-18T00:00:00Z",
+      "tags": [
+        "LLM"
+      ],
+      "origin": "official"
+    },
+    {
       "id": "45db8cb243f9d1857013",
       "title": "AMoMo: The Future as a Query for World Motion Models",
       "summary": "We introduce AMoMo, a world motion model that uses the future as a query to predict contact and the subsequent metric 3D motion from a single RGB image and a language instruction. In one forward pass of a pretrained video diffusion transformer, we aggregate the attention from future tokens to the observed tokens on the image grid and fuse it with instruction-conditioned features from observed frame, without generating any future image. A decoder combines this readout with the observed depth to predict a heatmap and a depth map for each waypoint, and camera geometry lifts them into 3D. We train the decoder jointly with LoRA adapters in the video DiT, using trajectory supervision only. Across seven test sets, AMoMo lowers the average displacement error to 13.8 cm from 24.7 cm for the strongest baseline, and runs in 0.35 s per prediction. The code and data are available at https://yubel426.github.io/AMoMo",
@@ -11709,32 +11747,32 @@
     {
       "source": "arXiv cs.AI",
       "ok": true,
-      "found": 117
+      "found": 0
     },
     {
       "source": "arXiv cs.CL",
       "ok": true,
-      "found": 122
+      "found": 0
     },
     {
       "source": "arXiv cs.IR",
       "ok": true,
-      "found": 33
+      "found": 0
     },
     {
       "source": "arXiv cs.LG",
       "ok": true,
-      "found": 114
+      "found": 0
     },
     {
       "source": "arXiv cs.CV",
       "ok": true,
-      "found": 112
+      "found": 0
     },
     {
       "source": "Google Research",
       "ok": true,
-      "found": 44
+      "found": 45
     },
     {
       "source": "Microsoft Research",
@@ -11764,7 +11802,7 @@
     {
       "source": "OpenAI News",
       "ok": true,
-      "found": 49
+      "found": 51
     },
     {
       "source": "Hugging Face Daily Papers",
