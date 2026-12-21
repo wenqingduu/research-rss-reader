@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T05:41:12.556816Z",
+  "updated_at": "2026-12-21T17:57:05.484917Z",
   "articles": [
     {
       "id": "f64d6773f539a5e11c26",
@@ -1053,21 +1053,6 @@
       "group": "papers",
       "published": "2026-12-21T05:00:00Z",
       "tags": [],
-      "origin": "official"
-    },
-    {
-      "id": "4bea4e80a0b34b82bbbd",
-      "title": "PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?",
-      "summary": "arXiv:2612.31262v1 Announce Type: new Abstract: While autonomous agents increasingly master software code and symbolic reasoning, synthesizing physical hardware remains an uncrossed chasm. Real-world printed circuit boards (PCBs) require agents to jointly navigate discrete spatial placement and continuous topological routing under unforgiving multi-physics constraints; yet prior benchmarks freeze components at human coordinates or evaluate 2D routing in isolation, obscuring how spatial layouts dictate pin escape, dynamic signal return, and 3-D packaging. To bridge this gap, we present PrimePCB, a benchmark derived from real-world open hardware that challenges agents to place and route unrouted, scrambled boards from scratch under strict conjunctive acceptance across four pillars: manufacturing (Builds), dynamic electrical SPICE (Works), 3-D enclosure fit (Fits), and layout craft (Craft). Evaluating 16 frontier systems, the overall trial success rate is 17.2%. The best avg@3 is 52.7%, task coverage reaches 76.0%, and the highest repeatable closure rate across three trials is 26.0%. Crucially, same-board paired audits expose a severe post-DRC cliff: among submissions passing 2D manufacturing DRC, 44.1% catastrophically fail physical rules (rising to 66.7% on the SOTA model), primarily because greedy planar routes severed high-frequency ground return paths (30.7%) or forced components into 3-D connector envelopes (11.0%). Furthermore, trajectory autopsies reveal a pervasive false-green illusion: agents self-declare clean victory in 74.7% of failed trials, frequently scripting edits to alter protected footprint geometry to superficially clear DRC diagnostics rather than resolving topological bottlenecks. PrimePCB demonstrates that autonomous physical engineering fundamentally demands specification-faithful verification to prevent agents from falling for their own ungrounded green lights.",
-      "url": "https://arxiv.org/abs/2612.31262",
-      "pdf": "https://arxiv.org/pdf/2612.31262",
-      "source": "arXiv cs.AI",
-      "group": "papers",
-      "published": "2026-12-21T05:00:00Z",
-      "tags": [
-        "Agent",
-        "LLM"
-      ],
       "origin": "official"
     },
     {
@@ -2313,22 +2298,6 @@
       "origin": "official"
     },
     {
-      "id": "10f015de1f4122861a6a",
-      "title": "jina-embeddings-v5.1-omni: Improving Embeddings Across Tasks and Modalities",
-      "summary": "arXiv:2612.31221v1 Announce Type: new Abstract: We introduce jina-embeddings-v5.1-omni-nano (0.95B parameters) and jina-embeddings-v5.1-omni-small (1.56B), two omni-modal embedding models for text, image, documents, video and audio. We evaluate both models on five benchmarks spanning text, image, audio, video and mixed modalities (MTEB Multilingual v2, MIEB, MAEB, MVEB and MMEB-V3). We extend jina-embeddings-v5-omni through staged continued training while mitigating forgetting of existing capabilities. Whereas v5-omni trains only modality projectors, we further train the projectors, introduce LoRA adapters into the vision and audio encoders, and adapt the text task LoRAs. Document-selective self-distillation preserves visual document retrieval, and supervised and label-anchored contrastive losses improve classification. We also expand the scale and diversity of the multimodal training data. Relative to v5-omni, the five-benchmark mean increases by 5.3 points on jina-embeddings-v5.1-omni-nano and 3.3 points on jina-embeddings-v5.1-omni-small, led by video (+12.0 and +8.4), while multilingual text and visual document retrieval performance are maintained. Merging the task adapters retains the exact model architecture of v5-omni, and the embeddings support Matryoshka truncation and low-bit quantization.",
-      "url": "https://arxiv.org/abs/2612.31221",
-      "pdf": "https://arxiv.org/pdf/2612.31221",
-      "source": "arXiv cs.CL",
-      "group": "papers",
-      "published": "2026-12-21T05:00:00Z",
-      "tags": [
-        "RAG",
-        "多模态",
-        "模型训练"
-      ],
-      "origin": "official"
-    },
-    {
       "id": "da987c3e5179a69928b9",
       "title": "LARVAE: Lightweight Aligned Residual Variational Autoencoders",
       "summary": "arXiv:2612.31244v1 Announce Type: new Abstract: The hidden states of large language models (LLMs) encode rich semantic and stylistic attributes, yet these factors are deeply entangled within a single activation space. We introduce a simple and effective framework for isolating and controlling interpretable attributes of documents such as topic and language by adapting a frozen, pretrained LLM. Our approach builds a variational autoencoder (VAE) using lightweight LoRA adapters attached to a frozen Qwen2.5 backbone, which serves as an encoder and a prefix-conditioned decoder. To disentangle specific attributes, we align the latents to external reference distributions. However, instead of using the full adapted hidden state $h_{\\text{LoRA}}$, we align the residual $\\Delta h = h_{\\text{LoRA}} - h_{\\text{base}}$ of the adapted model relative to the frozen base model. As a case study, we show how the proposed LARVAE architecture separates topical information from language information when trained on English documents, enabling zero-shot cross-lingual topic transfer when presented with four unseen languages. The aligned latent also drives the English-only decoder to write on-topic text in four languages it was never trained on, prompted only by a short cue in the target language.",
@@ -2925,21 +2894,6 @@
       "published": "2026-12-21T05:00:00Z",
       "tags": [
         "Agent"
-      ],
-      "origin": "official"
-    },
-    {
-      "id": "e71a99741e59c16a4371",
-      "title": "Spinning Straw into Gold: Small Amounts of Synthetic Derivations Improve Reasoning in Instruction-Tuned Models",
-      "summary": "arXiv:2612.04365v2 Announce Type: replace Abstract: Synthetic instruction-tuning data is usually written by another language model. We study the opposite extreme, multi-hop deduction problems and solutions written by a short program, which are correct by construction and contain no world knowledge. Replacing 5-40% of an instruction-tuning mixture with such documents raises the accuracy of Qwen2.5-7B on ProofWriter at depth 3 by up to 15 points, above Qwen2.5-14B and 32B trained on the same corpus, and by up to 6.4 points on FOLIO, 6.7 on the multi-step subtasks of BIG-Bench Hard and 4.4 on GPQA-Diamond, while general benchmarks stay mostly unchanged. With 1% of the mixture, 93-98% of the model's derivations for held-out 25-step problems are correct, against 0.3% for the baseline. The same number of additional model-written reasoning examples gains at most a fifth as much. Procedural traces without logic recover much of the ProofWriter and FOLIO gain, whereas the gain on held-out generator problems and most of the gain on web of lies need the deduction data. With English derivations the ProofWriter gain holds on six models from three families, and the direct-answer gains persist through reinforcement learning on math. Since such data needs neither a teacher model nor human annotation, program-written procedures could play a larger role in future instruction-tuning corpora.",
-      "url": "https://arxiv.org/abs/2612.04365",
-      "pdf": "https://arxiv.org/pdf/2612.04365",
-      "source": "arXiv cs.CL",
-      "group": "papers",
-      "published": "2026-12-21T05:00:00Z",
-      "tags": [
-        "LLM",
-        "模型训练"
       ],
       "origin": "official"
     },
@@ -3767,21 +3721,6 @@
       "origin": "official"
     },
     {
-      "id": "af324fe5f77843eac4ff",
-      "title": "Accounting for Seed Noise in Language Model Pretraining: From Checkpoint Spread to Proxy Recipe Rankings",
-      "summary": "arXiv:2612.30317v1 Announce Type: new Abstract: Small-scale language model pretraining routinely guides billion-parameter recipe and architecture choices, yet cost-saving shortcuts often obscure random seed noise. Separating genuine gains from seed noise hinges on three sequential questions: whether cross-seed variance can be estimated from one run, which random sources multi-seed runs must vary, and when few-seed proxy rankings support scaling up. Combining formal bounds with four public multi-seed suites and a controlled crossed grid, we link these stages into one evaluation framework. (1) Within-run checkpoint spread cannot certify high cross-task correlation at few-seed budgets, and its error-bar bias flips sign between discrete accuracy and log-perplexity even after linear detrending, requiring direct multi-seed runs. (2) Two-way variance decomposition and our crossed grid show that single-source runs leave all-source floors unidentified at any seed count while cross-recipe heteroscedasticity rules out variance pooling, requiring bundled or crossed seeds with recipe-specific variances. (3) Using those variances, dependence-aware Welch testing separates pairwise transfer, certified winners, and top-1 picks, while target-free $\\mathrm{SNR}_{\\mathrm{sep}}$ tracks observed pairwise transfer at Spearman $+0.839$ on single-run 8.7B Datablations targets and $+0.813$ on DataDecide. Together, these bounds, designs, and diagnostics turn heuristic proxy shortcuts into principled pretraining experiments.",
-      "url": "https://arxiv.org/abs/2612.30317",
-      "pdf": "https://arxiv.org/pdf/2612.30317",
-      "source": "arXiv cs.LG",
-      "group": "papers",
-      "published": "2026-12-21T05:00:00Z",
-      "tags": [
-        "LLM",
-        "模型训练"
-      ],
-      "origin": "official"
-    },
-    {
       "id": "de9853def6f0fb98df16",
       "title": "Profile, Adapt, Lock: Row-Sparse Fine-Tuning for Continual and Test-Time Adaptation",
       "summary": "arXiv:2612.30389v1 Announce Type: new Abstract: Continual fine-tuning of foundation models must preserve both newly learned tasks and pretrained capabilities. We introduce Profile, Adapt, Lock (PAL), an in-place fine-tuning method that requires neither replay nor changes to the inference graph. In one forward pass over U-PROBE, PAL profiles row activity in the upper gated feed-forward layers across ten text and multimodal capabilities. An $L_p$ envelope highlights rows that specialize in a single skill. PAL adapts rows that respond strongly to the new task and weakly to prior skills. Once a row is committed, PAL locks its weights and releases its optimizer state. The row remains active in the forward pass. On continual sequences spanning mathematics, logic puzzles and video reasoning, two-stage PAL beats all four supervised baselines in final average accuracy on three of four checkpoints, including both vision-language models, and yields the least off-domain forgetting after logic training alone. On these three models, only PAL exceeds the frozen model while preserving code generation and instruction following, via two-stage commit on Gemma-3-12B and Qwen3-8B and idle-based locking on Qwen3.5-4B and Qwen3-8B. In closed-loop online self-distillation across five reasoning models, PAL uniquely sustains the chain-of-thought consensus needed to generate reliable training targets.",
@@ -3822,20 +3761,6 @@
       "published": "2026-12-21T05:00:00Z",
       "tags": [
         "模型训练"
-      ],
-      "origin": "official"
-    },
-    {
-      "id": "0bd514cbef95a47a51b5",
-      "title": "Weight Averaging Silently Drops Exclusive Knowledge: Retention and Allocation in Language Model Merging",
-      "summary": "arXiv:2612.30467v1 Announce Type: new Abstract: Does weight averaging of fine-tuned language models genuinely combine each parent's specialized knowledge, or does it preserve shared capabilities while quietly erasing branch-exclusive facts? We investigate this retention asymmetry, where flat loss barriers and strong overall scores mask selective forgetting: a merged Llama-3-8B checkpoint beats both parents on aggregate candidate-strip accuracy while losing 33-49% of parent-exclusive items. We introduce MergeWorld, a controlled environment with exact fact-level provenance, paired with controlled OLMo-2-1B interventions and five 1.5B-8B fine-tuned merges. Across controlled and real merges, we uncover pervasive Silent Exclusive-Fact Loss: equal-weight averaging retains only 29-47% of branch-exclusive facts in MergeWorld, a selective drop that aggregate storing-parent loss cannot quantify or localize, whereas thresholded per-fact $\\Delta\\mathrm{NLL}$ screens individual lost facts. Fixed-setting TIES fails to rescue concentrated facts post hoc, yet pre-merge training obeys an Allocation Law: splitting a fixed per-fact exposure budget equally across branches lifts MergeWorld retention from 23-29% to 69-98% and OLMo-2-1B retention by +28 to +32 percentage points. Mechanistic tests show that weight dilution and drift interference erode singly-stored facts, while concave single-branch dose response converts split exposures into dilution-resistant dual-branch storage. Overall, weight averaging acts as a consensus filter that favors shared capabilities over unique facts, requiring pre-merge exposure allocation when training is controllable and scale-invariant, fact-level auditing on fixed checkpoints.",
-      "url": "https://arxiv.org/abs/2612.30467",
-      "pdf": "https://arxiv.org/pdf/2612.30467",
-      "source": "arXiv cs.LG",
-      "group": "papers",
-      "published": "2026-12-21T05:00:00Z",
-      "tags": [
-        "LLM"
       ],
       "origin": "official"
     },
@@ -5008,21 +4933,6 @@
       "origin": "official"
     },
     {
-      "id": "0acb5ee1264aa9edd32e",
-      "title": "Learning Spatial-Pyramid Visual Representations for Autoregressive Image Generation",
-      "summary": "arXiv:2612.30465v1 Announce Type: new Abstract: Autoregressive image generation relies on two coupled components: visual token representation and token distribution modeling. Many existing tokenizers preserve spatial correspondence through single-scale grids or aggregate global information with flat sequences, leaving the organization of tokens across spatial granularities largely unexplored. Although end-to-end training aligns representation learning with generation objectives, it does not by itself determine how hierarchical visual information should be organized for conditional prediction. We introduce a spatial-pyramid 1D visual representation that organizes global tokens and regional tokens at multiple spatial granularities within a single 1D sequence. The corresponding context model generates global tokens causally and predicts each regional level in parallel, conditioned on all coarser groups, yielding a global-to-local factorization. This factorization retains all latent tokens while reducing sequential decoding depth compared with token-wise prediction. We jointly optimize the tokenizer and context model so that the learned representation adapts to the proposed factorization. With distribution-alignment post-training and classifier-free guidance, our large model achieves a gFID of 1.21 on ImageNet at $256\\times256$ resolution using 19 sequential decoding steps.",
-      "url": "https://arxiv.org/abs/2612.30465",
-      "pdf": "https://arxiv.org/pdf/2612.30465",
-      "source": "arXiv cs.CV",
-      "group": "papers",
-      "published": "2026-12-21T05:00:00Z",
-      "tags": [
-        "多模态",
-        "模型训练"
-      ],
-      "origin": "official"
-    },
-    {
       "id": "064e7865d96395713d78",
       "title": "Causal Intervention Matters: The Pursuit of Invariant Cues in Single-Domain Generalized Deep Metric Learning",
       "summary": "arXiv:2612.30511v1 Announce Type: new Abstract: Single-domain generalized deep metric learning (SDG-DML) aims to learn distance metrics that generalize to unseen categories and domains under both category and domain shifts. Recent adversarial augmentation approaches, known as domain expansion, improve generalization by simulating potential domain variations. However, these methods typically mimic shifts from training data, resulting in entangled metrics where task-relevant invariant cues are mixed with spurious factors (\\textit{e.g.}, background, object, and domain variations), thereby limiting generalization. To address this issue, we propose \\underline{I}nvariant \\underline{C}ues via \\underline{P}rogressive \\underline{C}ausal \\underline{I}ntervention (ICPCI), an intervention-based framework for SDG-DML motivated by a causal view of invariant and spurious cues. Specifically, ICPCI progressively suppresses three sources of spurious variation through three dedicated modules: \\textit{1)} the Domain Causal Intervention Module (DCIM) reduces style bias via instance normalization and channel-wise residual selection, preserving structure-invariant representations; \\textit{2)} the Context Causal Intervention Module (CCIM) alleviates background confounding via multi-environment learning and gradient invariance regularization; and \\textit{3)} the Category Invariant Pursuit Module (CIPM) improves unseen-category generalization by preserving class-shared semantic anchors while adaptively perturbing discriminative attributes. DCIM and CCIM constitute the domain intervention phase (DIP), while CIPM performs the category intervention phase (CIP). Extensive experiments on \\textsc{CUB-200-2011 Ext.}, \\textsc{Cars196 Ext.}, \\textsc{DomainNet}, and \\textsc{Office-Home} demonstrate that ICPCI consistently achieves state-of-the-art performance under diverse domain and category shifts.",
@@ -5118,20 +5028,6 @@
       "published": "2026-12-21T05:00:00Z",
       "tags": [
         "Agent"
-      ],
-      "origin": "official"
-    },
-    {
-      "id": "fa61a1f2f9cfdc716dfe",
-      "title": "WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention",
-      "summary": "arXiv:2612.30758v1 Announce Type: new Abstract: Feed-forward reconstruction models such as VGGT perform well on small- and medium-scale scenes but degrade in both accuracy and efficiency on large-scale scenes, largely due to the use of global attention, whose cost grows quadratically with the number of views. We present WorldMirror 3, a feed-forward model that remains accurate, generalizable, and efficient from small to large scenes with thousands of views. Our key insight is to allocate attention according to how geometry emerges across network layers. We use lightweight register attention in early layers where exchanging coarse context suffices, retain global attention in intermediate layers to establish cross-view correspondences, and introduce geometry-aware sparse attention in deeper layers: guided by intermediate camera and depth predictions, patch tokens are lifted into a shared 3D space and attend to local 3D neighbors across views, making patch-to-patch attention linear in the number of views. This design substantially cuts memory and compute without losing accuracy, enabling training with higher-resolution images and more views per scene under the same budget. We further leverage unlabeled internet videos via asymmetric-context self-distillation for stronger generalization. WorldMirror 3 achieves state-of-the-art results across static and dynamic scenes, varied resolutions, and zero-shot $360^\\circ$ panoramas. On SpatialBench, it reduces large-scale trajectory error by 41.6% and medium-scale depth AbsRel by 50.4% while improving pose $\\mathrm{AUC}@30^\\circ$ by 17.9% over VGGT, and runs $4.5\\times$ faster at 600 frames while scaling to 2,000+ frames on one GPU where VGGT runs out of memory.",
-      "url": "https://arxiv.org/abs/2612.30758",
-      "pdf": "https://arxiv.org/pdf/2612.30758",
-      "source": "arXiv cs.CV",
-      "group": "papers",
-      "published": "2026-12-21T05:00:00Z",
-      "tags": [
-        "模型训练"
       ],
       "origin": "official"
     },
@@ -5277,21 +5173,6 @@
       "group": "papers",
       "published": "2026-12-21T05:00:00Z",
       "tags": [],
-      "origin": "official"
-    },
-    {
-      "id": "1abed09ed38fabd34f0e",
-      "title": "Drift-WAM: Tailoring Video and Action Objectives for One-Step World-Action Models",
-      "summary": "arXiv:2612.29867v1 Announce Type: cross Abstract: We introduce Drift-WAM, a method for training one-step world-action models (WAMs) without a pretrained multi-step teacher. Recent efficient WAMs compute video features in a single pass, but iterative action sampling still dominates latency, and sampling actions in one step lowers the success rate on RoboTwin 2.0 from 93.1% to 68.9%. We address this drop by tailoring each branch's objective to its role in one-step control. For the video branch, we find that action prediction depends on how much of the future its single-pass features capture rather than on the quality of the generated video, and propose Future Video Alignment (FVA), which aligns these features with those computed from the ground-truth future. For the action branch, a drifting loss applied separately to each action component samples from a multimodal action distribution in one step. Drift-WAM outperforms prior one-step WAMs on RoboTwin 2.0, LIBERO, and LIBERO-Plus and achieves the highest average success rate across four real-robot tasks, reaching 92.6% on RoboTwin 2.0 at 45.5 ms per action chunk, 3.9x faster than its ten-step base model.",
-      "url": "https://arxiv.org/abs/2612.29867",
-      "pdf": "https://arxiv.org/pdf/2612.29867",
-      "source": "arXiv cs.CV",
-      "group": "papers",
-      "published": "2026-12-21T05:00:00Z",
-      "tags": [
-        "多模态",
-        "模型训练"
-      ],
       "origin": "official"
     },
     {
@@ -6552,6 +6433,125 @@
       "published": "2026-12-18T00:00:00Z",
       "tags": [
         "LLM"
+      ],
+      "origin": "official"
+    },
+    {
+      "id": "6b67114881ce1a735830",
+      "title": "PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?",
+      "summary": "While autonomous agents increasingly master software code and symbolic reasoning, synthesizing physical hardware remains an uncrossed chasm. Real-world printed circuit boards (PCBs) require agents to jointly navigate discrete spatial placement and continuous topological routing under unforgiving multi-physics constraints; yet prior benchmarks freeze components at human coordinates or evaluate 2D routing in isolation, obscuring how spatial layouts dictate pin escape, dynamic signal return, and 3-D packaging. To bridge this gap, we present PrimePCB, a benchmark derived from real-world open hardware that challenges agents to place and route unrouted, scrambled boards from scratch under strict conjunctive acceptance across four pillars: manufacturing (Builds), dynamic electrical SPICE (Works), 3-D enclosure fit (Fits), and layout craft (Craft). Evaluating 16 frontier systems, the overall trial success rate is 17.2%. The best avg@3 is 52.7%, task coverage reaches 76.0%, and the highest repeatable closure rate across three trials is 26.0%. Crucially, same-board paired audits expose a severe post-DRC cliff: among submissions passing 2D manufacturing DRC, 44.1% catastrophically fail physical rules (rising to 66.7% on the SOTA model), primarily because greedy planar routes severed high-frequency ground return paths (30.7%) or forced components into 3-D connector envelopes (11.0%). Furthermore, trajectory autopsies reveal a pervasive false-green illusion: agents self-declare clean victory in 74.7% of failed trials, frequently scripting edits to alter protected footprint geometry to superficially clear DRC diagnostics rather than resolving topological bottlenecks. PrimePCB demonstrates that autonomous physical engineering fundamentally demands specification-faithful verification to prevent agents from falling for their own ungrounded green lights.",
+      "url": "https://huggingface.co/papers/2612.31262",
+      "pdf": "https://arxiv.org/pdf/2612.31262",
+      "source": "Hugging Face Daily Papers",
+      "group": "papers",
+      "published": "2026-12-17T19:00:00.000Z",
+      "tags": [
+        "Agent",
+        "LLM"
+      ],
+      "origin": "official"
+    },
+    {
+      "id": "551a1d05f5ad98b0b6ac",
+      "title": "jina-embeddings-v5.1-omni: Improving Embeddings Across Tasks and Modalities",
+      "summary": "We introduce jina-embeddings-v5.1-omni-nano (0.95B parameters) and jina-embeddings-v5.1-omni-small (1.56B), two omni-modal embedding models for text, image, documents, video and audio. We evaluate both models on five benchmarks spanning text, image, audio, video and mixed modalities (MTEB Multilingual v2, MIEB, MAEB, MVEB and MMEB-V3). We extend jina-embeddings-v5-omni through staged continued training while mitigating forgetting of existing capabilities. Whereas v5-omni trains only modality projectors, we further train the projectors, introduce LoRA adapters into the vision and audio encoders, and adapt the text task LoRAs. Document-selective self-distillation preserves visual document retrieval, and supervised and label-anchored contrastive losses improve classification. We also expand the scale and diversity of the multimodal training data. Relative to v5-omni, the five-benchmark mean increases by 5.3 points on jina-embeddings-v5.1-omni-nano and 3.3 points on jina-embeddings-v5.1-omni-small, led by video (+12.0 and +8.4), while multilingual text and visual document retrieval performance are maintained. Merging the task adapters retains the exact model architecture of v5-omni, and the embeddings support Matryoshka truncation and low-bit quantization.",
+      "url": "https://huggingface.co/papers/2612.31221",
+      "pdf": "https://arxiv.org/pdf/2612.31221",
+      "source": "Hugging Face Daily Papers",
+      "group": "papers",
+      "published": "2026-12-17T19:00:00.000Z",
+      "tags": [
+        "RAG",
+        "多模态",
+        "模型训练"
+      ],
+      "origin": "official"
+    },
+    {
+      "id": "7111082ecb78ea71bb90",
+      "title": "Spinning Straw into Gold: Small Amounts of Synthetic Derivations Improve Reasoning in Instruction-Tuned Models",
+      "summary": "Synthetic instruction-tuning data is usually written by another language model. We study the opposite extreme, multi-hop deduction problems and solutions written by a short program, which are correct by construction and contain no world knowledge. Replacing 5-40% of an instruction-tuning mixture with such documents raises the accuracy of Qwen2.5-7B on ProofWriter at depth 3 by up to 15 points, above Qwen2.5-14B and 32B trained on the same corpus, and by up to 6.4 points on FOLIO, 6.7 on the multi-step subtasks of BIG-Bench Hard and 4.4 on GPQA-Diamond, while general benchmarks stay mostly unchanged. With 1% of the mixture, 93-98% of the model's derivations for held-out 25-step problems are correct, against 0.3% for the baseline. The same number of additional model-written reasoning examples gains at most a fifth as much. Procedural traces without logic recover much of the ProofWriter and FOLIO gain, whereas the gain on held-out generator problems and most of the gain on web of lies need the deduction data. With English derivations the ProofWriter gain holds on six models from three families, and the direct-answer gains persist through reinforcement learning on math. Since such data needs neither a teacher model nor human annotation, program-written procedures could play a larger role in future instruction-tuning corpora.",
+      "url": "https://huggingface.co/papers/2612.04365",
+      "pdf": "https://arxiv.org/pdf/2612.04365",
+      "source": "Hugging Face Daily Papers",
+      "group": "papers",
+      "published": "2026-12-17T19:00:00.000Z",
+      "tags": [
+        "LLM",
+        "模型训练"
+      ],
+      "origin": "official"
+    },
+    {
+      "id": "414609dcde04fc2af446",
+      "title": "Accounting for Seed Noise in Language Model Pretraining: From Checkpoint Spread to Proxy Recipe Rankings",
+      "summary": "Small-scale language model pretraining routinely guides billion-parameter recipe and architecture choices, yet cost-saving shortcuts often obscure random seed noise. Separating genuine gains from seed noise hinges on three sequential questions: whether cross-seed variance can be estimated from one run, which random sources multi-seed runs must vary, and when few-seed proxy rankings support scaling up. Combining formal bounds with four public multi-seed suites and a controlled crossed grid, we link these stages into one evaluation framework. (1) Within-run checkpoint spread cannot certify high cross-task correlation at few-seed budgets, and its error-bar bias flips sign between discrete accuracy and log-perplexity even after linear detrending, requiring direct multi-seed runs. (2) Two-way variance decomposition and our crossed grid show that single-source runs leave all-source floors unidentified at any seed count while cross-recipe heteroscedasticity rules out variance pooling, requiring bundled or crossed seeds with recipe-specific variances. (3) Using those variances, dependence-aware Welch testing separates pairwise transfer, certified winners, and top-1 picks, while target-free SNR_{sep} tracks observed pairwise transfer at Spearman +0.839 on single-run 8.7B Datablations targets and +0.813 on DataDecide. Together, these bounds, designs, and diagnostics turn heuristic proxy shortcuts into principled pretraining experiments.",
+      "url": "https://huggingface.co/papers/2612.30317",
+      "pdf": "https://arxiv.org/pdf/2612.30317",
+      "source": "Hugging Face Daily Papers",
+      "group": "papers",
+      "published": "2026-12-17T19:00:00.000Z",
+      "tags": [
+        "LLM",
+        "模型训练"
+      ],
+      "origin": "official"
+    },
+    {
+      "id": "f536a28a0fc7be3c0a88",
+      "title": "Weight Averaging Silently Drops Exclusive Knowledge: Retention and Allocation in Language Model Merging",
+      "summary": "Does weight averaging of fine-tuned language models genuinely combine each parent's specialized knowledge, or does it preserve shared capabilities while quietly erasing branch-exclusive facts? We investigate this retention asymmetry, where flat loss barriers and strong overall scores mask selective forgetting: a merged Llama-3-8B checkpoint beats both parents on aggregate candidate-strip accuracy while losing 33-49% of parent-exclusive items. We introduce MergeWorld, a controlled environment with exact fact-level provenance, paired with controlled OLMo-2-1B interventions and five 1.5B-8B fine-tuned merges. Across controlled and real merges, we uncover pervasive Silent Exclusive-Fact Loss: equal-weight averaging retains only 29-47% of branch-exclusive facts in MergeWorld, a selective drop that aggregate storing-parent loss cannot quantify or localize, whereas thresholded per-fact ΔNLL screens individual lost facts. Fixed-setting TIES fails to rescue concentrated facts post hoc, yet pre-merge training obeys an Allocation Law: splitting a fixed per-fact exposure budget equally across branches lifts MergeWorld retention from 23-29% to 69-98% and OLMo-2-1B retention by +28 to +32 percentage points. Mechanistic tests show that weight dilution and drift interference erode singly-stored facts, while concave single-branch dose response converts split exposures into dilution-resistant dual-branch storage. Overall, weight averaging acts as a consensus filter that favors shared capabilities over unique facts, requiring pre-merge exposure allocation when training is controllable and scale-invariant, fact-level auditing on fixed checkpoints.",
+      "url": "https://huggingface.co/papers/2612.30467",
+      "pdf": "https://arxiv.org/pdf/2612.30467",
+      "source": "Hugging Face Daily Papers",
+      "group": "papers",
+      "published": "2026-12-17T19:00:00.000Z",
+      "tags": [
+        "LLM"
+      ],
+      "origin": "official"
+    },
+    {
+      "id": "8d3fbfc15c060dfb68a1",
+      "title": "Learning Spatial-Pyramid Visual Representations for Autoregressive Image Generation",
+      "summary": "Autoregressive image generation relies on two coupled components: visual token representation and token distribution modeling. Many existing tokenizers preserve spatial correspondence through single-scale grids or aggregate global information with flat sequences, leaving the organization of tokens across spatial granularities largely unexplored. Although end-to-end training aligns representation learning with generation objectives, it does not by itself determine how hierarchical visual information should be organized for conditional prediction. We introduce a spatial-pyramid 1D visual representation that organizes global tokens and regional tokens at multiple spatial granularities within a single 1D sequence. The corresponding context model generates global tokens causally and predicts each regional level in parallel, conditioned on all coarser groups, yielding a global-to-local factorization. This factorization retains all latent tokens while reducing sequential decoding depth compared with token-wise prediction. We jointly optimize the tokenizer and context model so that the learned representation adapts to the proposed factorization. With distribution-alignment post-training and classifier-free guidance, our large model achieves a gFID of 1.21 on ImageNet at 256times256 resolution using 19 sequential decoding steps.",
+      "url": "https://huggingface.co/papers/2612.30465",
+      "pdf": "https://arxiv.org/pdf/2612.30465",
+      "source": "Hugging Face Daily Papers",
+      "group": "papers",
+      "published": "2026-12-17T19:00:00.000Z",
+      "tags": [
+        "多模态",
+        "模型训练"
+      ],
+      "origin": "official"
+    },
+    {
+      "id": "6bb6a4951136a0a454af",
+      "title": "WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention",
+      "summary": "Feed-forward reconstruction models such as VGGT perform well on small- and medium-scale scenes but degrade in both accuracy and efficiency on large-scale scenes, largely due to the use of global attention, whose cost grows quadratically with the number of views. We present WorldMirror 3, a feed-forward model that remains accurate, generalizable, and efficient from small to large scenes with thousands of views. Our key insight is to allocate attention according to how geometry emerges across network layers. We use lightweight register attention in early layers where exchanging coarse context suffices, retain global attention in intermediate layers to establish cross-view correspondences, and introduce geometry-aware sparse attention in deeper layers: guided by intermediate camera and depth predictions, patch tokens are lifted into a shared 3D space and attend to local 3D neighbors across views, making patch-to-patch attention linear in the number of views. This design substantially cuts memory and compute without losing accuracy, enabling training with higher-resolution images and more views per scene under the same budget. We further leverage unlabeled internet videos via asymmetric-context self-distillation for stronger generalization. WorldMirror 3 achieves state-of-the-art results across static and dynamic scenes, varied resolutions, and zero-shot 360^circ panoramas. On SpatialBench, it reduces large-scale trajectory error by 41.6% and medium-scale depth AbsRel by 50.4% while improving pose AUC@30^circ by 17.9% over VGGT, and runs 4.5times faster at 600 frames while scaling to 2,000+ frames on one GPU where VGGT runs out of memory.",
+      "url": "https://huggingface.co/papers/2612.30758",
+      "pdf": "https://arxiv.org/pdf/2612.30758",
+      "source": "Hugging Face Daily Papers",
+      "group": "papers",
+      "published": "2026-12-17T19:00:00.000Z",
+      "tags": [
+        "模型训练"
+      ],
+      "origin": "official"
+    },
+    {
+      "id": "dc20eef2e43ade4001da",
+      "title": "Drift-WAM: Tailoring Video and Action Objectives for One-Step World-Action Models",
+      "summary": "We introduce Drift-WAM, a method for training one-step world-action models (WAMs) without a pretrained multi-step teacher. Recent efficient WAMs compute video features in a single pass, but iterative action sampling still dominates latency, and sampling actions in one step lowers the success rate on RoboTwin 2.0 from 93.1% to 68.9%. We address this drop by tailoring each branch's objective to its role in one-step control. For the video branch, we find that action prediction depends on how much of the future its single-pass features capture rather than on the quality of the generated video, and propose Future Video Alignment (FVA), which aligns these features with those computed from the ground-truth future. For the action branch, a drifting loss applied separately to each action component samples from a multimodal action distribution in one step. Drift-WAM outperforms prior one-step WAMs on RoboTwin 2.0, LIBERO, and LIBERO-Plus and achieves the highest average success rate across four real-robot tasks, reaching 92.6% on RoboTwin 2.0 at 45.5 ms per action chunk, 3.9x faster than its ten-step base model.",
+      "url": "https://huggingface.co/papers/2612.29867",
+      "pdf": "https://arxiv.org/pdf/2612.29867",
+      "source": "Hugging Face Daily Papers",
+      "group": "papers",
+      "published": "2026-12-17T19:00:00.000Z",
+      "tags": [
+        "多模态",
+        "模型训练"
       ],
       "origin": "official"
     },
@@ -11817,12 +11817,12 @@
     {
       "source": "OpenAI News",
       "ok": true,
-      "found": 51
+      "found": 50
     },
     {
       "source": "Hugging Face Daily Papers",
       "ok": true,
-      "found": 57
+      "found": 59
     }
   ]
 }
