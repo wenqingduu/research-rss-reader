@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T15:54:59.175554Z",
+  "updated_at": "2026-12-22T21:30:00.123303Z",
   "articles": [
     {
       "id": "3df0162a4f68cdb9525d",
@@ -1849,23 +1849,6 @@
       "origin": "official"
     },
     {
-      "id": "50937f1a9120bf693eb2",
-      "title": "NusaStack: An Open Zero-PyTorch Sovereign Indonesian AI Suite and NusaBench 1.0 Zero-Leakage Benchmarks",
-      "summary": "arXiv:2612.31735v1 Announce Type: cross Abstract: Production Indonesian AI deployments across enterprises, education, law, primary care, GovTech engineering, agriculture, and public services fail systematically under off-the-shelf English-centric model stacks due to short context limits, unredacted national identifiers violating Indonesia's Personal Data Protection Law (UU PDP No. 27/2022), dialect and code-switching collapse, domain hallucination, and edge quantization instability. We present NusaStack v2.4 and NusaBench 1.0, an open-weight, zero-PyTorch 15-model sovereign Indonesian AI suite spanning 12-genre multimodal document OCR (NusaDoc v3.0: 3.01%->95.14% exact record, 99.52% field accuracy across n=432 with standalone Q4_K_M + mmproj GGUF), speech ASR/TTS (NusaVoice, NusaSpeak), UU-PDP privacy guardrails (TamengNusa: 0.9756 ONNX / 0.9967 judge F1), eight Nusantara regional varieties (NusaDialek-4B: 11.25%->70.00% register accuracy, 96.74% strict code-switch JSON), 8K Matryoshka retrieval (NusaRAG: 0.994570 cosine parity at 162.85 MB, 26.4 ms/query), six vertical 8B specialists (NusaEdu-8B 69.72%, NusaHukum-8B 68.61%, NusaMed-8B 75.83% with 100% IGD triage recall, NusaFin-8B 63.06% with 66.67% live SQLite, NusaCode-8B 48.89% v1 exec, NusaAgri-8B 60.56% v1 exact), tool-calling agents (NusaAgent-4B 99.76%, NusaAgent-8B v2), and token-level span auditing (NusaVerif: 0.9824 long-context F1, 0.0000 drop). Using sensitivity-guided DP knapsack GGUF quantization (LAMQ Tier B, 1.95 GB), 4B edge models match BF16 accuracy (99.76% at 87.65 tok/s) without the 54.98-60.77 MB/tok cold flash I/O bottleneck of 35B MoE models. We release NusaBench 1.0 (pip/CLI zero-leakage and SHA-256 parity auditor), all 18 clean-room benchmarks, 31 models, and 19 interactive Spaces openly.",
-      "url": "https://arxiv.org/abs/2612.31735",
-      "pdf": "https://arxiv.org/pdf/2612.31735",
-      "source": "arXiv cs.IR",
-      "group": "papers",
-      "published": "2026-12-22T05:00:00Z",
-      "tags": [
-        "Agent",
-        "RAG",
-        "多模态",
-        "模型训练"
-      ],
-      "origin": "official"
-    },
-    {
       "id": "8313ab92300b63bea886",
       "title": "Latent-R1: Learning Efficient Hybrid Reasoning with Discrete Latent Codes",
       "summary": "arXiv:2612.31836v1 Announce Type: new Abstract: Chain-of-thought reasoning improves the problem-solving capabilities of large language models (LLMs) at the expense of substantial generation cost. Latent reasoning offers a promising approach to reducing this cost, yet existing methods often require specialized computational mechanisms or restrict the flexibility of reasoning representations. We propose Latent-R1, which enables LLMs to freely alternate between textual and discrete latent reasoning within standard autoregressive generation. Through a two-stage training approach, it learns compact reasoning representations and optimizes their use to balance answer correctness and generation cost. Experiments across three model scales show consistent improvements in reasoning cost-effectiveness over text-only reasoning on multiple benchmarks. Further analysis reveals distinct functional associations within the learned vocabulary and the emergence of efficient hybrid reasoning strategies. Latent-R1 translates these advantages into substantial reductions in inference latency and computational cost without requiring modifications to existing inference frameworks.",
@@ -2881,20 +2864,6 @@
       "origin": "official"
     },
     {
-      "id": "c494f7964d47f8c5ac11",
-      "title": "Turath-Nusantara: A Clean-Room Unicode 16.0 Benchmark and Neuro-Symbolic Toolkit for Kitab Kuning, Pegon, Jawi, and Pesantren Makna Gandul",
-      "summary": "arXiv:2612.34617v1 Announce Type: new Abstract: Southeast Asian Islamic textual heritage, spanning unvocalized Classical Arabic (Kitab Kuning Gundul), Javanese/Sundanese/Madurese Aksara Pegon, Malay Aksara Jawi, and Pesantren interlinear grammatical glosses (Makna Gandul / rumuz), remains severely underserved by modern large language models (LLMs). Existing benchmarks fragment this ecosystem into disconnected silos: indigenous script benchmarks evaluate OCR and transliteration without Classical Arabic diacritization (Auto-Tashkeel) or Makna Gandul parsing, while Arabic diacritizers silently corrupt Pegon and Jawi codepoints (collapsing Pegon ga U+06AE vs. DBP Jawi U+0762, Pegon nya U+06D1 vs. Jawi U+06BD, or stripping the official Unicode 16.0 Pegon pepet U+0897). We introduce Turath-Nusantara v0.2, a clean-room Apache-2.0 benchmark of 240 balanced items across 4 tracks paired with a zero-dependency deterministic symbolic toolkit (turath_nusantara.py, 34/34 unit tests, 240/240 oracle self-test PASS) and a Neuro-Symbolic Guarded Auto-Tashkeel pipeline. Evaluating 4-bit open-weight models across NVIDIA L4 (aisingapore/Qwen-SEA-LION-v5-9B, NF4) and Apple M4 (mlx-community/Qwen3-8B-4bit, MLX) on v0.2 (n=240) exposes severe pure-LLM failure modes: zero-shot overall exact accuracy reaches only 23.75% (SEA-LION) and 9.17% (Qwen3), with 5.00% Unicode 16.0 script normalization and base consonant hallucination on 23.3%-31.7% of Auto-Tashkeel items. Integrating our Neuro-Symbolic Guard raises overall exact accuracy to 82.08% (+58.33 pp) and 77.50% (+68.33 pp), enforces 100.00% consonant integrity, and cuts Auto-Tashkeel DER by 21.4% relative overall (0.2215 to 0.1742) and 32.6% relative on Arabic-Pegon/Jawi code-switched lines (0.4222 to 0.2847).",
-      "url": "https://arxiv.org/abs/2612.34617",
-      "pdf": "https://arxiv.org/pdf/2612.34617",
-      "source": "arXiv cs.CL",
-      "group": "papers",
-      "published": "2026-12-22T05:00:00Z",
-      "tags": [
-        "LLM"
-      ],
-      "origin": "official"
-    },
-    {
       "id": "0d743dae17c3362a9d75",
       "title": "Guideline Induction from Disagreement for Hate Speech Classification",
       "summary": "arXiv:2612.34692v1 Announce Type: new Abstract: Large language models (LLMs) can classify hate speech when prompted with a general definition. However, such definitions provide limited guidance for borderline posts on which annotators may disagree. To address this, we propose guideline induction, a method that derives example-grounded classification criteria from annotated posts and uses them in the prompts of LLM classifiers for hate speech classification. We investigate (a) how the choice of induction posts (disagreement, unanimous, or randomly sampled posts) and (b) how the annotation information provided to the guideline writer, including (i) aggregate labels, (ii) individual annotator votes, (iii) target groups, and (iv) annotator demographics, affect the effectiveness of the resulting guidelines. Our results show that induced guidelines improve over zero-shot prompting with a generic hate speech definition. Disagreement posts provide the strongest 80-shot demonstrations, while guidelines induced from these posts and enriched with target-group information perform best for most classifiers. The guidelines also transfer across datasets and platforms and require fewer prompt tokens than few-shot demonstrations, enabling faster inference. Overall, these findings support annotator disagreement as a valuable source for inducing explicit classification criteria that improve hate speech classification across models and datasets, although not in every annotation context.",
@@ -3153,20 +3122,6 @@
       "origin": "official"
     },
     {
-      "id": "1fb5f3ce157dd4ca6e14",
-      "title": "The Cost of Sounding Different: Accent Bias in Audio Language Models",
-      "summary": "arXiv:2612.35377v1 Announce Type: new Abstract: Audio language models (LMs) are now integrated into high-stakes, decision-oriented settings: hiring pipelines, oral assessments, and language proficiency tests. Prior work in natural language processing has primarily focused on how LMs respond to socially-driven textual variation. With the growing use of LMs that natively process audio, similar robustness and fairness issues arise for speech variation. In our work, we examine how accent variation in English inputs affects audio LMs' assessments of speakers. We evaluate six audio LMs on speech across five accent groups: American, British, Chinese, Indian, and Nigerian English. We find that several LMs assign lower speech delivery scores to Chinese- and Nigerian-accented speakers, regardless of content quality. At the individual level, delivery scores correlate negatively with acoustic distance from American English across three widely-used models (Spearman $\\rho = -0.35$ to $-0.66$, all $p < .05$), suggesting that English speech is scored against an implicit American acoustic norm. Even though models are able to transcribe the speech in our studies, their assessment and perceptions of speakers may result in allocational harm. We release our code and corpus to support future analyses of bias in audio LMs.",
-      "url": "https://arxiv.org/abs/2612.35377",
-      "pdf": "https://arxiv.org/pdf/2612.35377",
-      "source": "arXiv cs.CL",
-      "group": "papers",
-      "published": "2026-12-22T05:00:00Z",
-      "tags": [
-        "LLM"
-      ],
-      "origin": "official"
-    },
-    {
       "id": "51743d86dfd7982e9245",
       "title": "The Law in Force, Not Yet Online: A Staged Evaluation of German Legislative Consolidation",
       "summary": "arXiv:2612.35459v1 Announce Type: new Abstract: Legal analysis requires the statute text in force on the relevant date. In Germany, amendment laws specify changes, while Laws on the Internet (LotI) publishes consolidated texts that may update late. We link 1,862 amendment units from 130 Federal Law Gazette (German: Bundesgesetzblatt) documents to changes across 149 dated LotI snapshot pairs of four statutes (June 2019 to July 2025). Among 1,776 units effective on or after publication, LotI still showed old text after the effective date for at least 32.5% (Income Tax Act 52.5%, Criminal Code 26.5%, Commercial Code 9.0%, Civil Code 6.1%). Because automatic consolidation is not yet error-free, we target selective automation: our staged large language model (LLM) pipeline records the failing stage of 350 unapplied units for manual completion and applies 1,512 (81.2%), matching the later snapshot exactly for 1,050 (56.4%), versus 37.2% for direct editing with the same LLM without planning or verification and 16.0% for rules only. Of 462 mismatches, 183 missed provisions or changed extra ones, 35 changed the right ones in the wrong way, and 244 differed in text. Two legally trained authors accepted the pipeline's text in all 196 sampled exact matches and 29 of 104 sampled mismatches, judging 42 errors substantive (51 by at least one).",
@@ -3280,20 +3235,6 @@
       "published": "2026-12-22T05:00:00Z",
       "tags": [
         "LLM"
-      ],
-      "origin": "official"
-    },
-    {
-      "id": "50a61e67553839098c8a",
-      "title": "What Formal and Natural-Language Representations of Mathematics Share: A Lean-Verified Analysis through the Lens of the Platonic Representation Hypothesis",
-      "summary": "arXiv:2612.31683v1 Announce Type: new Abstract: If two theorems have similar representations in Lean, do their English descriptions also have similar representations? This study examines how far this agreement depends on the names of mathematical constants and on the logical structure of the statements. The analysis uses 8,000 mathlib theorems and five frozen encoders applied to both Lean and English, giving 25 encoder pairs. Linear centered kernel alignment (CKA) measures how closely the two sets of representations agree on which theorems are similar. In the main sample of 4,000 theorems, mean CKA was 0.406 for single observations and 0.636 after a reliability correction based on multiple versions of each theorem (CKA*). Hypotheses, criteria and decision rules were fixed before the main analysis. On 1,713 theorems, three interventions could be compared while the English descriptions were held fixed. Replacing non-logical constants with aliases that Lean verified as definitionally equal to the originals reduced CKA* by 0.367 on average; changing a quantifier reduced it by 0.005 and removing a hypothesis by 0.009. Across encoder pairs, the mean relative decrease under alias substitution was 54.2% (95% bootstrap interval 52.3-56.0%). The two structural changes also had little effect on the similarities among Lean representations alone, and encoders trained on Lean or code data did not change this pattern. For these encoders, high linear alignment between Lean and English does not by itself establish sensitivity to changes in logical structure.",
-      "url": "https://arxiv.org/abs/2612.31683",
-      "pdf": "https://arxiv.org/pdf/2612.31683",
-      "source": "arXiv cs.LG",
-      "group": "papers",
-      "published": "2026-12-22T05:00:00Z",
-      "tags": [
-        "模型训练"
       ],
       "origin": "official"
     },
@@ -5517,18 +5458,6 @@
       "origin": "official"
     },
     {
-      "id": "51292c25ec6bd8bfa913",
-      "title": "HistoDelta: Forecasting Serial Histology by Learning Only What Changes",
-      "summary": "arXiv:2612.31846v1 Announce Type: new Abstract: Pathologists cut serial sections for extra stains and deeper levels, yet each costly section stays unknown until it is cut and stained. A world model that forecasts, from the current section, how the next one changes could preview it before cutting. However, registered serial sections are scarce, which limits the training of such a model. Directly training an image generator on these few pairs raises two problems: (a) Adjacent sections share most of their structure, so a forecast that predicts no change still scores high on image similarity. (b) Designed for realism, the generators we test predict changes that are too large and off the true direction. Their unscaled single samples thus lie farther from the true section in feature space than the current section does. To address these problems, we propose HistoDelta, a world model that forecasts the change between sections in frozen pathology features. To make up for the scarce pairs, HistoDelta is first pretrained on 3D prostate volumes and then fine-tuned on the target dataset. For (a), we score each forecast by how much of the error of reusing the current section it removes. For (b), HistoDelta keeps the tokens of the current section and adds a learned change to each, initialized at zero. Trained on only 1% of the skin training patients (four patients per draw), HistoDelta has the lowest average error among the forecasters we trained on the same data. On held-out prostate biopsy volumes, it also beats reusing the current section at deeper intervals of 100-300 micrometers. Our code will be made publicly available.",
-      "url": "https://arxiv.org/abs/2612.31846",
-      "pdf": "https://arxiv.org/pdf/2612.31846",
-      "source": "arXiv cs.CV",
-      "group": "papers",
-      "published": "2026-12-22T05:00:00Z",
-      "tags": [],
-      "origin": "official"
-    },
-    {
       "id": "0e13ea595c123c8c9fb9",
       "title": "UAV-RVOS: A Benchmark and Representation-Centric Adaptation for Online Aerial Referring Video Object Segmentation",
       "summary": "arXiv:2612.31850v1 Announce Type: new Abstract: Online Referring Video Object Segmentation (Online RVOS) aims to segment language-specified targets as video frames arrive, using only current and past visual observations. However, existing RVOS benchmarks provide limited coverage of real-world low altitude UAV videos, where small targets, visually similar instances, and changing aerial viewpoints challenge language-guided segmentation. To investigate this setting, we introduce UAV-RVOS, a benchmark comprising 671 real-world UAV videos, 1,899 video-text-mask pairs, and 93,178 uniquely annotated sampled frames with human-written referring expressions. The same domain characteristics that make aerial RVOS challenging also complicate the adaptation of pretrained video segmentation models. In particular, substantial differences from conventional videos, coupled with limited domain-specific supervision, call for an effective and parameter-efficient adaptation strategy. To address this challenge, we propose AeroFuse, a representation-centric adaptation framework built upon frozen SAM3. Specifically, AeroFuse adapts the language-conditioned multi-scale visual representations in SAM3's detection pathway through spatial token-level language interaction and expression-level, scale-specific feature modulation, while retaining the pretrained segmentation and online tracking mechanisms. With approximately 1.25M additional parameters in the full video inference model, AeroFuse achieves the best overall performance among the evaluated methods on UAV-RVOS while maintaining competitive results on established RVOS benchmarks.",
@@ -6467,6 +6396,73 @@
       "origin": "official"
     },
     {
+      "id": "f3e74e14993dc4ac99dc",
+      "title": "AutoNN-DIC: A Unified Neural Field for Temporal Tracking and Stereo Matching in Digital Image Correlation",
+      "summary": "arXiv:2612.32831v1 Announce Type: new Abstract: Digital image correlation (DIC) estimates motion from the changing appearance of a speckled surface. In stereo DIC, the same texture must also establish correspondences between cameras, where the admissible motion is restricted by calibration. We present AutoNN-DIC, a pair-specific neural field formulation that treats these tasks as vector and scalar instances of the same optimization problem. Promptable segmentation selects the specimen. Sparse image features initialize a global coordinate network, and a continuous residual field represents local variations in motion or disparity. As the image fit progresses, the feature constraint decays to zero. The residual distribution then determines whether to introduce finer spatial coefficients or to increase the number of observations on the existing grid. On simulated spherical and cylindrical surfaces, depth root-mean-square errors were 1.41 and 1.14 $\\mu$m, respectively, compared with 5.05 and 5.58 $\\mu$m for G-RAFT. When all three correspondence fields were fitted independently, the out-of-plane displacement error was 0.94 $\\mu$m in bending and 0.85 $\\mu$m in axial translation. A separate planar test combining rotation and nonuniform deformation gave a mean endpoint error of 0.00485 pixels. Experiments on four objects illuminated by projected speckles show that a low reprojection residual can coexist with weak local image agreement. Absolute displacement accuracy is assessed in simulation only.",
+      "url": "https://arxiv.org/abs/2612.32831",
+      "pdf": "https://arxiv.org/pdf/2612.32831",
+      "source": "arXiv cs.CV",
+      "group": "papers",
+      "published": "2026-12-22T05:00:00Z",
+      "tags": [],
+      "origin": "official"
+    },
+    {
+      "id": "092c9f8d1d66b05f5316",
+      "title": "A prevention-repair framework for individual chicken tracking using adaptive detection selection and dynamic identity reconnection",
+      "summary": "arXiv:2612.32840v1 Announce Type: new Abstract: Missed and surplus detections can fragment trajectories and interrupt individual chicken monitoring. We developed a prevention-repair framework with two independently switchable modules. Adaptive detection selection (ADS) learns a count target from stable detector outputs and removes surplus candidates through distance-confidence assignments before native associations. Dynamic identity reconnection (DIR) retains persistent identities in an expiring pool and reconnects eligible fragments after association. Neither module requires a prescribed flock size, a fixed numerical identity range, appearance features, or detector retraining. Native association rules remain unchanged. We evaluated the modules separately and jointly using DeepSORT with horizontal-bounding-box (HBB; image-axis-aligned) and oriented-bounding-box (OBB; rotated with body orientation) detections, ByteTrack, and BoT-SORT. Six leave-one-video-out folds contained different groups of 15 unmarked chickens, with 61 annotated frames per 10-min video. ADS and DIR increased mean identity F1 score (IDF1) by 0.0737-0.1456 and 0.0597-0.2616, respectively. Combined use increased IDF1 by 0.1192-0.2815, improved multiple-object tracking accuracy by 0.0162-0.0557 and reduced mean identity switches by 14.50-48.67. IDF1 improved in all 24 paired tracker-video comparisons. One-sided Dunnett multiple comparisons with the best included all four combined-module pipelines in a nine-configuration simultaneous 95% best set. Processing speed effects depended on the tracker. These results support count-guided prevention and persistence-guided repair under the tested fixed-group conditions. Adaptation to population changes and downstream behavioral accuracy remain untested.",
+      "url": "https://arxiv.org/abs/2612.32840",
+      "pdf": "https://arxiv.org/pdf/2612.32840",
+      "source": "arXiv cs.CV",
+      "group": "papers",
+      "published": "2026-12-22T05:00:00Z",
+      "tags": [],
+      "origin": "official"
+    },
+    {
+      "id": "40fd7c8d60911d9895e9",
+      "title": "Appearance and Structure-aligned Image Generation For Domain Adaptive Object Detection",
+      "summary": "arXiv:2612.32887v1 Announce Type: new Abstract: Domain Adaptive Object Detection (DAOD) aims to transfer a detector from a labeled source domain to an unlabeled target domain. While existing approaches predominantly tackle this problem from algorithmic perspectives, the potential of data generation remains largely unexplored. In this paper, we identify two critical requirements for effective data generation in DAOD: (1) closing the appearance gap with the target domain while preserving detection label accuracy, and (2) aligning the scene structure, i.e., object scales and spatial distributions, with the target domain. To address these challenges, we propose Appearance and Structure-Aligned Image Generation(ASA), a flexible data generation pipeline that seamlessly integrates with DAOD methods. Our approach comprises two complementary modules: an appearance alignment module that accurately transfers each foreground instance into target-domain style while preserving the precise location control, and a structure alignment module that learns to adapt source layouts to target-like distributions, resembling target domain features from layout structure perspective. ASA supports two flexible configurations: a fully training-free mode using original source layouts for appearance alignment, and an adapted-layout mode equipped with the lightweight structure alignment module for further structure alignment. Extensive experiments on four DAOD benchmarks upon three baseline DAOD methods demonstrate that integrating ASA achieves consistent improvements and establishes state-of-the-art performance. Our code is available at https://github.com/oceanflowlab/ASA.",
+      "url": "https://arxiv.org/abs/2612.32887",
+      "pdf": "https://arxiv.org/pdf/2612.32887",
+      "source": "arXiv cs.CV",
+      "group": "papers",
+      "published": "2026-12-22T05:00:00Z",
+      "tags": [
+        "多模态",
+        "模型训练"
+      ],
+      "origin": "official"
+    },
+    {
+      "id": "9f0fc9f79f44589fb3b7",
+      "title": "ViT4CD: A Simple Baseline for Change Detection with Frozen Vision Transformers",
+      "summary": "arXiv:2612.32889v1 Announce Type: new Abstract: Bi-temporal change detection (CD) localizes changes between two images of the same scene acquired at different times. Applications include urban growth monitoring and robotic navigation. Many supervised CD methods jointly train image encoders and specialized modules for cross-temporal interaction. We find that a strong pretrained vision transformer (ViT) can simplify both task-specific feature learning and cross-temporal modeling while maintaining high accuracy. Building on this finding, we propose ViT4CD, a simple yet effective CD baseline. For task-specific feature learning, ViT4CD freezes a shared plain ViT and adapts its features through image-conditioned modulation learned from change annotations. Features from different depths form a multiscale pyramid for each image. A lightweight condition encoder extracts image-specific cues. At each scale, a residual head refines these cues to generate gains and biases that rescale and shift the ViT features. For cross-temporal modeling, ViT4CD concatenates the two modulated feature maps with their absolute difference and applies just two convolutional layers. A compact feature pyramid decoder combines multiscale responses to predict a binary change mask. With only 3.47 million trainable parameters, ViT4CD-B achieves F1 scores of 92.33\\%, 84.64\\%, 95.28\\%, 83.82\\%, and 79.50\\% on LEVIR-CD, SYSU-CD, WHU-CD, VL-CMU-CD, and PSCD, respectively. The code is available at https://github.com/TingfengXian/ViT4CD.",
+      "url": "https://arxiv.org/abs/2612.32889",
+      "pdf": "https://arxiv.org/pdf/2612.32889",
+      "source": "arXiv cs.CV",
+      "group": "papers",
+      "published": "2026-12-22T05:00:00Z",
+      "tags": [
+        "LLM"
+      ],
+      "origin": "official"
+    },
+    {
+      "id": "e2725439c1425385f051",
+      "title": "Mind the Space: Benchmarking Spatial State Evolution in Video World Models",
+      "summary": "arXiv:2612.32905v1 Announce Type: new Abstract: A generated video can depict the requested action while failing to realize its spatial consequences. We introduce MTS-Bench (Mind the Space Benchmark), which evaluates this distinction through interventions whose task-supported spatial consequences are not fully narrated in the prompt. Its 337 curated cases pair image-to-video (I2V) and text-to-video (T2V) formulations across scene, view, and coupled motion. Case-specific rubrics assess initial-state fidelity, instruction execution, consequence prediction, temporal consistency, and endpoint completion. We evaluate nine I2V and eight T2V generators on a fixed 150-case subset, using a VLM scorer audited against blinded human ratings and selectively calibrated by dimension. The highest-scoring generator obtains 80.2 on instruction following and 56.2 on consequence prediction in I2V; the corresponding T2V scores are 77.2 and 62.4 (out of 100). Matched qualitative examples expose action without the required spatial change, while dimension profiles distinguish generators with similar aggregate scores. Evaluator analysis further shows that strong agreement with aggregate rankings can coexist with weak discrimination between videos. MTS-Bench makes intervention-induced spatial evolution an explicit, diagnosable evaluation target for video world models. We release all the code and results at https://mts-bench.github.io/.",
+      "url": "https://arxiv.org/abs/2612.32905",
+      "pdf": "https://arxiv.org/pdf/2612.32905",
+      "source": "arXiv cs.CV",
+      "group": "papers",
+      "published": "2026-12-22T05:00:00Z",
+      "tags": [
+        "视频生成"
+      ],
+      "origin": "official"
+    },
+    {
       "id": "8d12fe1fc95325c9ac77",
       "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
       "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
@@ -6489,6 +6485,18 @@
       "published": "2026-12-21T00:00:00Z",
       "tags": [],
       "origin": "official"
+    },
+    {
+      "id": "5685e97eef09b169923c",
+      "title": "Claude Opus 5.6 and Claude Sonnet 5.6",
+      "summary": "More thorough, more perceptive models for the work teams do most. Claude Opus 5.6 brings new depth to complex coding and 3D design, and Claude Sonnet 5.6 can bring higher quality to everyday reports, reviews, and bug fixes.",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "pdf": "",
+      "source": "Claude Blog",
+      "group": "news",
+      "published": "2026-12-21T00:00:00Z",
+      "tags": [],
+      "origin": "third-party"
     },
     {
       "id": "64e711f047d971ae997d",
@@ -11876,7 +11884,7 @@
     {
       "source": "OpenAI News",
       "ok": true,
-      "found": 52
+      "found": 51
     },
     {
       "source": "Hugging Face Daily Papers",
