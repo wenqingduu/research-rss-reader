@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T17:57:05.484917Z",
+  "updated_at": "2026-12-22T06:45:06.063211Z",
   "articles": [
     {
       "id": "f64d6773f539a5e11c26",
@@ -155,21 +155,6 @@
       "url": "https://arxiv.org/abs/2612.29776",
       "pdf": "https://arxiv.org/pdf/2612.29776",
       "source": "arXiv cs.CL",
-      "group": "papers",
-      "published": "2026-12-21T05:00:00Z",
-      "tags": [
-        "Agent",
-        "LLM"
-      ],
-      "origin": "official"
-    },
-    {
-      "id": "a2941c8b49e033d6f1cf",
-      "title": "Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets",
-      "summary": "arXiv:2612.29781v1 Announce Type: new Abstract: Current autonomous research systems follow two designs: single-model extended thinking that runs one continuous reasoning trace for hours per problem, or context-engineered multi-agent loops that pass growing narrative summaries across turns. We audit 809 long-context sessions (74,175 planner steps, 123,786 tool calls) and 44 cross-platform transcripts (82.14 MB). Exact file-edit recall stays flat through 510k active prompt tokens (98.11% above 500k versus 98.34% at 100k to 200k, $r = +0.0081$). Long sessions stall from Frame Lock. Past 200k transcript characters, one untested reduction stop cuts subsequent tool calls by 32.4%, and auto-compaction copies dead coordinate choices and unproved impossibility claims into every restart. We present Amnesic Orchestration, an operating method implemented in LABRAT and ChatSnap that discards assistant prose at episode and model boundaries. Short waves (97,067 median output tokens across 1,916 math episodes) coordinate across Gemini 4 Carbon, GPT-6.2/6.3 Astra, Claude Fable 5.2 / Opus 5.5, Nous Research Hermes 4 / Hermes Agent, and Qwen4 using 1.8k-token zero-LLM Carry seeds (Context Shedding), 50/50 full/amnesia splits, disjoint structural lenses, multi-ring code falsifiers, and zero-import [] Lean 4.37.0 kernel checks. Across 85 rounds, this method proved 2,032 zero-import Lean 4 theorems (<58s bare-kernel replay), including a 12-multiplication division-free monic cubic resultant over any commutative ring (cutting elliptic-curve ZK witness tables $3.73\\times$ from 817 to 219 columns), $< 2^{0.3400n}$ all-density modular subset-sum, and $3.18\\times 10^6\\times$ elliptic doubling-orbit compression.",
-      "url": "https://arxiv.org/abs/2612.29781",
-      "pdf": "https://arxiv.org/pdf/2612.29781",
-      "source": "arXiv cs.AI",
       "group": "papers",
       "published": "2026-12-21T05:00:00Z",
       "tags": [
@@ -5294,6 +5279,62 @@
       "origin": "official"
     },
     {
+      "id": "8d12fe1fc95325c9ac77",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "pdf": "",
+      "source": "OpenAI News",
+      "group": "news",
+      "published": "2026-12-21T00:00:00Z",
+      "tags": [],
+      "origin": "official"
+    },
+    {
+      "id": "7bcfd617ed679f324479",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "pdf": "",
+      "source": "OpenAI News",
+      "group": "news",
+      "published": "2026-12-21T00:00:00Z",
+      "tags": [],
+      "origin": "official"
+    },
+    {
+      "id": "219f132d6883e14cda9b",
+      "title": "Embodied Studio: Benchmarking Robot-Use Agents with Agent-Driven Task Generation",
+      "summary": "Frontier multimodal large language models (MLLMs) are increasingly used as robot-use agents (RUAs), and their rapid progress quickly saturates fixed evaluation suites. Keeping evaluation ahead of these policies requires a steady supply of new tasks, but existing simulation benchmarks are confined to what their asset and component libraries support. We present Embodied Studio, an agent-driven platform that turns task descriptions, written as text, images, and scoring rules, into executable simulated tasks. For each task, the agent implements the required scene, physics, and scoring code, refines it with feedback from independent critics, and can later edit it into harder variants. Using Embodied Studio, we construct RoboCha-40, a benchmark of 40 tasks at three difficulty levels that tests reasoning and precision as well as dynamic manipulation and heterogeneous multi-robot cooperation, two capabilities seldom found in prior benchmarks. We evaluate 10 configurations from five MLLM families on a public leaderboard, where the strongest succeeds in only 55.0% of episodes overall and 30.0% on cooperation tasks. Together, Embodied Studio and RoboCha-40 provide a benchmark that can grow alongside the policies it evaluates.",
+      "url": "https://huggingface.co/papers/2612.33569",
+      "pdf": "https://arxiv.org/pdf/2612.33569",
+      "source": "Hugging Face Daily Papers",
+      "group": "papers",
+      "published": "2026-12-19T19:00:00.000Z",
+      "tags": [
+        "Agent",
+        "LLM",
+        "多模态"
+      ],
+      "origin": "official"
+    },
+    {
+      "id": "a8a31f513c0c5f52b2e4",
+      "title": "Pixel Perceiver: Turning Latent Video Diffusion Transformers into Pixel-Space Generators",
+      "summary": "Video diffusion models generate in the latent space from a separately trained autoencoder. Therefore, their outputs can never be sharper than what autoencoder reconstructs. Although generating raw pixels removes this ceiling, pixel-space models learn semantics slowly and training pixel video from scratch is extremely expensive. We instead turn a pretrained latent video model into a pixel-space model, keeping its semantic and temporal knowledge while dropping the autoencoder. Our Pixel Perceiver replaces the autoencoder and patch embedding of any latent video diffusion transformer, compressing video patches across time into one order-invariant content token for persistent appearance and a few time-anchored motion tokens for temporal changes at each spatial position. It preserves the backbone's native token layout with a token count independent of video length. Fine-tuned from MiniMax-H3, our model achieves a competitive VBench score of 84.78, outperforming the encoder-free PixelUMM while matching the visual quality of its latent counterpart and improving prompt alignment. Project page: https://quandao10.github.io/pixel-perceiver/{quandao10.github.io/pixel-perceiver}",
+      "url": "https://huggingface.co/papers/2612.32684",
+      "pdf": "https://arxiv.org/pdf/2612.32684",
+      "source": "Hugging Face Daily Papers",
+      "group": "papers",
+      "published": "2026-12-19T19:00:00.000Z",
+      "tags": [
+        "LLM",
+        "视频生成",
+        "模型训练"
+      ],
+      "origin": "official"
+    },
+    {
       "id": "64e711f047d971ae997d",
       "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
       "summary": "Machine Intelligence",
@@ -5315,6 +5356,20 @@
       "group": "research",
       "published": "2026-12-18T19:40:00Z",
       "tags": [],
+      "origin": "official"
+    },
+    {
+      "id": "087a9b65105148d36fa8",
+      "title": "MiaodaBench: Benchmarking End-to-End Application Construction",
+      "summary": "Coding agents increasingly build complete applications from natural-language prompts, yet existing benchmarks evaluate function synthesis, repository issue fixing, or single-page web generation under holistic preference, leaving end-to-end delivery of runnable, well-designed applications unmeasured. We present MiaodaBench, distilled under strict desensitization and deduplication from production traffic of Miaoda, a commercial no-code application-generation platform, across five categories: web apps, tools, games, mini programs, and mobile apps. MiaodaBench provides (i) 184 tasks from anonymized user requests, each pairing the raw query with a structured Product Requirements Document (PRD), an operational rubric, and a difficulty tier (D1-D4); (ii) a containerized construction harness reimplementing Code Arena with sealed, restorable artifacts; and (iii) an interactive dual-axis reward agent scoring usability via live browser operation and aesthetics via a versioned nine-dimension (47-item) rubric distilled from production design reviews. MiaodaBench jointly evaluates functional usability and visual aesthetics under reproducible criteria without collapsing them into a single composite score. Across nine frontier models, four metrics crown three different leaders: Qwen3.8-Max on excellent rate (60.9%), Kimi K3 on usable rate (91.3%), and Qwen3.8-Flash on aesthetic mean and pass rate (84.90, 39.7%). Task difficulty rather than category decides rankings: both axes drop sharply at the D3 -> D4 cliff, where cross-model usability spread widens from 8.5 to 45.5 points, while 55.6% of aesthetic discrimination stems from one positive dimension measuring deliberate visual highlights over defect avoidance. We release the task suite, harness, reward agent, and evaluation artifacts.",
+      "url": "https://huggingface.co/papers/2612.32326",
+      "pdf": "https://arxiv.org/pdf/2612.32326",
+      "source": "Hugging Face Daily Papers",
+      "group": "papers",
+      "published": "2026-12-18T19:00:00.000Z",
+      "tags": [
+        "Agent"
+      ],
       "origin": "official"
     },
     {
@@ -6527,35 +6582,6 @@
       "origin": "official"
     },
     {
-      "id": "6bb6a4951136a0a454af",
-      "title": "WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention",
-      "summary": "Feed-forward reconstruction models such as VGGT perform well on small- and medium-scale scenes but degrade in both accuracy and efficiency on large-scale scenes, largely due to the use of global attention, whose cost grows quadratically with the number of views. We present WorldMirror 3, a feed-forward model that remains accurate, generalizable, and efficient from small to large scenes with thousands of views. Our key insight is to allocate attention according to how geometry emerges across network layers. We use lightweight register attention in early layers where exchanging coarse context suffices, retain global attention in intermediate layers to establish cross-view correspondences, and introduce geometry-aware sparse attention in deeper layers: guided by intermediate camera and depth predictions, patch tokens are lifted into a shared 3D space and attend to local 3D neighbors across views, making patch-to-patch attention linear in the number of views. This design substantially cuts memory and compute without losing accuracy, enabling training with higher-resolution images and more views per scene under the same budget. We further leverage unlabeled internet videos via asymmetric-context self-distillation for stronger generalization. WorldMirror 3 achieves state-of-the-art results across static and dynamic scenes, varied resolutions, and zero-shot 360^circ panoramas. On SpatialBench, it reduces large-scale trajectory error by 41.6% and medium-scale depth AbsRel by 50.4% while improving pose AUC@30^circ by 17.9% over VGGT, and runs 4.5times faster at 600 frames while scaling to 2,000+ frames on one GPU where VGGT runs out of memory.",
-      "url": "https://huggingface.co/papers/2612.30758",
-      "pdf": "https://arxiv.org/pdf/2612.30758",
-      "source": "Hugging Face Daily Papers",
-      "group": "papers",
-      "published": "2026-12-17T19:00:00.000Z",
-      "tags": [
-        "模型训练"
-      ],
-      "origin": "official"
-    },
-    {
-      "id": "dc20eef2e43ade4001da",
-      "title": "Drift-WAM: Tailoring Video and Action Objectives for One-Step World-Action Models",
-      "summary": "We introduce Drift-WAM, a method for training one-step world-action models (WAMs) without a pretrained multi-step teacher. Recent efficient WAMs compute video features in a single pass, but iterative action sampling still dominates latency, and sampling actions in one step lowers the success rate on RoboTwin 2.0 from 93.1% to 68.9%. We address this drop by tailoring each branch's objective to its role in one-step control. For the video branch, we find that action prediction depends on how much of the future its single-pass features capture rather than on the quality of the generated video, and propose Future Video Alignment (FVA), which aligns these features with those computed from the ground-truth future. For the action branch, a drifting loss applied separately to each action component samples from a multimodal action distribution in one step. Drift-WAM outperforms prior one-step WAMs on RoboTwin 2.0, LIBERO, and LIBERO-Plus and achieves the highest average success rate across four real-robot tasks, reaching 92.6% on RoboTwin 2.0 at 45.5 ms per action chunk, 3.9x faster than its ten-step base model.",
-      "url": "https://huggingface.co/papers/2612.29867",
-      "pdf": "https://arxiv.org/pdf/2612.29867",
-      "source": "Hugging Face Daily Papers",
-      "group": "papers",
-      "published": "2026-12-17T19:00:00.000Z",
-      "tags": [
-        "多模态",
-        "模型训练"
-      ],
-      "origin": "official"
-    },
-    {
       "id": "c8d2eaccbab4873387da",
       "title": "How to evaluate new models: four best practices from six teams",
       "summary": "Optiver, Rogo, Deloitte, Walleye Capital, Factory, and Box on building evals from real work and finding the right balance between quality and cost.",
@@ -6767,6 +6793,18 @@
       "tags": [],
       "origin": "official",
       "title_zh": "澳大利亚用户的额外隐私信息"
+    },
+    {
+      "id": "cb335a570ca5c6d21bff",
+      "title": "Firmware Vulnerability Research With Codex",
+      "summary": "Learn how security teams use Codex to inspect firmware binaries, trace reachable attack paths, and validate findings on devices they’re authorized to test.",
+      "url": "https://openai.com/business/learn/firmware-vulnerability-research-with-codex",
+      "pdf": "",
+      "source": "OpenAI News",
+      "group": "news",
+      "published": "2026-12-10T00:00:00Z",
+      "tags": [],
+      "origin": "official"
     },
     {
       "id": "1d9e9ff7a36c0f55144c",
@@ -11762,27 +11800,27 @@
     {
       "source": "arXiv cs.AI",
       "ok": true,
-      "found": 121
+      "found": 0
     },
     {
       "source": "arXiv cs.CL",
       "ok": true,
-      "found": 117
+      "found": 0
     },
     {
       "source": "arXiv cs.IR",
       "ok": true,
-      "found": 14
+      "found": 0
     },
     {
       "source": "arXiv cs.LG",
       "ok": true,
-      "found": 114
+      "found": 0
     },
     {
       "source": "arXiv cs.CV",
       "ok": true,
-      "found": 90
+      "found": 0
     },
     {
       "source": "Google Research",
@@ -11802,7 +11840,7 @@
     {
       "source": "Anthropic Research",
       "ok": true,
-      "found": 69
+      "found": 68
     },
     {
       "source": "Anthropic Engineering",
@@ -11812,17 +11850,17 @@
     {
       "source": "Claude Blog",
       "ok": true,
-      "found": 89
+      "found": 88
     },
     {
       "source": "OpenAI News",
       "ok": true,
-      "found": 50
+      "found": 52
     },
     {
       "source": "Hugging Face Daily Papers",
       "ok": true,
-      "found": 59
+      "found": 60
     }
   ]
 }
