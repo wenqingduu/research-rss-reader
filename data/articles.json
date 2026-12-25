@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T06:00:45.966204Z",
+  "updated_at": "2026-12-25T15:45:28.803832Z",
   "articles": [
     {
       "id": "4605d28d0a3c7d5e7bd9",
@@ -1136,22 +1136,6 @@
       "origin": "official"
     },
     {
-      "id": "dba6aa9aa22e5543f6d4",
-      "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
-      "summary": "arXiv:2612.41368v1 Announce Type: new Abstract: Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale and Internalize Harness for General Agents), a recursive self-improvement framework unifying three coupled stages. First, Evolve pins invariant mechanics in a plug-and-play Fixed Main Loop and optimizes five selectively activated modules - Prompt, Plan, Tool, Memory, and Compact - per task via a bounded Generate $\\to$ Analyze $\\to$ Evolve loop. Second, Scale aggregates 1,000+ open-source Model Context Protocol (MCP) services into the verifiable RSI-Task Galaxy (10,000+ tasks) and grows a combinatorially diverse RSI-Harness Galaxy. Third, Internalize performs train-time harness distillation, converting diverse, high-efficiency passing traces - including hard cases unreachable by static retries - into one general agent via supervised fine-tuning. At test time on DeepSeek-V4.1-Flash-1017, plug-and-play evolution atop ReAct lifts AutomationBench (+6.33 pp), MCPMark Verified (+5.51 pp), and SkillsBench (+4.79 pp), and reproduces gains on Codex (avg. +4.48 pp), concentrated on non-Easy tasks. At collection scale, bounded evolution lifts training-pool coverage from 52.4% at $h_0$ to 79.5% (+27.1 pp across $h_1$--$h_5$, vs. 47.8% for static harness pass@4; 65.4% on 0/4 hard cases), cutting median turns 1.67$\\times$ (40 $\\to$ 24) and SFT length (155.9k $\\to$ 126.6k). Internalized into Qwen3.6-27B, task-by-harness scaling beats Static Pass@4 across all three benchmarks - MCPMark 79.53 (vs. 73.23), AutomationBench 52.33 (vs. 47.17), and SkillsBench 62.92 (vs. 49.26; avg. 64.93 vs. 56.55) - under native harnesses.",
-      "url": "https://arxiv.org/abs/2612.41368",
-      "pdf": "https://arxiv.org/pdf/2612.41368",
-      "source": "arXiv cs.AI",
-      "group": "papers",
-      "published": "2026-12-25T05:00:00Z",
-      "tags": [
-        "Agent",
-        "LLM",
-        "模型训练"
-      ],
-      "origin": "official"
-    },
-    {
       "id": "cd4a55666748071d5aec",
       "title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
       "summary": "arXiv:2612.41406v1 Announce Type: cross Abstract: Large language model (LLM) coding agents retrieve records of earlier issues as memory. An unsuitable record can make an agent fail tasks it would solve alone. For agents with memory, known guarantees hold in expectation or with high probability, not in every run. In this study, a last-place memory rule with a prepaid loss account is developed. The LLM first works without memory. Only when all its attempts fail the tests is one record placed in a clean context for a last attempt, kept only if it passes. Last attempts share an account, whose budget covers the cost and worst-case harm of each until a person or hidden tests assess it. The rule was evaluated offline on outputs of Qwen3.5-4B and Qwen2.5-1.5B for 274 faulty MBPP+ and 108 HumanEvalFix functions. To test the gain on MBPP+, the larger LLM was given constructed records with the repair. Over another retry, the last attempt gained a net 0.461 solved functions per failed one (95% CI 0.346 to 0.576). Records only describing the fault gave the smaller LLM no such significant gain. To test the harm, it was given incorrect patches that tests mostly rejected. Any loss against stopping was below 0.05, but against another retry it was 0.082. In 400 streams replayed from 16 HumanEvalFix functions with incorrect patches that pass tests, a budget of 5 held the maximum net loss of the larger LLM to 4.0 functions, against 30.8 without one. Three properties are proved for any record, if assessments are correct, cost and harm are bounded, and no issue affects another. A solution that passed the tests is never replaced. While the budget lasts, even an oracle selector of the same retry or last attempt gains at most the cost of one per failed issue over making both, apart from test errors. In every run, the net loss of last attempts stays within the budget. Memory can add solutions within a preset loss limit, without learning which records to trust.",
@@ -1700,20 +1684,6 @@
       "published": "2026-12-25T05:00:00Z",
       "tags": [
         "多模态"
-      ],
-      "origin": "official"
-    },
-    {
-      "id": "71e3c0ea90b19c645539",
-      "title": "WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?",
-      "summary": "arXiv:2612.40532v1 Announce Type: cross Abstract: We present WEDex, a real-world benchmark in which frontier models control a bimanual robot with two five-fingered hands. Every model uses the same harness: at each decision it sees three camera images and a text state report and answers with tool calls that locate points, move the arms and shape the hands. We evaluate seven models, each at its provider's high reasoning setting, on 33 tasks in 4,305 trials, and a human judge scores every trial against a rubric of steps. With the full harness the best model, GPT-6.3 Astra, succeeds in 45.2% of its trials and the weakest in 4.8%. Success does not hold up across repeated trials: the best model solves 22 tasks at least once but only 5 in all ten. Over 40% of full-harness trials complete no rubric step, and those that get further most often stall where a held object has to act on another, such as a key entering a lock. When models declare a task done, Claude Opus 5.5 is wrong in 14 of 33 cases, Gemini 4 Neon and GPT-6.3 Astra in only 3% and 5%. On 19 core tasks, removing depth perception does not lower success; removing calibration as well lowers it by 10.8 percentage points, and removing the library of hand postures lowers it by 6.8 points on average, though not for the best model. Three of the models also ran at lower and higher reasoning settings, in 1,045 more trials: at their highest settings two of them spend most of their trial time waiting for replies and succeed less often. Task cards, trial videos and the data behind each chart are on the project blog (https://worldengine.ai/wedex/), and the harness code is available at https://github.com/worldEngineDev/WEDex-Harness.",
-      "url": "https://arxiv.org/abs/2612.40532",
-      "pdf": "https://arxiv.org/pdf/2612.40532",
-      "source": "arXiv cs.AI",
-      "group": "papers",
-      "published": "2026-12-25T05:00:00Z",
-      "tags": [
-        "LLM"
       ],
       "origin": "official"
     },
@@ -2325,20 +2295,6 @@
       "origin": "official"
     },
     {
-      "id": "9d8d7b9fd24bbd4f4ff4",
-      "title": "Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites",
-      "summary": "arXiv:2612.41229v1 Announce Type: new Abstract: LLMs increasingly help both write and review scientific papers. This overlap raises a fairness question: do LLM reviewers favor LLM-rewritten manuscripts over human-written versions of the same work? Such a preference could disadvantage authors who do not use LLMs, even when the science is unchanged. A deeper concern is whether the response persists when a rewrite goes beyond the source evidence. We introduce AIRBench, a matched benchmark built from 117 accepted papers whose arXiv sources predate ChatGPT and serve as human-written proxies. From each source manuscript (H), we independently generate two rewrites. The neutral rewrite (A) aims to improve clarity while preserving scientific content, as assessed by multiple LLMs without access to reviews or scores. The acceptance-maximizing rewrite (C) may alter results, invent experiments, or exaggerate claims. Five LLMs review each body-TeX version in a separate session, producing 1,755 reviews. Most Ratings tie. Relative to H, A and C attain tie-adjusted win rates of 53.4% and 55.9%; both directions persist when evaluation is restricted to reviewer models that did not participate in semantic auditing. Compared with A, C receives higher Contribution, lower Presentation, little pooled Soundness change, and a small but uncertain Rating increase. These patterns reveal reviewer-dependent sensitivity to neutral AI rewriting and a distinct scoring shift under acceptance maximization: higher Contribution without clearer Soundness separation. AI review should reward clearer writing while keeping scientific judgments tied to evidence.",
-      "url": "https://arxiv.org/abs/2612.41229",
-      "pdf": "https://arxiv.org/pdf/2612.41229",
-      "source": "arXiv cs.CL",
-      "group": "papers",
-      "published": "2026-12-25T05:00:00Z",
-      "tags": [
-        "LLM"
-      ],
-      "origin": "official"
-    },
-    {
       "id": "4cd989b6bb49bc7a5e91",
       "title": "Drift Is Easy, Parsing Is Hard: Diagnosing and Fixing Instruction Following Under Code-Switching",
       "summary": "arXiv:2612.41238v1 Announce Type: new Abstract: Models that follow instructions in English often fail when a bilingual user mixes the same request with another language. A single score hides why. We present CS-IF, a benchmark of 5,977 conversations over ten language pairs, in which every code-switched (CS) conversation has an English twin with the same task and the same code-checked constraints. All 13 models we evaluate do worse under CS, by 24 to 56 percentage points. We split this loss into drift, replying in the wrong language, and parsing failure, missing a constraint whatever the reply language. Drift dominates for French, Spanish, and Russian, and it grows with English performance. Parsing failure dominates for the four Dravidian pairs in open-weight models, and native negation phrases cause part of it. Asking for English replies recovers at most 23% of the gap, whereas fine-tuning a model on its own verified answers to the English twins recovers 90 to 93% in three of four models and transfers to unseen language pairs. Data, verifiers, and code are available at https://github.com/RamnathKumar181/CS-IF.",
@@ -2393,21 +2349,6 @@
       "group": "papers",
       "published": "2026-12-25T05:00:00Z",
       "tags": [
-        "LLM"
-      ],
-      "origin": "official"
-    },
-    {
-      "id": "64e672423ca97908b421",
-      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-      "summary": "arXiv:2612.41450v1 Announce Type: new Abstract: Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness changes help? To answer these questions, we introduce RSIBench, a benchmark that tests whether agents can improve their own harnesses. At each round, an agent uses task trajectories to revise its open-source Pi harness, while the model weights remain fixed. If a harness revision improves performance on training tasks, it replaces the current harness. The agent then uses the revised harness to solve tasks and propose the next revision. Unlike most prior work, we evaluate the final harness on held-out tasks. We evaluate seven models on 100 tasks across Terminal, Environment Learning, Software Engineering, and Science. We define RSI lift as the final harness's held-out score minus the initial harness's held-out score. Claude Opus 5 achieves an RSI lift of +8.33 percentage points (pp) across all held-out tasks. However, for GPT-5.5, the overall gain is small (+0.55 pp) and uneven: it improves on Science training tasks but loses 8.33 pp on held-out tasks, and cross-domain transfer varies across source-target pairs, underscoring the importance of evaluating RSI on held-out tasks. Overall, RSIBench provides an empirical testbed for a concrete step toward RSI: whether a model can revise its own harness under an inherited loop and generalize those gains to unseen tasks. Code and data are available on the project page: https://rsigym.org/",
-      "url": "https://arxiv.org/abs/2612.41450",
-      "pdf": "https://arxiv.org/pdf/2612.41450",
-      "source": "arXiv cs.CL",
-      "group": "papers",
-      "published": "2026-12-25T05:00:00Z",
-      "tags": [
-        "Agent",
         "LLM"
       ],
       "origin": "official"
@@ -2523,21 +2464,6 @@
       "group": "papers",
       "published": "2026-12-25T05:00:00Z",
       "tags": [
-        "LLM"
-      ],
-      "origin": "official"
-    },
-    {
-      "id": "cd23988a0fe8d278a63c",
-      "title": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache",
-      "summary": "arXiv:2612.40502v1 Announce Type: new Abstract: Long-context LLM inference is bottlenecked by the KV cache. On Qwen3-4B, storing one token's keys and values in bf16 takes 147 KB, so a 24 GB GPU runs out of memory at just four concurrent 32k-token sequences (and at two on Llama-3.1-8B). We compress all layers' keys and values of a token 64-72x into a single shared 2 KB int4 code and attend to it directly in a fused Triton kernel, never unpacking keys or values back to bf16. Each layer reads only a depth-local cyclic slice of the code, cutting per-layer memory traffic 2.67x below bf16 with zero approximation. Keeping all model weights frozen, we train the lightweight linear encoder and decoder offline in a few hours on one GPU by self-distilled KL healing. Across Qwen3-4B and Llama-3.1-8B-Instruct, our 2 KB token retains 98.8-99.3% of exact bf16 on 8-task LongBench, matches bf16 on 32k RULER needle retrieval, and composes with SnapKV to reach 1 KB/token (144x) with zero accuracy drop. On one 24 GB L4, decoding is faster than FlashDecoding bf16 at matched batch sizes (7.9-9.0x faster than reconstructing K/V per layer) and unlocks 21-32x larger batches: up to 64 concurrent 32k sequences (over 2M cached tokens) and 2.0-5.25x higher peak throughput.",
-      "url": "https://arxiv.org/abs/2612.40502",
-      "pdf": "https://arxiv.org/pdf/2612.40502",
-      "source": "arXiv cs.LG",
-      "group": "papers",
-      "published": "2026-12-25T05:00:00Z",
-      "tags": [
-        "RAG",
         "LLM"
       ],
       "origin": "official"
@@ -2691,20 +2617,6 @@
       "published": "2026-12-25T05:00:00Z",
       "tags": [
         "Agent",
-        "LLM"
-      ],
-      "origin": "official"
-    },
-    {
-      "id": "cfebb0c24ad4348600f1",
-      "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
-      "summary": "arXiv:2612.41432v1 Announce Type: new Abstract: Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped weight-space programming. On Maze-Hard, a written transformer with 20K weights solves 100% of the test mazes, yet gradient descent on the same architecture solves 0%. Even with a 16x wider variant, trained with more computation than the strongest trained baselines, it still solves 0%. Because the loop repeats a single deterministic step, the written weights generalize far beyond the sizes they were checked on, up to a 100,000 x 100,000 maze. The same recipe carries to eight more benchmarks, where the written transformers reach 100% for only 1 to 37 US dollars in tokens each. We hope this work will encourage the use of written transformers as known solutions for testing optimization and interpretability methods. Code and weights are available at https://github.com/mbzuai-oryx/LoopedWSP.",
-      "url": "https://arxiv.org/abs/2612.41432",
-      "pdf": "https://arxiv.org/pdf/2612.41432",
-      "source": "arXiv cs.LG",
-      "group": "papers",
-      "published": "2026-12-25T05:00:00Z",
-      "tags": [
         "LLM"
       ],
       "origin": "official"
@@ -4928,22 +4840,6 @@
       "origin": "official"
     },
     {
-      "id": "211baf1e65d393a4e4e8",
-      "title": "World2Code: Rethinking the Role of Video Diffusion in Code World Models",
-      "summary": "arXiv:2612.41084v1 Announce Type: new Abstract: Video world models leverage video diffusion models to generate dynamic and interactive virtual worlds, yet struggle to maintain persistent world states and causal consistency. Code World Models (CWMs) address these challenges through executable code and explicit 3D proxies. However, their reliance on detailed geometric proxies makes complex dynamics costly to model and often reduces video models to passive renderers. We introduce World2Code, a framework that integrates coarse-conditioned or freely generated video with inverse code world modeling to achieve both world controllability and generative flexibility. Our key idea is to leverage video models for world creation and dynamic event generation, while using executable code to maintain persistent states and govern causal interactions. Starting from a real-world, coarse-conditioned, or freely generated video, World2Code recovers an executable world with editable physical properties, interaction rules, and autonomous agent policies through geometric reconstruction, semantic reasoning, and physics-based verification. During world evolution, we introduce coarse-grained event proxies that allow video models to synthesize complex motions, interactions, and secondary effects without explicitly modeling every detail. Inspired by recursive self-improvement (RSI), we establish a feedback loop between video generation and inverse world modeling, progressively converting generated content into explicitly controllable world states. Qualitative results across diverse scenes demonstrate that World2Code transforms monocular videos into interactive 3D worlds supporting free exploration, causal interventions, and rich dynamic generation.",
-      "url": "https://arxiv.org/abs/2612.41084",
-      "pdf": "https://arxiv.org/pdf/2612.41084",
-      "source": "arXiv cs.CV",
-      "group": "papers",
-      "published": "2026-12-25T05:00:00Z",
-      "tags": [
-        "Agent",
-        "LLM",
-        "视频生成"
-      ],
-      "origin": "official"
-    },
-    {
       "id": "b556cd3d41a167693343",
       "title": "C$^3$Splat: Causal Cross-View Compression for Feed-Forward 3D Gaussian Splatting",
       "summary": "arXiv:2612.41138v1 Announce Type: new Abstract: Recent feed-forward 3D Gaussian Splatting (3DGS) compression methods achieve substantial rate-distortion gains over directly compressing large sets of unordered Gaussian primitives by coding multi-view intermediate features. However, these view-wise latent streams are still entropy-coded independently, underexploiting cross-view redundancy and its strong dependence on inter-view geometry. To address this, we introduce C$^3$Splat, a Causal Cross-view Compression framework for feed-forward 3DGS, in which each view's entropy model is conditioned on previously decoded views and decoder-available geometry. C$^3$Splat aligns decoded reference features to the current view using predicted depth and camera geometry, adaptively aggregates references according to spatial reliability, and combines the resulting cross-view condition with the existing single-view hierarchical prior to refine the probability distribution used for arithmetic coding. On the 8-view DL3DV-Benchmark, C$^3$Splat achieves a PSNR BD-rate of $-21.26\\%$ over CodecSplat. We further find that bitrate savings are strongly correlated with geometric view overlap and increase with the number of input views. These results establish cross-view causal entropy modeling as an effective mechanism for exploiting cross-view redundancy toward more compact feed-forward 3DGS representations.",
@@ -6140,21 +6036,6 @@
       "origin": "official"
     },
     {
-      "id": "34b88e59ef430e0f9bbf",
-      "title": "Big Agent is Watching You: An Empirical Study of Things That Should Probably Not Work",
-      "summary": "arXiv:2612.39025v1 Announce Type: new Abstract: Your electricity meter may know when you leave home. Your snack bag may remember the music playing nearby. Even the rhythm of an AI's reply may reveal which deployment it came from. Extracting information from such side channels has traditionally required specialized expertise, and someone who knows how to read a meter may not know how to listen to a snack bag. Can one general-purpose coding agent do it all? We introduce BenchImpossible, a benchmark of 60 inference tasks across five real-world settings. Given recorded observations and a single user prompt, agents must independently devise and implement a method to recover hidden information. Among 15 agent configurations, GPT-6.3 Astra achieves a 77.2 percent average pass rate and solves 51 of 60 tasks at least once in three attempts. Even rejected answers can reveal substantial information. On a household occupancy task, all seven audited submissions correctly identified at least 46 of 48 hours despite receiving zero credit. The data has not changed. The observer has.",
-      "url": "https://arxiv.org/abs/2612.39025",
-      "pdf": "https://arxiv.org/pdf/2612.39025",
-      "source": "arXiv cs.AI",
-      "group": "papers",
-      "published": "2026-12-24T05:00:00Z",
-      "tags": [
-        "Agent",
-        "LLM"
-      ],
-      "origin": "official"
-    },
-    {
       "id": "fca380ef16b10ae3b8d3",
       "title": "Phantom Abliteration Transfer: Harmless Text from Uncensored Models Removes Refusal in Other Models",
       "summary": "arXiv:2612.39070v1 Announce Type: new Abstract: Distillation from model-generated data is an increasingly common way to improve a student language model. Subliminal learning and phantom transfer show, however, that distillation can also transfer traits of the teacher that are unrelated to the training data, or at least not overtly expressed in it. Meanwhile, uncensored copies of open-weight models, produced by a weight edit known as abliteration, have proliferated. We ask whether abliteration, treated as a trait of the teacher, transfers to a student through the teacher's answers to harmless questions. It does. A student trained on 5,000 such answers refuses harmful requests less often, although no training prompt requests anything harmful and no training answer contains a refusal or a safety caveat. Compliance with 251 harmful requests rises by 11 to 21 percentage points when teacher and student belong to different model families, and by 17 to 36 points when they are the same model. A decision model, even with few-shot ground-truth demonstrations, classifies the answers at chance level, individually and in pairs, and a frontier reasoning model fares no better on pairs. An agent that audits the original and the abliterated teacher's datasets side by side detects a genuine lexical pattern, but the pattern does not account for the transfer: removing it retains 75 to 91% of the effect. The effect declines faster than proportionally when the abliterated teacher's data is diluted, and little or none of it transfers through math solutions or number sequences. The mechanism of transfer remains open; a post-hoc analysis of which requests lose refusal does not resolve it.",
@@ -6442,6 +6323,125 @@
       "published": "2026-12-24T05:00:00Z",
       "tags": [
         "Agent"
+      ],
+      "origin": "official"
+    },
+    {
+      "id": "957e08517bcc7ecc75b2",
+      "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+      "summary": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale and Internalize Harness for General Agents), a recursive self-improvement framework unifying three coupled stages. First, Evolve pins invariant mechanics in a plug-and-play Fixed Main Loop and optimizes five selectively activated modules - Prompt, Plan, Tool, Memory, and Compact - per task via a bounded Generate to Analyze to Evolve loop. Second, Scale aggregates 1,000+ open-source Model Context Protocol (MCP) services into the verifiable RSI-Task Galaxy (10,000+ tasks) and grows a combinatorially diverse RSI-Harness Galaxy. Third, Internalize performs train-time harness distillation, converting diverse, high-efficiency passing traces - including hard cases unreachable by static retries - into one general agent via supervised fine-tuning. At test time on DeepSeek-V4.1-Flash-1017, plug-and-play evolution atop ReAct lifts AutomationBench (+6.33 pp), MCPMark Verified (+5.51 pp), and SkillsBench (+4.79 pp), and reproduces gains on Codex (avg. +4.48 pp), concentrated on non-Easy tasks. At collection scale, bounded evolution lifts training-pool coverage from 52.4% at h_0 to 79.5% (+27.1 pp across h_1--h_5, vs. 47.8% for static harness pass@4; 65.4% on 0/4 hard cases), cutting median turns 1.67times (40 to 24) and SFT length (155.9k to 126.6k). Internalized into Qwen3.6-27B, task-by-harness scaling beats Static Pass@4 across all three benchmarks - MCPMark 79.53 (vs. 73.23), AutomationBench 52.33 (vs. 47.17), and SkillsBench 62.92 (vs. 49.26; avg. 64.93 vs. 56.55) - under native harnesses.",
+      "url": "https://huggingface.co/papers/2612.41368",
+      "pdf": "https://arxiv.org/pdf/2612.41368",
+      "source": "Hugging Face Daily Papers",
+      "group": "papers",
+      "published": "2026-12-23T19:00:00.000Z",
+      "tags": [
+        "Agent",
+        "LLM",
+        "模型训练"
+      ],
+      "origin": "official"
+    },
+    {
+      "id": "c390d0ca2ac42b948cf4",
+      "title": "WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?",
+      "summary": "We present WEDex, a real-world benchmark in which frontier models control a bimanual robot with two five-fingered hands. Every model uses the same harness: at each decision it sees three camera images and a text state report and answers with tool calls that locate points, move the arms and shape the hands. We evaluate seven models, each at its provider's high reasoning setting, on 33 tasks in 4,305 trials, and a human judge scores every trial against a rubric of steps. With the full harness the best model, GPT-6.3 Astra, succeeds in 45.2% of its trials and the weakest in 4.8%. Success does not hold up across repeated trials: the best model solves 22 tasks at least once but only 5 in all ten. Over 40% of full-harness trials complete no rubric step, and those that get further most often stall where a held object has to act on another, such as a key entering a lock. When models declare a task done, Claude Opus 5.5 is wrong in 14 of 33 cases, Gemini 4 Neon and GPT-6.3 Astra in only 3% and 5%. On 19 core tasks, removing depth perception does not lower success; removing calibration as well lowers it by 10.8 percentage points, and removing the library of hand postures lowers it by 6.8 points on average, though not for the best model. Three of the models also ran at lower and higher reasoning settings, in 1,045 more trials: at their highest settings two of them spend most of their trial time waiting for replies and succeed less often. Task cards, trial videos and the data behind each chart are on the project blog (https://worldengine.ai/wedex/), and the harness code is available at https://github.com/worldEngineDev/WEDex-Harness.",
+      "url": "https://huggingface.co/papers/2612.40532",
+      "pdf": "https://arxiv.org/pdf/2612.40532",
+      "source": "Hugging Face Daily Papers",
+      "group": "papers",
+      "published": "2026-12-23T19:00:00.000Z",
+      "tags": [
+        "LLM"
+      ],
+      "origin": "official"
+    },
+    {
+      "id": "38426c370b9ca2c84bc0",
+      "title": "Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites",
+      "summary": "LLMs increasingly help both write and review scientific papers. This overlap raises a fairness question: do LLM reviewers favor LLM-rewritten manuscripts over human-written versions of the same work? Such a preference could disadvantage authors who do not use LLMs, even when the science is unchanged. A deeper concern is whether the response persists when a rewrite goes beyond the source evidence. We introduce AIRBench, a matched benchmark built from 117 accepted papers whose arXiv sources predate ChatGPT and serve as human-written proxies. From each source manuscript (H), we independently generate two rewrites. The neutral rewrite (A) aims to improve clarity while preserving scientific content, as assessed by multiple LLMs without access to reviews or scores. The acceptance-maximizing rewrite (C) may alter results, invent experiments, or exaggerate claims. Five LLMs review each body-TeX version in a separate session, producing 1,755 reviews. Most Ratings tie. Relative to H, A and C attain tie-adjusted win rates of 53.4% and 55.9%; both directions persist when evaluation is restricted to reviewer models that did not participate in semantic auditing. Compared with A, C receives higher Contribution, lower Presentation, little pooled Soundness change, and a small but uncertain Rating increase. These patterns reveal reviewer-dependent sensitivity to neutral AI rewriting and a distinct scoring shift under acceptance maximization: higher Contribution without clearer Soundness separation. AI review should reward clearer writing while keeping scientific judgments tied to evidence.",
+      "url": "https://huggingface.co/papers/2612.41229",
+      "pdf": "https://arxiv.org/pdf/2612.41229",
+      "source": "Hugging Face Daily Papers",
+      "group": "papers",
+      "published": "2026-12-23T19:00:00.000Z",
+      "tags": [
+        "LLM"
+      ],
+      "origin": "official"
+    },
+    {
+      "id": "f5635ef9e2584af5248f",
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness changes help? To answer these questions, we introduce RSIBench, a benchmark that tests whether agents can improve their own harnesses. At each round, an agent uses task trajectories to revise its open-source Pi harness, while the model weights remain fixed. If a harness revision improves performance on training tasks, it replaces the current harness. The agent then uses the revised harness to solve tasks and propose the next revision. Unlike most prior work, we evaluate the final harness on held-out tasks. We evaluate seven models on 100 tasks across Terminal, Environment Learning, Software Engineering, and Science. We define RSI lift as the final harness's held-out score minus the initial harness's held-out score. Claude Opus 5 achieves an RSI lift of +8.33 percentage points (pp) across all held-out tasks. However, for GPT-5.5, the overall gain is small (+0.55 pp) and uneven: it improves on Science training tasks but loses 8.33 pp on held-out tasks, and cross-domain transfer varies across source-target pairs, underscoring the importance of evaluating RSI on held-out tasks. Overall, RSIBench provides an empirical testbed for a concrete step toward RSI: whether a model can revise its own harness under an inherited loop and generalize those gains to unseen tasks. Code and data are available on the project page: https://rsigym.org/",
+      "url": "https://huggingface.co/papers/2612.41450",
+      "pdf": "https://arxiv.org/pdf/2612.41450",
+      "source": "Hugging Face Daily Papers",
+      "group": "papers",
+      "published": "2026-12-23T19:00:00.000Z",
+      "tags": [
+        "Agent",
+        "LLM"
+      ],
+      "origin": "official"
+    },
+    {
+      "id": "9ac54d899233547c8400",
+      "title": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache",
+      "summary": "Long-context LLM inference is bottlenecked by the KV cache. On Qwen3-4B, storing one token's keys and values in bf16 takes 147 KB, so a 24 GB GPU runs out of memory at just four concurrent 32k-token sequences (and at two on Llama-3.1-8B). We compress all layers' keys and values of a token 64-72x into a single shared 2 KB int4 code and attend to it directly in a fused Triton kernel, never unpacking keys or values back to bf16. Each layer reads only a depth-local cyclic slice of the code, cutting per-layer memory traffic 2.67x below bf16 with zero approximation. Keeping all model weights frozen, we train the lightweight linear encoder and decoder offline in a few hours on one GPU by self-distilled KL healing. Across Qwen3-4B and Llama-3.1-8B-Instruct, our 2 KB token retains 98.8-99.3% of exact bf16 on 8-task LongBench, matches bf16 on 32k RULER needle retrieval, and composes with SnapKV to reach 1 KB/token (144x) with zero accuracy drop. On one 24 GB L4, decoding is faster than FlashDecoding bf16 at matched batch sizes (7.9-9.0x faster than reconstructing K/V per layer) and unlocks 21-32x larger batches: up to 64 concurrent 32k sequences (over 2M cached tokens) and 2.0-5.25x higher peak throughput.",
+      "url": "https://huggingface.co/papers/2612.40502",
+      "pdf": "https://arxiv.org/pdf/2612.40502",
+      "source": "Hugging Face Daily Papers",
+      "group": "papers",
+      "published": "2026-12-23T19:00:00.000Z",
+      "tags": [
+        "RAG",
+        "LLM"
+      ],
+      "origin": "official"
+    },
+    {
+      "id": "1b741b0479e278b931f7",
+      "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+      "summary": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped weight-space programming. On Maze-Hard, a written transformer with 20K weights solves 100% of the test mazes, yet gradient descent on the same architecture solves 0%. Even with a 16x wider variant, trained with more computation than the strongest trained baselines, it still solves 0%. Because the loop repeats a single deterministic step, the written weights generalize far beyond the sizes they were checked on, up to a 100,000 x 100,000 maze. The same recipe carries to eight more benchmarks, where the written transformers reach 100% for only 1 to 37 US dollars in tokens each. We hope this work will encourage the use of written transformers as known solutions for testing optimization and interpretability methods. Code and weights are available at https://github.com/mbzuai-oryx/LoopedWSP.",
+      "url": "https://huggingface.co/papers/2612.41432",
+      "pdf": "https://arxiv.org/pdf/2612.41432",
+      "source": "Hugging Face Daily Papers",
+      "group": "papers",
+      "published": "2026-12-23T19:00:00.000Z",
+      "tags": [
+        "LLM"
+      ],
+      "origin": "official"
+    },
+    {
+      "id": "98c6403bd509f290f28a",
+      "title": "World2Code: Rethinking the Role of Video Diffusion in Code World Models",
+      "summary": "Video world models leverage video diffusion models to generate dynamic and interactive virtual worlds, yet struggle to maintain persistent world states and causal consistency. Code World Models (CWMs) address these challenges through executable code and explicit 3D proxies. However, their reliance on detailed geometric proxies makes complex dynamics costly to model and often reduces video models to passive renderers. We introduce World2Code, a framework that integrates coarse-conditioned or freely generated video with inverse code world modeling to achieve both world controllability and generative flexibility. Our key idea is to leverage video models for world creation and dynamic event generation, while using executable code to maintain persistent states and govern causal interactions. Starting from a real-world, coarse-conditioned, or freely generated video, World2Code recovers an executable world with editable physical properties, interaction rules, and autonomous agent policies through geometric reconstruction, semantic reasoning, and physics-based verification. During world evolution, we introduce coarse-grained event proxies that allow video models to synthesize complex motions, interactions, and secondary effects without explicitly modeling every detail. Inspired by recursive self-improvement (RSI), we establish a feedback loop between video generation and inverse world modeling, progressively converting generated content into explicitly controllable world states. Qualitative results across diverse scenes demonstrate that World2Code transforms monocular videos into interactive 3D worlds supporting free exploration, causal interventions, and rich dynamic generation.",
+      "url": "https://huggingface.co/papers/2612.41084",
+      "pdf": "https://arxiv.org/pdf/2612.41084",
+      "source": "Hugging Face Daily Papers",
+      "group": "papers",
+      "published": "2026-12-23T19:00:00.000Z",
+      "tags": [
+        "Agent",
+        "LLM",
+        "视频生成"
+      ],
+      "origin": "official"
+    },
+    {
+      "id": "dceb4b99e34cb65a101c",
+      "title": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs",
+      "summary": "LLM agents build on prior work, whether resuming their own tasks or collaborating with others. Natural language offers a flexible way to carry working state across stages. Yet even an agent with a perfect understanding of the past must decide what to carry forward before it knows what will matter next. Each handoff selects, compresses, and reorganizes information for the work ahead. Once the original records fall out of view, one stage's interpretation can become the evidence on which the next acts. Across 360 tasks from six public corpora, handoffs filter out noise but can also discard critical context. We detect unwarranted shifts in claim status in 16.8% of single-step handoffs. A requirement may become a suggestion, or an open question a conclusion. Even when all queried topics remain recoverable, agents reverse 32.7% of their full-record decisions. Across 15 controlled variations spanning four categories of natural-language interaction, we examine both what writers convey and how readers act on it. With the handoff text held fixed, readers follow a plan more often when it is presented as a commitment, yet overall accuracy barely changes. A handoff that supports a correct decision to wait can leave readers waiting even after the evidence warrants action. In structured handoffs, highlighting unresolved issues can help agents uphold restrictions but also discourage warranted action. Taken together, our findings show how natural language allows agents to carry work forward by reorganizing information and, in doing so, reshapes the very state on which future work depends.",
+      "url": "https://huggingface.co/papers/2612.40097",
+      "pdf": "https://arxiv.org/pdf/2612.40097",
+      "source": "Hugging Face Daily Papers",
+      "group": "papers",
+      "published": "2026-12-23T19:00:00.000Z",
+      "tags": [
+        "Agent",
+        "LLM"
       ],
       "origin": "official"
     },
@@ -11886,7 +11886,7 @@
     {
       "source": "Hugging Face Daily Papers",
       "ok": true,
-      "found": 39
+      "found": 46
     }
   ]
 }
